@@ -28,7 +28,7 @@ export function postDeadline(o) {
 }
 
 // Pay / funding may be claimed only when the offer states it.
-const FUNDING_WORDS = /\b(paid|unpaid|funded|funding|stipend|salary|scholarship|tuition|grant|remuneration|allowance)\b|€|\$|£|¥|\b(chf|eur|usd|gbp|aud|sgd|dkk|jpy)\b/i;
+const FUNDING_WORDS = /\b(paid|unpaid|funds?|funded|funding|stipends?|salar(?:y|ies)|scholarships?|tuition|grants?|remuneration|allowances?)\b|€|\$|£|¥|\b(chf|eur|usd|gbp|aud|sgd|dkk|jpy)\b/i;
 export const fundingEvidence = (o) => Boolean(o.compensation?.value) || FUNDING_WORDS.test([o.summary, o.about, ...(o.highlights ?? [])].join(' '));
 
 export function checkPost(p, offer, config) {
