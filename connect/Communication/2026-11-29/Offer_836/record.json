@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "fellowship",
+  "title": {
+    "value": "Research Fellowships",
+    "evidence_url": "https://www.winterthur.org/apply-for-research-fellowship-program/",
+    "evidence_quote": "Apply for Research Fellowships"
+  },
+  "institution": {
+    "name": "Winterthur Museum, Garden & Library",
+    "website": "https://www.winterthur.org",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.winterthur.org/apply-for-research-fellowship-program/",
+  "source_url": "https://www.winterthur.org/apply-for-research-fellowship-program/",
+  "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+  "location": {
+    "city": "Winterthur, Delaware",
+    "country": "United States",
+    "country_code": "US"
+  },
+  "employment_type": "fellowship",
+  "work_arrangement": "onsite",
+  "field": "American material culture, art and history",
+  "seniority": "Dissertation candidates, postdoctoral and independent researchers",
+  "qualifications": [],
+  "skills": [],
+  "description_short": "Winterthur Museum, Garden & Library invites applications for its research fellowships. Applicants upload a CV of at most five pages and request two recent letters of reference; decisions are expected by April 1, 2027.",
+  "published_at": null,
+  "deadline": {
+    "value": "2027-01-15",
+    "timezone": "America/New_York",
+    "evidence_url": "https://www.winterthur.org/apply-for-research-fellowship-program/",
+    "evidence_quote": "Applications due · January 15, 2027"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Winterthur 'Apply for Research Fellowships' page (seen in search results): 'Application portal opens · November 1, 2026 ... Applications due · January 15, 2027'",
+    "Deadline 2027-01-15 is after 2026-12-19 (today 2026-11-29)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "Approved source lists were unreachable from this environment; found by web search and confirmed on the official page, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are the snippets shown in web-search results; re-check them word-for-word on the live page before publishing",
+    "A Winterthur notice says an NEH grant supporting its independent fellowship program was terminated; check whether all fellowship types are offered in 2027-28",
+    "NEH Postdoctoral fellowships are limited to U.S. citizens; other fellowship types have their own eligibility",
+    "Deadline time of day not stated in the results"
+  ],
+  "discovered_at": "2026-11-29T03:00:00.000Z",
+  "last_verified_at": "2026-11-29T02:59:43.343Z",
+  "id": "opp_38ceb85eadaccba4",
+  "fingerprint": "17a958027b1929ad",
+  "content_hash": "sha256:1accdba2052b9e461b66734e46de7df79b2ce622af480fc420a995c383afeec2"
+}

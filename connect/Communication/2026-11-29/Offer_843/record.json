@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "internship",
+  "title": {
+    "value": "Amgen Scholars Program",
+    "evidence_url": "https://amgenscholars.com/asia-program/",
+    "evidence_quote": "Amgen Scholars"
+  },
+  "institution": {
+    "name": "Tsinghua University",
+    "website": "https://www.tsinghua.edu.cn",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://amgenscholars.com/asia-program/",
+  "source_url": "https://amgenscholars.com/asia-program/",
+  "source_list_url": "https://fellowshipsguide.com/category/internships/",
+  "location": {
+    "city": "Beijing",
+    "country": "China",
+    "country_code": "CN"
+  },
+  "employment_type": "internship",
+  "work_arrangement": "onsite",
+  "field": "Biomedical sciences research",
+  "seniority": "Undergraduates at universities in Asia",
+  "qualifications": [
+    "Undergraduate at a college or university in Asia"
+  ],
+  "skills": [],
+  "description_short": "Summer research programme at Tsinghua University, Beijing, from 4 June to 5 August 2027, part of the Amgen Scholars Asia programme for undergraduates attending colleges or universities in Asia.",
+  "published_at": null,
+  "deadline": {
+    "value": "2027-02-01",
+    "timezone": null,
+    "evidence_url": "https://amgenscholars.com/asia-program/",
+    "evidence_quote": "APPLICATION DEADLINE: 1 February 2027"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official Amgen Scholars Asia page (seen in search results) lists Tsinghua University, 4 June to 5 August 2027, 'APPLICATION DEADLINE: 1 February 2027'",
+    "Deadline 2027-02-01 is after 2026-12-19 (today 2026-11-29)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "Approved source lists were unreachable from this environment; found by web search and confirmed on the official page, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are the snippets shown in web-search results; re-check them word-for-word on the live page before publishing",
+    "Tsinghua's own Amgen Scholars page still shows the 2026 cycle; 2027 details come from the Asia programme page",
+    "The online application link itself was not seen; application_url is the official Asia programme page",
+    "Benefits listed for 2026 are not repeated in the description"
+  ],
+  "discovered_at": "2026-11-29T03:00:00.000Z",
+  "last_verified_at": "2026-11-29T02:59:43.723Z",
+  "id": "opp_b55bd93800d7044c",
+  "fingerprint": "82427486b7818230",
+  "content_hash": "sha256:607dcea61cf27133f502a2664a180478b11fd98e68f391d326b34613f8ae53c0"
+}

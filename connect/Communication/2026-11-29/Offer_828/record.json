@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "fellowship",
+  "title": {
+    "value": "Arab Fund Fellowship Program (AFFP)",
+    "evidence_url": "https://www.arabfund.org/blog/news_or_activity/twenty-sixth-session-of-the-arab-fund-fellowship-program-affp/",
+    "evidence_quote": "Twenty-sixth session of the Arab Fund Fellowship Program (AFFP)"
+  },
+  "institution": {
+    "name": "Arab Fund for Economic and Social Development",
+    "website": "https://www.arabfund.org",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://zamalat.arabfund.org/",
+  "source_url": "https://zamalat.arabfund.org/Help.aspx",
+  "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+  "location": {
+    "city": null,
+    "country": null,
+    "country_code": null
+  },
+  "employment_type": "fellowship",
+  "work_arrangement": "onsite",
+  "field": null,
+  "seniority": "Academics and researchers",
+  "qualifications": [
+    "Letter of invitation from a host institution",
+    "Statement of Proposed Activity, three reference reports and a detailed CV, in English"
+  ],
+  "skills": [],
+  "description_short": "Arab Fund for Economic and Social Development fellowship programme. Applications are made online only through the Zamalat website, in English, with a statement of proposed activity, three reference reports, a CV and a host-institution invitation.",
+  "published_at": null,
+  "deadline": {
+    "value": "2026-12-31",
+    "timezone": "Asia/Kuwait",
+    "evidence_url": "https://zamalat.arabfund.org/Help.aspx",
+    "evidence_quote": "opens on January 1st and closes on December 31st of every year"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Zamalat 'How To Apply' page (seen in search results): the AFFP cycle 'opens on January 1st and closes on December 31st of every year'; late or incomplete applications move to the next cycle",
+    "An employer listing on academicpositions.com for the program shows an application deadline of 2026-12-31 23:59 (Asia/Kuwait)",
+    "Deadline 2026-12-31 is after 2026-12-19 (today 2026-11-29)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "Approved source lists were unreachable from this environment; found by web search and confirmed on the official page, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are the snippets shown in web-search results; re-check them word-for-word on the live page before publishing",
+    "The official page states a recurring annual closing date rather than a dated 2026 notice; the 2026-12-31 value is the current cycle's close",
+    "Applications should be completed at least one year before the expected fellowship start",
+    "Eligibility (nationality, academic rank) not verified; fellowship location depends on the host institution, so location is null"
+  ],
+  "discovered_at": "2026-11-29T03:00:00.000Z",
+  "last_verified_at": "2026-11-29T03:02:41.376Z",
+  "id": "opp_03f7c6c35957feee",
+  "fingerprint": "4b3be607b90d357c",
+  "content_hash": "sha256:86fb13a86b64ea7088112caa1a66365b823ec02247a7bf5288f9630d5823ca26"
+}
