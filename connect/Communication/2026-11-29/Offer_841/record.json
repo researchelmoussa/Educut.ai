@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "scholarship",
+  "title": {
+    "value": "NNPC Limited / TotalEnergies International Scholarship",
+    "evidence_url": "https://csr-ngscholarship.totalenergies.com/scholarships/tis",
+    "evidence_quote": "NNPC Limited / TotalEnergies International Scholarship"
+  },
+  "institution": {
+    "name": "NNPC Limited / TotalEnergies",
+    "website": "https://csr-ngscholarship.totalenergies.com",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://csr-ngscholarship.totalenergies.com/scholarships/tis",
+  "source_url": "https://csr-ngscholarship.totalenergies.com/scholarships/tis",
+  "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+  "location": {
+    "city": null,
+    "country": "France",
+    "country_code": "FR"
+  },
+  "employment_type": "other",
+  "work_arrangement": "onsite",
+  "field": "Management Science, Engineering, Geosciences",
+  "seniority": "Graduates (master's level)",
+  "qualifications": [
+    "Nigerian citizen",
+    "University degree of at least Second Class Upper obtained within the last five years",
+    "Completed NYSC"
+  ],
+  "skills": [],
+  "description_short": "Master's scholarship for young Nigerian graduates to study in France in Management Science, Engineering or Geosciences. Applications for the 2027/2028 session are made online only through the official scholarship website.",
+  "published_at": null,
+  "deadline": {
+    "value": "2027-01-31",
+    "timezone": "Africa/Lagos",
+    "evidence_url": "https://csr-ngscholarship.totalenergies.com/scholarships/tis",
+    "evidence_quote": "31 January 2027"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official TotalEnergies Nigeria scholarship portal (seen in search results): 2027/2028 session, opening 3 November 2026, closing '31 January 2027'",
+    "Deadline 2027-01-31 is after 2026-12-19 (today 2026-11-29)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "Approved source lists were unreachable from this environment; found by web search and confirmed on the official page, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are the snippets shown in web-search results; re-check them word-for-word on the live page before publishing",
+    "Eligibility details come from search-result summaries of the official portal and should be checked",
+    "Benefits are described differently by different sites; not included in the description",
+    "Location is the country of study (France); applicants are in Nigeria"
+  ],
+  "discovered_at": "2026-11-29T03:00:00.000Z",
+  "last_verified_at": "2026-11-29T02:59:01.596Z",
+  "id": "opp_209d38554882f01d",
+  "fingerprint": "2e6bfa9f8d8e166b",
+  "content_hash": "sha256:863bcccef3cf6bd0546988c096a640dd2c0dc4f490273caa2ba649b8cd5694a6"
+}

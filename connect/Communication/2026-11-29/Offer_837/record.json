@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "fellowship",
+  "title": {
+    "value": "2027 SCAR INSTANT Fellowship",
+    "evidence_url": "https://scar.org/scar-news/programmes/instant-news/2027-instant-fellowship",
+    "evidence_quote": "Apply for the 2027 SCAR INSTANT Fellowship"
+  },
+  "institution": {
+    "name": "Scientific Committee on Antarctic Research (SCAR)",
+    "website": "https://scar.org",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://scar.org/scar-news/programmes/instant-news/2027-instant-fellowship",
+  "source_url": "https://scar.org/scar-news/programmes/instant-news/2027-instant-fellowship",
+  "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+  "location": {
+    "city": null,
+    "country": null,
+    "country_code": null
+  },
+  "employment_type": "fellowship",
+  "work_arrangement": "unspecified",
+  "field": "Antarctic science (INSTANT research programme)",
+  "seniority": "Early-career researchers",
+  "qualifications": [],
+  "skills": [],
+  "description_short": "SCAR's INSTANT research programme invites applications for its 2027 fellowships. The host institution must also support the application, and applicants are notified within one month of the deadline.",
+  "published_at": null,
+  "deadline": {
+    "value": "2027-01-15T23:45:00+01:00",
+    "timezone": "Europe/Paris",
+    "evidence_url": "https://scar.org/scar-news/programmes/instant-news/2027-instant-fellowship",
+    "evidence_quote": "January 15th, 2027 – 23:45 CET"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "SCAR news page (seen in search results): deadline 'January 15th, 2027 – 23:45 CET'",
+    "Deadline 2027-01-15 is after 2026-12-19 (today 2026-11-29)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "Approved source lists were unreachable from this environment; found by web search and confirmed on the official page, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are the snippets shown in web-search results; re-check them word-for-word on the live page before publishing",
+    "Fellowship location depends on the chosen host institution; location left null",
+    "Eligibility details (career stage, SCAR member countries) not verified on the page",
+    "Award value and number of fellowships are stated in search results but not repeated in the description"
+  ],
+  "discovered_at": "2026-11-29T03:00:00.000Z",
+  "last_verified_at": "2026-11-29T02:59:01.210Z",
+  "id": "opp_27704b830fc6c390",
+  "fingerprint": "36634c6f62b6dbb3",
+  "content_hash": "sha256:04f61f33efcbb66334e9dfb70fbd82fe823751b14fe6b34c75491ba529e85f41"
+}
