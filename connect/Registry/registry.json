@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-28T03:24:04.664Z",
+  "updated_at": "2026-11-29T03:15:57.694Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -3117,7 +3117,7 @@
       "deadline": "2026-11-27",
       "content_hash": "sha256:044a7e27c513b27cdbdf0c8b6e9a5ea04f6044200579e9698da975d477992e8c",
       "last_verified_at": "2026-10-16T01:56:35.932Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-16T01:56:41.233Z",
       "history": [
         {
@@ -3161,6 +3161,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-11-29T02:50:05.676Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-11-27 passed"
         }
       ],
       "offer_number": 37
@@ -11377,7 +11384,7 @@
       "deadline": "2026-11-27",
       "content_hash": "sha256:2f65c89384df6201a0cf16a21612b12935accf649d176266e6d89c8ca982ddfe",
       "last_verified_at": "2026-10-22T02:00:59.921Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-22T02:01:21.227Z",
       "history": [
         {
@@ -11421,6 +11428,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-11-29T02:50:05.676Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-11-27 passed"
         }
       ],
       "offer_number": 146
@@ -12833,7 +12847,7 @@
       "deadline": "2026-11-27",
       "content_hash": "sha256:f9a98516d3c8a664df8a5fd200fbf3df51e6466a758e78ee5999c6bd66003d05",
       "last_verified_at": "2026-10-23T01:59:50.229Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-23T01:59:59.232Z",
       "history": [
         {
@@ -12877,6 +12891,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-11-29T02:50:05.676Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-11-27 passed"
         }
       ],
       "offer_number": 166
@@ -16058,7 +16079,7 @@
       "deadline": "2026-11-27",
       "content_hash": "sha256:393b96bc1f87a378d127b6c403c0c14a8d68c7125af4d15941ff0483e10ccffb",
       "last_verified_at": "2026-10-25T03:02:57.125Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-25T03:03:07.178Z",
       "history": [
         {
@@ -16102,6 +16123,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-11-29T02:50:05.676Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-11-27 passed"
         }
       ],
       "offer_number": 215
@@ -55822,6 +55850,1019 @@
         }
       ],
       "offer_number": 811
+    },
+    "opp_4b9843d6c7f88e0e": {
+      "id": "opp_4b9843d6c7f88e0e",
+      "fingerprint": "906e8e19043d6e65",
+      "title": "CEAS Postdoctoral Associates in East Asian Studies",
+      "institution": "Council on East Asian Studies (CEAS), Yale MacMillan Center, Yale University",
+      "city": "New Haven",
+      "country": "United States",
+      "source_url": "https://macmillan.yale.edu/eastasia/postdoctoral-program",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://macmillan.yale.edu/eastasia/postdoctoral-program",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-01T23:59:00-05:00",
+      "content_hash": "sha256:250cce6f3447b0b93df477f61a53e47b3290718966c787ea10b7b959c2665766",
+      "last_verified_at": "2026-11-29T02:59:00.845Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-11-29T02:59:05.646Z",
+      "history": [
+        {
+          "at": "2026-11-29T02:59:05.646Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-11-29T02:59:05.647Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-11-29T03:15:50.122Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-11-29T03:15:50.122Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-11-29T03:15:50.368Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-11-29T03:15:50.368Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 829
+    },
+    "opp_667f63567dd5c647": {
+      "id": "opp_667f63567dd5c647",
+      "fingerprint": "ccff61e7d6a9e613",
+      "title": "Translational Startup Postdoc Programme",
+      "institution": "The Hong Kong Polytechnic University (PolyU), Knowledge Transfer and Entrepreneurship Office (KTEO)",
+      "city": "Hong Kong",
+      "country": "Hong Kong",
+      "source_url": "https://www.polyu.edu.hk/kteo/entrepreneurship/funding_investment/translational-startup-postdoc-programme/",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.polyu.edu.hk/kteo/entrepreneurship/funding_investment/translational-startup-postdoc-programme/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-06T13:00:00+08:00",
+      "content_hash": "sha256:8f2f1d9b3eb612aca7a79cb501e5be0e8690d2c911e6c253c4b64865695568d7",
+      "last_verified_at": "2026-11-29T02:59:01.029Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-11-29T02:59:05.883Z",
+      "history": [
+        {
+          "at": "2026-11-29T02:59:05.883Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-11-29T02:59:05.884Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-11-29T03:15:52.734Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-11-29T03:15:52.735Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-11-29T03:15:52.968Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-11-29T03:15:52.968Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 834
+    },
+    "opp_27704b830fc6c390": {
+      "id": "opp_27704b830fc6c390",
+      "fingerprint": "36634c6f62b6dbb3",
+      "title": "2027 SCAR INSTANT Fellowship",
+      "institution": "Scientific Committee on Antarctic Research (SCAR)",
+      "city": null,
+      "country": null,
+      "source_url": "https://scar.org/scar-news/programmes/instant-news/2027-instant-fellowship",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://scar.org/scar-news/programmes/instant-news/2027-instant-fellowship",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15T23:45:00+01:00",
+      "content_hash": "sha256:04f61f33efcbb66334e9dfb70fbd82fe823751b14fe6b34c75491ba529e85f41",
+      "last_verified_at": "2026-11-29T02:59:01.210Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-11-29T02:59:06.106Z",
+      "history": [
+        {
+          "at": "2026-11-29T02:59:06.107Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-11-29T02:59:06.107Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-11-29T03:15:54.242Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-11-29T03:15:54.243Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-11-29T03:15:54.524Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-11-29T03:15:54.524Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 837
+    },
+    "opp_e38fb0ea1e922371": {
+      "id": "opp_e38fb0ea1e922371",
+      "fingerprint": "852c6b7578b15b74",
+      "title": "2027 Science Group Fellowships",
+      "institution": "Scientific Committee on Antarctic Research (SCAR)",
+      "city": null,
+      "country": null,
+      "source_url": "https://scar.org/scar-news/geosciences/applications-open-for-2027-science-group-fellowships",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://scar.org/fellowships-awards/scar-science-group-fellowship-programme",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-08",
+      "content_hash": "sha256:ccef667c9bd7e1a20c49bdbd0906caf2cf7a2af83e125a5a0bc34f4492f47b70",
+      "last_verified_at": "2026-11-29T02:59:01.396Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-11-29T02:59:06.419Z",
+      "history": [
+        {
+          "at": "2026-11-29T02:59:06.419Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-11-29T02:59:06.420Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-11-29T03:15:53.202Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-11-29T03:15:53.202Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-11-29T03:15:53.469Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-11-29T03:15:53.469Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 835
+    },
+    "opp_209d38554882f01d": {
+      "id": "opp_209d38554882f01d",
+      "fingerprint": "2e6bfa9f8d8e166b",
+      "title": "NNPC Limited / TotalEnergies International Scholarship",
+      "institution": "NNPC Limited / TotalEnergies",
+      "city": null,
+      "country": "France",
+      "source_url": "https://csr-ngscholarship.totalenergies.com/scholarships/tis",
+      "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+      "application_url": "https://csr-ngscholarship.totalenergies.com/scholarships/tis",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:863bcccef3cf6bd0546988c096a640dd2c0dc4f490273caa2ba649b8cd5694a6",
+      "last_verified_at": "2026-11-29T02:59:01.596Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-11-29T02:59:06.639Z",
+      "history": [
+        {
+          "at": "2026-11-29T02:59:06.639Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-11-29T02:59:06.639Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-11-29T03:15:56.362Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-11-29T03:15:56.363Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-11-29T03:15:56.651Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-11-29T03:15:56.652Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 841
+    },
+    "opp_9a0aee4db1d59748": {
+      "id": "opp_9a0aee4db1d59748",
+      "fingerprint": "9383c7c571ae2e26",
+      "title": "Short-term Fellowships",
+      "institution": "Folger Shakespeare Library, Folger Institute",
+      "city": "Washington, DC",
+      "country": "United States",
+      "source_url": "https://www.folger.edu/research/the-folger-institute/fellowships/apply-for-a-fellowship/short-term-fellowships/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.folger.edu/research/the-folger-institute/fellowships/apply-for-a-fellowship/short-term-fellowships/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15T23:59:00-05:00",
+      "content_hash": "sha256:759bee58368fe32df81526b69c7fed34e0dd97c40ed26a0308ce3fd29162e7e5",
+      "last_verified_at": "2026-11-29T03:10:18.834Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-11-29T02:59:50.048Z",
+      "history": [
+        {
+          "at": "2026-11-29T02:59:50.048Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-11-29T02:59:50.048Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-11-29T03:10:19.040Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-11-29T03:15:54.784Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-11-29T03:15:54.784Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-11-29T03:15:55.038Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-11-29T03:15:55.038Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 838
+    },
+    "opp_38ceb85eadaccba4": {
+      "id": "opp_38ceb85eadaccba4",
+      "fingerprint": "17a958027b1929ad",
+      "title": "Research Fellowships",
+      "institution": "Winterthur Museum, Garden & Library",
+      "city": "Winterthur, Delaware",
+      "country": "United States",
+      "source_url": "https://www.winterthur.org/apply-for-research-fellowship-program/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.winterthur.org/apply-for-research-fellowship-program/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:1accdba2052b9e461b66734e46de7df79b2ce622af480fc420a995c383afeec2",
+      "last_verified_at": "2026-11-29T02:59:43.343Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-11-29T02:59:50.302Z",
+      "history": [
+        {
+          "at": "2026-11-29T02:59:50.302Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-11-29T02:59:50.303Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-11-29T03:15:53.726Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-11-29T03:15:53.726Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-11-29T03:15:53.956Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-11-29T03:15:53.956Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 836
+    },
+    "opp_0b394ea1ed9b066b": {
+      "id": "opp_0b394ea1ed9b066b",
+      "fingerprint": "bd24f28b56ccbd3a",
+      "title": "Convocatoria profesor-investigador CEE",
+      "institution": "El Colegio de México, Centro de Estudios Económicos (CEE)",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "source_url": "https://cee.colmex.mx/evento/convocatoria-profesor-investigador-cee/consulta-los-requisitos-en",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://cee.colmex.mx/archivos/QWN0aW9uVGV4dDo6UmljaFRleHQKIDEzNQplbWJlZHM=/2026_Convocatoria_Profesor-Investigador-CEE.pdf",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-01T23:59:00-06:00",
+      "content_hash": "sha256:f3b1bf84ef54a43c988164874ec6605a458a6487a9b761835daf76345333a4e9",
+      "last_verified_at": "2026-11-29T02:59:43.537Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-11-29T02:59:50.566Z",
+      "history": [
+        {
+          "at": "2026-11-29T02:59:50.566Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-11-29T02:59:50.567Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-11-29T03:15:50.609Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-11-29T03:15:50.609Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-11-29T03:15:50.828Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-11-29T03:15:50.829Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 830
+    },
+    "opp_b55bd93800d7044c": {
+      "id": "opp_b55bd93800d7044c",
+      "fingerprint": "82427486b7818230",
+      "title": "Amgen Scholars Program",
+      "institution": "Tsinghua University",
+      "city": "Beijing",
+      "country": "China",
+      "source_url": "https://amgenscholars.com/asia-program/",
+      "source_list_url": "https://fellowshipsguide.com/category/internships/",
+      "application_url": "https://amgenscholars.com/asia-program/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-01",
+      "content_hash": "sha256:607dcea61cf27133f502a2664a180478b11fd98e68f391d326b34613f8ae53c0",
+      "last_verified_at": "2026-11-29T02:59:43.723Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-11-29T02:59:50.817Z",
+      "history": [
+        {
+          "at": "2026-11-29T02:59:50.817Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-11-29T02:59:50.818Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-11-29T03:15:57.449Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-11-29T03:15:57.450Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-11-29T03:15:57.694Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-11-29T03:15:57.694Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 843
+    },
+    "opp_839d7009e76caafa": {
+      "id": "opp_839d7009e76caafa",
+      "fingerprint": "d89698f1868140fa",
+      "title": "The University of Waikato Academic Pathway Doctoral Scholarship",
+      "institution": "University of Waikato",
+      "city": "Hamilton",
+      "country": "New Zealand",
+      "source_url": "https://www.waikato.ac.nz/study/scholarships/find-a-scholarship/the-university-of-waikato-academic-pathway-doctoral-scholarship/",
+      "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+      "application_url": "https://www.waikato.ac.nz/study/scholarships/find-a-scholarship/the-university-of-waikato-academic-pathway-doctoral-scholarship/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:db977bf13572fd192d6ba9fc2b371a8cc2e115757c7efc7458f1e6c4ad881428",
+      "last_verified_at": "2026-11-29T02:59:43.936Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-11-29T02:59:51.077Z",
+      "history": [
+        {
+          "at": "2026-11-29T02:59:51.077Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-11-29T02:59:51.077Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-11-29T03:15:56.972Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-11-29T03:15:56.972Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-11-29T03:15:57.210Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-11-29T03:15:57.210Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 842
+    },
+    "opp_3efd6001b036bea0": {
+      "id": "opp_3efd6001b036bea0",
+      "fingerprint": "c29b274bfabb70a0",
+      "title": "Reagan-Fascell Democracy Fellows Program",
+      "institution": "National Endowment for Democracy (NED)",
+      "city": "Washington, DC",
+      "country": "United States",
+      "source_url": "https://www.ned.org/fellowships/reagan-fascell-democracy-fellows-program/applying-for-a-fellowship/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.ned.org/fellowships/reagan-fascell-democracy-fellows-program/applying-for-a-fellowship/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-05",
+      "content_hash": "sha256:4356a3716af33264a27f12f106f707ade3138917e891f054ad1f31c0ee2fec10",
+      "last_verified_at": "2026-11-29T03:01:32.390Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-11-29T03:01:37.561Z",
+      "history": [
+        {
+          "at": "2026-11-29T03:01:37.561Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-11-29T03:01:37.561Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-11-29T03:15:51.588Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-11-29T03:15:51.588Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-11-29T03:15:51.889Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-11-29T03:15:51.889Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 832
+    },
+    "opp_2921754fb3bfac4b": {
+      "id": "opp_2921754fb3bfac4b",
+      "fingerprint": "6201693494042ca9",
+      "title": "Southern Africa Federal President Horst Köhler Fellowship",
+      "institution": "IJP – Internationale Journalisten-Programme",
+      "city": null,
+      "country": "Germany",
+      "source_url": "https://ijp.org/en/programmes/southernafrica/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://ijp.org/en/programmes/southernafrica/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-20",
+      "content_hash": "sha256:59386e9852089bb7adceaad7161ab1a18661de14188f4bafbbcfda90da5f0088",
+      "last_verified_at": "2026-11-29T03:10:19.263Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-11-29T03:01:37.816Z",
+      "history": [
+        {
+          "at": "2026-11-29T03:01:37.816Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-11-29T03:01:37.817Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-11-29T03:10:19.463Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-11-29T03:15:55.268Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-11-29T03:15:55.268Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-11-29T03:15:55.536Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-11-29T03:15:55.536Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 839
+    },
+    "opp_0e07f81b1a888b68": {
+      "id": "opp_0e07f81b1a888b68",
+      "fingerprint": "6e6021d8bbf48ff8",
+      "title": "German-Japanese Fellowship Programme",
+      "institution": "IJP – Internationale Journalisten-Programme",
+      "city": null,
+      "country": null,
+      "source_url": "https://ijp.org/en/programmes/asia/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://ijp.org/en/programmes/asia/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-02",
+      "content_hash": "sha256:a6d45e080ccac3cba56046ca9c68f1c6a0e169084894153341e647c6956aa831",
+      "last_verified_at": "2026-11-29T03:01:32.792Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-11-29T03:01:38.078Z",
+      "history": [
+        {
+          "at": "2026-11-29T03:01:38.078Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-11-29T03:01:38.078Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-11-29T03:15:51.075Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-11-29T03:15:51.075Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-11-29T03:15:51.325Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-11-29T03:15:51.325Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 831
+    },
+    "opp_03f7c6c35957feee": {
+      "id": "opp_03f7c6c35957feee",
+      "fingerprint": "4b3be607b90d357c",
+      "title": "Arab Fund Fellowship Program (AFFP)",
+      "institution": "Arab Fund for Economic and Social Development",
+      "city": null,
+      "country": null,
+      "source_url": "https://zamalat.arabfund.org/Help.aspx",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://zamalat.arabfund.org/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2026-12-31",
+      "content_hash": "sha256:86fb13a86b64ea7088112caa1a66365b823ec02247a7bf5288f9630d5823ca26",
+      "last_verified_at": "2026-11-29T03:02:41.376Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-11-29T03:02:45.797Z",
+      "history": [
+        {
+          "at": "2026-11-29T03:02:45.797Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-11-29T03:02:45.797Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-11-29T03:15:49.671Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-11-29T03:15:49.671Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-11-29T03:15:49.894Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-11-29T03:15:49.895Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 828
+    },
+    "opp_3559fedefd8ff82e": {
+      "id": "opp_3559fedefd8ff82e",
+      "fingerprint": "2aeb8f4769d42378",
+      "title": "Pacific Scholarship for Excellence in Research & Innovation (PSERI)",
+      "institution": "The University of the South Pacific (USP)",
+      "city": "Suva",
+      "country": "Fiji",
+      "source_url": "https://www.usp.ac.fj/research/pg-affairs/post-graduate-scholarships/pacific-scholarship-for-excellence-in-research-innovation-pseri/",
+      "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+      "application_url": "https://www.usp.ac.fj/research/pg-affairs/post-graduate-scholarships/pacific-scholarship-for-excellence-in-research-innovation-pseri/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-05T23:59:00+12:00",
+      "content_hash": "sha256:ed9f95b5cabc12850b821e4ea19edffcc133e6e167cbed3f0b1db251392ef17b",
+      "last_verified_at": "2026-11-29T03:03:13.176Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-11-29T03:03:13.468Z",
+      "history": [
+        {
+          "at": "2026-11-29T03:03:13.468Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-11-29T03:03:13.469Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-11-29T03:15:52.206Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-11-29T03:15:52.206Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-11-29T03:15:52.488Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-11-29T03:15:52.488Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 833
+    },
+    "opp_c5803b8763d872f6": {
+      "id": "opp_c5803b8763d872f6",
+      "fingerprint": "11ebc742bb2e34db",
+      "title": "5th International Student Conference on Medical Geology and Environmental Health – Latin American and Caribbean Edition",
+      "institution": "International Environmental & Health Sciences Consortium (IEHSC)",
+      "city": null,
+      "country": null,
+      "source_url": "https://www.iehsconsortium.org/2026/11/05/iscmgeh-lac-2027-call-for-abstracts/",
+      "source_list_url": "https://fellowshipsguide.com/category/conferences/",
+      "application_url": "https://www.iehsconsortium.org/2026/11/05/iscmgeh-lac-2027-call-for-abstracts/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-25",
+      "content_hash": "sha256:2f451144acb0060ac31312aa84ec1eff85721e2cd2be1b178b7f8c4d3a0127d5",
+      "last_verified_at": "2026-11-29T03:10:19.679Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-11-29T03:07:52.037Z",
+      "history": [
+        {
+          "at": "2026-11-29T03:07:52.037Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-11-29T03:07:52.037Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-11-29T03:10:19.904Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-11-29T03:15:55.818Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-11-29T03:15:55.818Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-11-29T03:15:56.105Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-11-29T03:15:56.105Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 840
     }
   },
   "seen_urls": {
@@ -56974,7 +58015,26 @@
     "https://asiahouse.org/2026/11/16/applications-now-open-for-the-asia-house-fellowship-2027-2028": "opp_d1a7bb06db3eef2b",
     "https://asiahouse.org/fellowship-programme": "opp_d1a7bb06db3eef2b",
     "https://fao.org/srilanka/our-office/employment-and-procurement/en": "opp_3a33e897753b1263",
-    "https://fao.org/employment/young-talent-programme/internship-programme/en": "opp_3a33e897753b1263"
+    "https://fao.org/employment/young-talent-programme/internship-programme/en": "opp_3a33e897753b1263",
+    "https://macmillan.yale.edu/eastasia/postdoctoral-program": "opp_4b9843d6c7f88e0e",
+    "https://polyu.edu.hk/kteo/entrepreneurship/funding_investment/translational-startup-postdoc-programme": "opp_667f63567dd5c647",
+    "https://scar.org/scar-news/programmes/instant-news/2027-instant-fellowship": "opp_27704b830fc6c390",
+    "https://scar.org/scar-news/geosciences/applications-open-for-2027-science-group-fellowships": "opp_e38fb0ea1e922371",
+    "https://scar.org/fellowships-awards/scar-science-group-fellowship-programme": "opp_e38fb0ea1e922371",
+    "https://csr-ngscholarship.totalenergies.com/scholarships/tis": "opp_209d38554882f01d",
+    "https://folger.edu/research/the-folger-institute/fellowships/apply-for-a-fellowship/short-term-fellowships": "opp_9a0aee4db1d59748",
+    "https://winterthur.org/apply-for-research-fellowship-program": "opp_38ceb85eadaccba4",
+    "https://cee.colmex.mx/evento/convocatoria-profesor-investigador-cee/consulta-los-requisitos-en": "opp_0b394ea1ed9b066b",
+    "https://cee.colmex.mx/archivos/QWN0aW9uVGV4dDo6UmljaFRleHQKIDEzNQplbWJlZHM=/2026_Convocatoria_Profesor-Investigador-CEE.pdf": "opp_0b394ea1ed9b066b",
+    "https://amgenscholars.com/asia-program": "opp_b55bd93800d7044c",
+    "https://waikato.ac.nz/study/scholarships/find-a-scholarship/the-university-of-waikato-academic-pathway-doctoral-scholarship": "opp_839d7009e76caafa",
+    "https://ned.org/fellowships/reagan-fascell-democracy-fellows-program/applying-for-a-fellowship": "opp_3efd6001b036bea0",
+    "https://ijp.org/en/programmes/southernafrica": "opp_2921754fb3bfac4b",
+    "https://ijp.org/en/programmes/asia": "opp_0e07f81b1a888b68",
+    "https://zamalat.arabfund.org/Help.aspx": "opp_03f7c6c35957feee",
+    "https://zamalat.arabfund.org/": "opp_03f7c6c35957feee",
+    "https://usp.ac.fj/research/pg-affairs/post-graduate-scholarships/pacific-scholarship-for-excellence-in-research-innovation-pseri": "opp_3559fedefd8ff82e",
+    "https://iehsconsortium.org/2026/11/05/iscmgeh-lac-2027-call-for-abstracts": "opp_c5803b8763d872f6"
   },
-  "last_offer_number": 827
+  "last_offer_number": 843
 }
