@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "fellowship",
+  "title": {
+    "value": "New America Fellows Program",
+    "evidence_url": "https://www.newamerica.org/fellowships/new-america-fellows/",
+    "evidence_quote": "New America Fellows Program"
+  },
+  "institution": {
+    "name": "New America",
+    "website": "https://www.newamerica.org",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.newamerica.org/insights/fellows-program-call-for-applications/",
+  "source_url": "https://www.newamerica.org/insights/fellows-program-call-for-applications/",
+  "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+  "location": {
+    "city": null,
+    "country": null,
+    "country_code": null
+  },
+  "employment_type": "fellowship",
+  "work_arrangement": "unspecified",
+  "field": "Journalism, research and public-interest projects",
+  "seniority": "Experienced professionals",
+  "qualifications": [
+    "Substantial reporting on the project or significant experience in its field",
+    "Project already in progress (concept-stage projects should apply in a later cycle)"
+  ],
+  "skills": [],
+  "description_short": "New America invites applications for its Class of 2028 Fellows, supporting projects already in progress by applicants with substantial reporting on the project or significant experience in its field.",
+  "published_at": null,
+  "deadline": {
+    "value": "2027-02-01T23:59:00-05:00",
+    "timezone": "America/New_York",
+    "evidence_url": "https://www.newamerica.org/insights/fellows-program-call-for-applications/",
+    "evidence_quote": "Monday, February 1, 2027, at 11:59 pm EST"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "New America call for applications \"Become a Class of 2028 New America Fellow\" (seen in search results) gives the February 1, 2027 deadline; reference letters due February 8, 2027",
+    "Deadline 2027-02-01 is after 2026-12-20 (today 2026-11-30)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment; found by web search and confirmed on the official domain, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are text shown in web-search result excerpts; re-check them word-for-word on the live page before publishing",
+    "Location / residency requirement not stated in the evidence seen",
+    "Compensation/funding not recorded: verify on the official page before quoting any amount"
+  ],
+  "discovered_at": "2026-11-30T05:00:00.000Z",
+  "last_verified_at": "2026-11-30T03:02:38.044Z",
+  "id": "opp_e3968fdec604fe51",
+  "fingerprint": "a9c1db35f25cbae8",
+  "content_hash": "sha256:f92e43f7f96335b2e81e43b04ec1c394a49defe53a7a00a4d11cffdcddb333f6"
+}
