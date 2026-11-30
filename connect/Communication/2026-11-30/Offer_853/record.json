@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "academic_position",
+  "title": {
+    "value": "Announcement of Job Openings in Research Position (Project Associate Professor・Project Assistant Professor・Project Researcher)",
+    "evidence_url": "https://www.ism.ac.jp/index_e.html",
+    "evidence_quote": "Announcement of Job Openings in Research Position (Project Associate Professor・Project Assistant Professor・Project Researcher)"
+  },
+  "institution": {
+    "name": "The Institute of Statistical Mathematics (ISM)",
+    "website": "https://www.ism.ac.jp",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.ism.ac.jp/jobs/index_e.html",
+  "source_url": "https://www.ism.ac.jp/jobs/index_e.html",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "location": {
+    "city": null,
+    "country": "Japan",
+    "country_code": "JP"
+  },
+  "employment_type": "contract",
+  "work_arrangement": "unspecified",
+  "field": "Statistical mathematics",
+  "seniority": "Early to mid career",
+  "qualifications": [],
+  "skills": [],
+  "description_short": "The Institute of Statistical Mathematics announced openings for Project Associate Professor, Project Assistant Professor and Project Researcher positions on 13 November 2026.",
+  "published_at": null,
+  "deadline": {
+    "value": "2027-01-15T17:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "evidence_url": "https://www.ism.ac.jp/index_e.html",
+    "evidence_quote": "Application deadline: 17:00 on 15th January, 2027(Japan Standard Time)"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "ISM homepage notice (seen in search results) dated 13 November 2026 with deadline 17:00 JST, 15 January 2027",
+    "Deadline 2027-01-15 is after 2026-12-20 (today 2026-11-30)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment; found by web search and confirmed on the official domain, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are text shown in web-search result excerpts; re-check them word-for-word on the live page before publishing",
+    "Full notice (eligibility, duties, term) not seen",
+    "City not stated",
+    "Contract type assumed fixed-term from the \"Project\" titles",
+    "Compensation/funding not recorded: verify on the official page before quoting any amount"
+  ],
+  "discovered_at": "2026-11-30T05:00:00.000Z",
+  "last_verified_at": "2026-11-30T03:02:37.071Z",
+  "id": "opp_43c29af20ba82c72",
+  "fingerprint": "e5e685a0c432ab98",
+  "content_hash": "sha256:8e8e0d8cf2cf659ec7a71c05e6f49b1164118a747d924f59fa0f52fbf7bd62a2"
+}
