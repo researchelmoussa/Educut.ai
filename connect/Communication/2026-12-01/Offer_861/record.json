@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "professional_development",
+  "title": {
+    "value": "The Explorers Club Teaching Fellowship",
+    "evidence_url": "https://www.explorers.org/grants/the-explorers-club-teaching-fellowship/",
+    "evidence_quote": "The Explorers Club Teaching Fellowship"
+  },
+  "institution": {
+    "name": "The Explorers Club",
+    "website": "https://www.explorers.org",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.explorers.org/grants/the-explorers-club-teaching-fellowship/",
+  "source_url": "https://www.explorers.org/grants/the-explorers-club-teaching-fellowship/",
+  "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+  "location": {
+    "city": null,
+    "country": null,
+    "country_code": null
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "K-12 education, exploration and field science",
+  "seniority": "K-12 classroom teachers",
+  "qualifications": [
+    "Current K-12 classroom teacher fluent in English",
+    "Program page states eligibility for teachers in the United States, Canada and Mexico (another page says all teachers fluent in English)"
+  ],
+  "skills": [],
+  "description_short": "The Explorers Club Teaching Fellowship selects current K-12 classroom teachers to join an expedition as team members; public and Title I school teachers are especially encouraged to apply.",
+  "published_at": null,
+  "deadline": {
+    "value": "2027-01-04",
+    "timezone": null,
+    "evidence_url": "https://www.explorers.org/grants/",
+    "evidence_quote": "Applications are due January 4, 2027"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Explorers Club grants page (seen in search results): Teacher Fellowship applications are due January 4, 2027",
+    "Program page: next cycle opens mid-November 2026",
+    "Deadline 2027-01-04 is after 2026-12-21 (today 2026-12-01)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search and confirmed on the official domain, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are text shown in web-search result excerpts; re-check them word-for-word on the live page before publishing",
+    "Eligibility geography differs between pages (North America vs all English-fluent teachers); confirm before publishing",
+    "Expedition destination/length not recorded",
+    "The deadline appears only on the grants overview page, not on the fellowship page itself",
+    "Compensation/funding not recorded: verify on the official page before quoting any amount",
+    "Employment type not quoted on an official page, set to unspecified"
+  ],
+  "discovered_at": "2026-12-01T06:00:00.000Z",
+  "last_verified_at": "2026-12-01T03:04:18.926Z",
+  "id": "opp_1418b7610abd9fe6",
+  "fingerprint": "3e40bb2e9de60db2",
+  "content_hash": "sha256:1cc8409fac7daa889e8b52c753d8174331ac52f56312a8ea05c0251cfb35614a"
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "phd",
+  "title": {
+    "value": "19th cohort of the Doctorate in Social Sciences",
+    "evidence_url": "https://www.udg.mx/en/node/86449",
+    "evidence_quote": "19th cohort of the Doctorate in Social Sciences"
+  },
+  "institution": {
+    "name": "Universidad de Guadalajara, Centro Universitario de Ciencias Sociales y Humanidades (CUCSH)",
+    "website": "https://www.udg.mx",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.udg.mx/en/node/86449",
+  "source_url": "https://www.udg.mx/en/node/86449",
+  "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+  "location": {
+    "city": null,
+    "country": null,
+    "country_code": null
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Social sciences",
+  "seniority": "Doctoral",
+  "qualifications": [
+    "Master's degree in a social science with a minimum average of 80/100 (program requirements page)",
+    "EXANI III-CENEVAL exam",
+    "Thesis pre-proposal, motivation letter, CV and two academic recommendation letters"
+  ],
+  "skills": [],
+  "description_short": "The Universidad de Guadalajara's CUCSH invites applications for the 19th cohort of its Doctorate in Social Sciences; documents are submitted digitally by email, and the EXANI III exam is required.",
+  "published_at": null,
+  "deadline": {
+    "value": "2027-01-15",
+    "timezone": "America/Mexico_City",
+    "evidence_url": "https://www.udg.mx/en/node/86449",
+    "evidence_quote": "January 15, 2027"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "UdG English listing (seen in search results): document submission period ends January 15, 2027; interview shortlist notified Friday, February 19, 2027",
+    "CUCSH call PDF (seen in search results): 'recepción de documentos del viernes 16 de octubre de 2026 al viernes 15 de enero de 2027'",
+    "Deadline 2027-01-15 is after 2026-12-21 (today 2026-12-01)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search and confirmed on the official domain, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are text shown in web-search result excerpts; re-check them word-for-word on the live page before publishing",
+    "The UdG English listing shows the opening date as 'October 16, 2020' (apparent typo for 2026); the Spanish call gives 16 October 2026",
+    "Applications are sent by email (dcs@csh.udg.mx, doctorado.ciencia.social@csh.udg.mx); the official listing page is recorded as application URL",
+    "Location assumed to be the CUCSH campus in Guadalajara but not stated in the evidence seen; left null",
+    "Program language is Spanish",
+    "Compensation/funding not recorded: verify on the official page before quoting any amount",
+    "Employment type not quoted on an official page, set to unspecified"
+  ],
+  "discovered_at": "2026-12-01T06:00:00.000Z",
+  "last_verified_at": "2026-12-01T03:06:53.436Z",
+  "id": "opp_651d8d60e910169e",
+  "fingerprint": "406218abf5bc9762",
+  "content_hash": "sha256:f21ebb1a0d3f1ab93b7b4e1549c2cdf32c8d57fc8b9393ac44422e9defc31ce2"
+}
