@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-30T03:11:04.443Z",
+  "updated_at": "2026-12-01T03:12:12.614Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -5245,7 +5245,7 @@
       "deadline": "2026-11-30T12:00:00-08:00",
       "content_hash": "sha256:218127b94eaad3b2a56285220fd081af03e094c4e2bc09e494c4e0ba2f12cefb",
       "last_verified_at": "2026-10-17T01:55:26.471Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-17T01:55:26.634Z",
       "history": [
         {
@@ -5289,6 +5289,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-01T02:50:18.905Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-11-30T12:00:00-08:00 passed"
         }
       ],
       "offer_number": 52
@@ -6893,7 +6900,7 @@
       "deadline": "2026-11-30T23:59:00+01:00",
       "content_hash": "sha256:1f71f54325f0000239a2a07328a864a460eee47e8d68231aa2c7b771288be038",
       "last_verified_at": "2026-10-19T01:59:16.935Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-19T01:59:24.981Z",
       "history": [
         {
@@ -6937,6 +6944,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-01T02:50:18.905Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-11-30T23:59:00+01:00 passed"
         }
       ],
       "offer_number": 77
@@ -7830,7 +7844,7 @@
       "deadline": "2026-11-29",
       "content_hash": "sha256:d6acdfbe56fcf3c737b651748bdef969a0f7b2538ddd2f3fc65dbcd36f694fda",
       "last_verified_at": "2026-10-19T01:59:19.956Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-19T01:59:28.196Z",
       "history": [
         {
@@ -7874,6 +7888,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-01T02:50:18.905Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-11-29 passed"
         }
       ],
       "offer_number": 92
@@ -9669,7 +9690,7 @@
       "deadline": "2026-11-30T23:59:00+01:00",
       "content_hash": "sha256:6126cb86ea4bd3f4187268ebcb46e2bcede1009e8c6caa10016daf83282d1b8e",
       "last_verified_at": "2026-10-21T01:59:20.483Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-21T01:59:29.836Z",
       "history": [
         {
@@ -9713,6 +9734,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-01T02:50:18.905Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-11-30T23:59:00+01:00 passed"
         }
       ],
       "offer_number": 120
@@ -17230,7 +17258,7 @@
       "deadline": "2026-11-29",
       "content_hash": "sha256:5e72fc1eddd06dd453ede2bb181ada724b5919d799a1ee862beaa0fe2324ed20",
       "last_verified_at": "2026-10-26T03:04:54.671Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-26T03:04:54.792Z",
       "history": [
         {
@@ -17274,6 +17302,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-01T02:50:18.906Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-11-29 passed"
         }
       ],
       "offer_number": 233
@@ -24946,7 +24981,7 @@
       "deadline": "2026-11-30T23:59:00+11:00",
       "content_hash": "sha256:99fc69da714391b73a30149914e8988b9f9af32fd695d9c0897ceaec360abd27",
       "last_verified_at": "2026-11-01T03:14:05.059Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-01T03:14:12.519Z",
       "history": [
         {
@@ -24990,6 +25025,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-01T02:50:18.906Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-11-30T23:59:00+11:00 passed"
         }
       ],
       "offer_number": 360
@@ -26834,7 +26876,7 @@
       "deadline": "2026-11-30T23:59:00+00:00",
       "content_hash": "sha256:3a84d2fa2d73383fb503c7ef427f6bca38b3b85cfd62508d01d88fb3a4d27f41",
       "last_verified_at": "2026-11-02T03:15:41.779Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-02T03:15:54.886Z",
       "history": [
         {
@@ -26878,6 +26920,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-01T02:50:18.906Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-11-30T23:59:00+00:00 passed"
         }
       ],
       "offer_number": 390
@@ -28702,7 +28751,7 @@
       "deadline": "2026-11-30T23:59:00+00:00",
       "content_hash": "sha256:abf593c2a0ea0981e1eae265ba501eafca20438ab87451d08f6b652adb2168fd",
       "last_verified_at": "2026-11-04T05:57:34.355Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-04T05:57:34.497Z",
       "history": [
         {
@@ -28746,6 +28795,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-01T02:50:18.906Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-11-30T23:59:00+00:00 passed"
         }
       ],
       "offer_number": 419
@@ -57983,6 +58039,604 @@
         }
       ],
       "offer_number": 846
+    },
+    "opp_f04667740f53a0b2": {
+      "id": "opp_f04667740f53a0b2",
+      "fingerprint": "6659dab36c4d7e44",
+      "title": "PhD Studentships in Transformative Humanities",
+      "institution": "Durham University",
+      "city": "Durham",
+      "country": "United Kingdom",
+      "source_url": "https://dur.ac.uk/departments/academic/arts-humanities/study/postgraduate-funding/phd-studentships-in-transformative-humanities/",
+      "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+      "application_url": "https://dur.ac.uk/departments/academic/arts-humanities/study/postgraduate-funding/phd-studentships-in-transformative-humanities/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15T12:00:00+00:00",
+      "content_hash": "sha256:9832d3f94e023f4e78b6b945462e848fecd079e97440d5999d8eab51376beb9e",
+      "last_verified_at": "2026-12-01T02:53:58.485Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-01T02:53:58.666Z",
+      "history": [
+        {
+          "at": "2026-12-01T02:53:58.666Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-01T02:53:58.666Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-01T03:12:11.056Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-01T03:12:11.056Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-01T03:12:11.277Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-01T03:12:11.277Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 866
+    },
+    "opp_41289f0cb72e6633": {
+      "id": "opp_41289f0cb72e6633",
+      "fingerprint": "bddeca616aa4195d",
+      "title": "Individual Research Fellowships (IRF)",
+      "institution": "Social Science Research Council (SSRC), African Peacebuilding and Developmental Dynamics (APDD) program",
+      "city": null,
+      "country": null,
+      "source_url": "https://www.ssrc.org/programs/african-peacebuilding-and-developmental-dynamics-apdd/individual-research-fellowships/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.ssrc.org/programs/african-peacebuilding-and-developmental-dynamics-apdd/individual-research-fellowships/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:520b43e4812fc55e8ea8e39c9dc070fc3e692fa9f89358e4ab6c1e8e0f761c33",
+      "last_verified_at": "2026-12-01T02:54:24.805Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-01T02:54:24.988Z",
+      "history": [
+        {
+          "at": "2026-12-01T02:54:24.988Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-01T02:54:24.988Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-01T03:12:09.155Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-01T03:12:09.155Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-01T03:12:09.421Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-01T03:12:09.422Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 862
+    },
+    "opp_0a04e9e4285e818e": {
+      "id": "opp_0a04e9e4285e818e",
+      "fingerprint": "5bc9a2688995faac",
+      "title": "Post-Doctoral Position",
+      "institution": "UChicago/UCEMA Joint Initiative for Latin American Experimental Economics (JILAEE)",
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "source_url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=111477694",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.aeaweb.org/joe/listing.php?JOE_ID=111477694",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:a49e9a9593999bf134705565debbb30939a8954f06f5458247103e7a875549e8",
+      "last_verified_at": "2026-12-01T02:54:25.195Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-01T02:54:25.374Z",
+      "history": [
+        {
+          "at": "2026-12-01T02:54:25.374Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-01T02:54:25.375Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_3dfbbbabb2ba14c2": {
+      "id": "opp_3dfbbbabb2ba14c2",
+      "fingerprint": "4fd1ab4dbb89aef3",
+      "title": "Willem F. Duisenberg Fellowship",
+      "institution": "Netherlands Institute for Advanced Study in the Humanities and Social Sciences (NIAS-KNAW)",
+      "city": null,
+      "country": null,
+      "source_url": "https://nias.knaw.nl/fellowships/willem-f-duisenberg-fellowship",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://nias.knaw.nl/application-for-a-duisenbergfellowship",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-03-15T12:00:00+01:00",
+      "content_hash": "sha256:e37a911b39b7b2cc7cea6177876cfc6231d7d17811ca9ce8a0ccaa1007c7eddc",
+      "last_verified_at": "2026-12-01T02:54:25.559Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-01T02:54:25.756Z",
+      "history": [
+        {
+          "at": "2026-12-01T02:54:25.756Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-01T02:54:25.756Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-01T03:12:12.400Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-01T03:12:12.400Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-01T03:12:12.614Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-01T03:12:12.614Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 869
+    },
+    "opp_97c3ec666bff8356": {
+      "id": "opp_97c3ec666bff8356",
+      "fingerprint": "6f1aa025915099fe",
+      "title": "Post-doctoral Fellow in High-Energy Astrophysics",
+      "institution": "The University of Hong Kong",
+      "city": "Hong Kong",
+      "country": "Hong Kong SAR, China",
+      "source_url": "https://aas.org/jobregister/ad/f31b32de",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://aas.org/jobregister/ad/f31b32de",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:c4014d437ebf4a925e3111d630749308e28f0290b37860756a0cf0cc2017722e",
+      "last_verified_at": "2026-12-01T02:57:53.741Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-01T02:57:53.923Z",
+      "history": [
+        {
+          "at": "2026-12-01T02:57:53.923Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-01T02:57:53.924Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-01T03:12:11.916Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-01T03:12:11.916Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-01T03:12:12.139Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-01T03:12:12.139Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 868
+    },
+    "opp_8cac0788cf033f9b": {
+      "id": "opp_8cac0788cf033f9b",
+      "fingerprint": "33a414b59f3e7d1d",
+      "title": "Postdoctoral Position in Galactic Dynamics",
+      "institution": "Shanghai Jiao Tong University, Department of Astronomy",
+      "city": "Shanghai",
+      "country": "China",
+      "source_url": "https://aas.org/jobregister/ad/6807ef97",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://aas.org/jobregister/ad/6807ef97",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:e201e9934c0b11074522a38b493db0e393d8208e38674d2cb82a778ce8064bee",
+      "last_verified_at": "2026-12-01T02:57:54.127Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-01T02:57:54.311Z",
+      "history": [
+        {
+          "at": "2026-12-01T02:57:54.312Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-01T02:57:54.312Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-01T03:12:10.609Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-01T03:12:10.609Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-01T03:12:10.825Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-01T03:12:10.825Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 865
+    },
+    "opp_51ea0b73fa42b4a6": {
+      "id": "opp_51ea0b73fa42b4a6",
+      "fingerprint": "aa7f9e1f9984b94d",
+      "title": "Dissertation Fellowship",
+      "institution": "Science History Institute, Beckman Center for the History of Chemistry",
+      "city": null,
+      "country": null,
+      "source_url": "https://www.sciencehistory.org/research/fellowships/apply/dissertation/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.sciencehistory.org/research/fellowships/apply/dissertation/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:283cb4a5f2aefddef22f68745622a9e4770aed455e12bda48f4b7737a6f9f6ff",
+      "last_verified_at": "2026-12-01T03:02:17.425Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-01T03:02:08.963Z",
+      "history": [
+        {
+          "at": "2026-12-01T03:02:08.963Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-01T03:02:08.964Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-01T03:02:17.631Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-01T03:12:09.668Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-01T03:12:09.668Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-01T03:12:09.900Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-01T03:12:09.900Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 863
+    },
+    "opp_3751583c19869853": {
+      "id": "opp_3751583c19869853",
+      "fingerprint": "62c43555809aaa95",
+      "title": "Geo-information Science and Earth Observation for Environmental Modelling and Management (GEM)",
+      "institution": "GEM Erasmus Mundus Joint Master consortium (coordinated by ITC, University of Twente)",
+      "city": null,
+      "country": null,
+      "source_url": "https://www.gem-msc.eu/apply-to-gem/",
+      "source_list_url": "https://fellowshipsguide.com/category/bs-ms-scholarships/",
+      "application_url": "https://www.gem-msc.eu/apply-to-gem/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15T23:59:00+01:00",
+      "content_hash": "sha256:7a6df3af321a43806350319a630963dd90e8f14d1e66814cb19ac5a7bd899c27",
+      "last_verified_at": "2026-12-01T03:03:13.803Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-01T03:03:14.036Z",
+      "history": [
+        {
+          "at": "2026-12-01T03:03:14.036Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-01T03:03:14.036Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-01T03:12:11.507Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-01T03:12:11.507Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-01T03:12:11.712Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-01T03:12:11.712Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 867
+    },
+    "opp_1418b7610abd9fe6": {
+      "id": "opp_1418b7610abd9fe6",
+      "fingerprint": "3e40bb2e9de60db2",
+      "title": "The Explorers Club Teaching Fellowship",
+      "institution": "The Explorers Club",
+      "city": null,
+      "country": null,
+      "source_url": "https://www.explorers.org/grants/the-explorers-club-teaching-fellowship/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.explorers.org/grants/the-explorers-club-teaching-fellowship/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-04",
+      "content_hash": "sha256:1cc8409fac7daa889e8b52c753d8174331ac52f56312a8ea05c0251cfb35614a",
+      "last_verified_at": "2026-12-01T03:04:18.926Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-01T03:04:19.132Z",
+      "history": [
+        {
+          "at": "2026-12-01T03:04:19.132Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-01T03:04:19.132Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-01T03:12:08.711Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-01T03:12:08.711Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-01T03:12:08.923Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-01T03:12:08.924Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 861
+    },
+    "opp_651d8d60e910169e": {
+      "id": "opp_651d8d60e910169e",
+      "fingerprint": "406218abf5bc9762",
+      "title": "19th cohort of the Doctorate in Social Sciences",
+      "institution": "Universidad de Guadalajara, Centro Universitario de Ciencias Sociales y Humanidades (CUCSH)",
+      "city": null,
+      "country": null,
+      "source_url": "https://www.udg.mx/en/node/86449",
+      "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+      "application_url": "https://www.udg.mx/en/node/86449",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:f21ebb1a0d3f1ab93b7b4e1549c2cdf32c8d57fc8b9393ac44422e9defc31ce2",
+      "last_verified_at": "2026-12-01T03:06:53.436Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-01T03:06:53.657Z",
+      "history": [
+        {
+          "at": "2026-12-01T03:06:53.657Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-01T03:06:53.657Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-01T03:12:10.149Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-01T03:12:10.149Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-01T03:12:10.402Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-01T03:12:10.402Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 864
     }
   },
   "seen_urls": {
@@ -59175,7 +59829,18 @@
     "https://tmu-hr.tmu.edu.tw/en/assistant-associate-or-full-professor-in-ph-d-program-in-global-health-and-security": "opp_bd8b263b5f0e6c28",
     "https://ucd.ie/economics/study/phd/application": "opp_7109812618a2ac63",
     "https://ucd.ie/spire/study/prospectivephdstudents/iseulthonohandoctoralscholarship": "opp_809aa73beb25447f",
-    "https://s.u-tokyo.ac.jp/en/recruit/index.html": "opp_f2b06f535ccd3261"
+    "https://s.u-tokyo.ac.jp/en/recruit/index.html": "opp_f2b06f535ccd3261",
+    "https://dur.ac.uk/departments/academic/arts-humanities/study/postgraduate-funding/phd-studentships-in-transformative-humanities": "opp_f04667740f53a0b2",
+    "https://ssrc.org/programs/african-peacebuilding-and-developmental-dynamics-apdd/individual-research-fellowships": "opp_41289f0cb72e6633",
+    "https://aeaweb.org/joe/listing.php?JOE_ID=111477694": "opp_0a04e9e4285e818e",
+    "https://nias.knaw.nl/fellowships/willem-f-duisenberg-fellowship": "opp_3dfbbbabb2ba14c2",
+    "https://nias.knaw.nl/application-for-a-duisenbergfellowship": "opp_3dfbbbabb2ba14c2",
+    "https://aas.org/jobregister/ad/f31b32de": "opp_97c3ec666bff8356",
+    "https://aas.org/jobregister/ad/6807ef97": "opp_8cac0788cf033f9b",
+    "https://sciencehistory.org/research/fellowships/apply/dissertation": "opp_51ea0b73fa42b4a6",
+    "https://gem-msc.eu/apply-to-gem": "opp_3751583c19869853",
+    "https://explorers.org/grants/the-explorers-club-teaching-fellowship": "opp_1418b7610abd9fe6",
+    "https://udg.mx/en/node/86449": "opp_651d8d60e910169e"
   },
-  "last_offer_number": 860
+  "last_offer_number": 869
 }
