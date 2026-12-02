@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "scholarship",
+  "title": {
+    "value": "Reach Oxford Scholarship",
+    "evidence_url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships/reach-oxford",
+    "evidence_quote": "Reach Oxford Scholarship"
+  },
+  "institution": {
+    "name": "University of Oxford",
+    "website": "https://www.ox.ac.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships/reach-oxford",
+  "source_url": "https://www.scholars4dev.com/reach-oxford-undergraduate-scholarships-for-developing-country-students/",
+  "source_list_url": "https://fellowshipsguide.com/category/bs-ms-scholarships/",
+  "location": {
+    "city": "Oxford",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Undergraduate study (any Oxford course)",
+  "seniority": "Undergraduate applicants",
+  "qualifications": [
+    "Students from low-income countries who hold an offer of a place at Oxford for 2027 entry"
+  ],
+  "skills": [],
+  "description_short": "The University of Oxford's Reach Oxford Scholarship supports undergraduates from low-income countries; only applicants who have received an offer of a place at Oxford can be considered.",
+  "published_at": null,
+  "deadline": {
+    "value": "2027-01-26T12:00:00+00:00",
+    "timezone": "Europe/London",
+    "evidence_url": "https://www.ox.ac.uk/admissions/undergraduate/fees-and-funding/oxford-bursaries-and-scholarships/reach-oxford",
+    "evidence_quote": "26 January 2027"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official Oxford page (seen in search results) gives the 2027-entry deadline as 12 noon (UK time) on 26 January 2027",
+    "Same page says selection for applicants who apply by the deadline takes place in April 2027",
+    "Deadline 2027-01-26 is after 2026-12-22 (today 2026-12-02)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment, and the page says 2027 application details will be posted in January 2027"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "Found by wider web search (scholars4dev.com), not on an approved source list; all approved sources were unreachable from this environment, so source_list_url is the closest approved category",
+    "Evidence quotes are text shown in web-search result excerpts; re-check them word-for-word on the live page before publishing",
+    "The official page says how-to-apply details for 2027 entry will be posted in January 2027, so the scholarship form may not be live yet",
+    "Award content (fees, living costs, airfare) was shown in excerpts but not quoted verbatim; not recorded",
+    "Listing date of the source page unknown; freshness could not be confirmed",
+    "Employment type not applicable/not quoted, set to unspecified"
+  ],
+  "discovered_at": "2026-12-02T06:00:00.000Z",
+  "last_verified_at": "2026-12-02T02:58:27.257Z",
+  "id": "opp_7dcf031e1418c144",
+  "fingerprint": "50caa1000a51c384",
+  "content_hash": "sha256:7d71beb0a8f296f62e406410fc3e75820fd75a771228e845ff914066a9e72907"
+}
