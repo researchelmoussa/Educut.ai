@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-02T03:15:13.660Z",
+  "updated_at": "2026-12-03T03:08:12.635Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -602,7 +602,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:be1be83cbd086d6345fc0b439b5120ab076acd38275ac9edf041f796301b3620",
       "last_verified_at": "2026-10-12T07:05:04.677Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-13T10:30:34.784Z",
       "history": [
         {
@@ -646,6 +646,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.034Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 10
@@ -2398,7 +2405,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:e49926c34e5c789acdd74e70cf6d5cae4e0e4bed003a1737f663bbb1228f25eb",
       "last_verified_at": "2026-10-15T01:55:31.622Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-15T01:55:31.812Z",
       "history": [
         {
@@ -2442,6 +2449,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.034Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 31
@@ -6135,7 +6149,7 @@
       "deadline": "2026-12-02T14:00:00-05:00",
       "content_hash": "sha256:1db04e4463bdd5fb0ec54f2fbaea3300d72fa6d60310fc1a22ebea6687eeb0b4",
       "last_verified_at": "2026-10-17T02:02:27.350Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-17T02:02:27.513Z",
       "history": [
         {
@@ -6179,6 +6193,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.034Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-02T14:00:00-05:00 passed"
         }
       ],
       "offer_number": 65
@@ -7369,7 +7390,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:0a461033d142bedc34226c1306112552761bb59074bbd407f1a0aa069110282a",
       "last_verified_at": "2026-10-19T01:59:18.330Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-19T01:59:26.468Z",
       "history": [
         {
@@ -7413,6 +7434,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.034Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 84
@@ -7748,7 +7776,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:182494ea00ab3f087b8c33c24f5fc4d341ba3315e96d40a616daaa5c2e00a351",
       "last_verified_at": "2026-10-19T01:59:19.548Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-19T01:59:27.804Z",
       "history": [
         {
@@ -7792,6 +7820,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.034Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 90
@@ -9065,7 +9100,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:94e402645002b174ad66bcb090745931334ae3955139bb579437ffb8e6d63524",
       "last_verified_at": "2026-10-20T01:59:20.335Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-20T01:59:26.948Z",
       "history": [
         {
@@ -9109,6 +9144,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.034Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 110
@@ -9189,7 +9231,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:b12e25c5f8cf018b025ade9202c3c43bca2420be856591fc297669c4ba3430b3",
       "last_verified_at": "2026-10-20T01:59:20.670Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-20T01:59:27.303Z",
       "history": [
         {
@@ -9233,6 +9275,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 112
@@ -12344,7 +12393,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:4afa2832c13b18fda600ff2694e2168a2e14a8a4aa22d405d57c4a00aa35f4db",
       "last_verified_at": "2026-10-22T02:01:00.722Z",
-      "pipeline_status": "NEEDS_REVIEW",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-22T02:01:23.394Z",
       "history": [
         {
@@ -12360,6 +12409,13 @@
           "to": "NEEDS_REVIEW",
           "actor": "opportunity-scout",
           "reason": "application_status=NEEDS_REVIEW"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "NEEDS_REVIEW",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ]
     },
@@ -13800,7 +13856,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:f3bc36e7a790155206a8fdb5371dd1df7b0f044ffe8c6f52e1d19b4b76c80791",
       "last_verified_at": "2026-10-24T02:05:02.757Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-24T02:05:12.741Z",
       "history": [
         {
@@ -13844,6 +13900,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 179
@@ -14662,7 +14725,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:0fea28595ab66c91238ba507dceb7023da07a691391e4dd3a3bc4e5de7ddf4f6",
       "last_verified_at": "2026-10-24T02:05:04.508Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-24T02:05:14.702Z",
       "history": [
         {
@@ -14706,6 +14769,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 192
@@ -15557,7 +15627,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:aeb6e71576340d35f632384284b382540b94761425670edb21cc02d1ddfa5c37",
       "last_verified_at": "2026-10-25T03:02:55.930Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-25T03:03:05.761Z",
       "history": [
         {
@@ -15601,6 +15671,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 205
@@ -16653,7 +16730,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:76a93313622b83788ff93983b41ede7b19eaa24fb0c719cf0a22a2877c03adca",
       "last_verified_at": "2026-10-26T02:59:55.035Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-26T02:59:55.170Z",
       "history": [
         {
@@ -16697,6 +16774,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 222
@@ -17163,7 +17247,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:3348cea6c6ea96437dace501ef8aacd5a9e692d95aae49f4bcb10c6406bac6cd",
       "last_verified_at": "2026-10-26T03:04:53.844Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-26T03:04:53.985Z",
       "history": [
         {
@@ -17207,6 +17291,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 230
@@ -18169,7 +18260,7 @@
       "deadline": "2026-12-02T12:00:00+00:00",
       "content_hash": "sha256:170f27fc58887d76c30afcee239ffd9c70d7870a7d7f8beb63ca43daeb02caec",
       "last_verified_at": "2026-10-27T03:01:49.719Z",
-      "pipeline_status": "UNDER_REVIEW",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-27T03:01:49.851Z",
       "history": [
         {
@@ -18199,6 +18290,13 @@
           "to": "UNDER_REVIEW",
           "actor": "validator",
           "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "UNDER_REVIEW",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-02T12:00:00+00:00 passed"
         }
       ],
       "offer_number": 246
@@ -18313,7 +18411,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:71823debd86974a3b1959c34a2aa2069863592956345d80070b8c8204e7b8f0f",
       "last_verified_at": "2026-10-27T03:01:50.637Z",
-      "pipeline_status": "UNDER_REVIEW",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-27T03:01:50.801Z",
       "history": [
         {
@@ -18343,6 +18441,13 @@
           "to": "UNDER_REVIEW",
           "actor": "validator",
           "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "UNDER_REVIEW",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 249
@@ -20222,7 +20327,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:66f23b9082fd31b8ded4a2b64e37bb86fd183ff390fd2e1e2a500c513948b1b3",
       "last_verified_at": "2026-10-28T03:03:20.785Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-28T03:03:20.923Z",
       "history": [
         {
@@ -20266,6 +20371,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 284
@@ -22283,7 +22395,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:5a31fe682ae5afa8cac24b6bfaab0f9c536481446957846f9103a5d1c0d0f2c5",
       "last_verified_at": "2026-10-30T03:20:12.638Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-30T03:20:23.571Z",
       "history": [
         {
@@ -22327,6 +22439,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 316
@@ -24108,7 +24227,7 @@
       "deadline": "2026-12-02T17:00:00+09:00",
       "content_hash": "sha256:b8c85d00cf228addefad655a19e0c9bf4a797e123162eb8f1fbd44f67cfde92c",
       "last_verified_at": "2026-10-31T03:16:54.111Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-31T03:17:04.841Z",
       "history": [
         {
@@ -24152,6 +24271,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-02T17:00:00+09:00 passed"
         }
       ],
       "offer_number": 344
@@ -26947,7 +27073,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:4cf51ed2ab2571ddbf802721c70c347614ddd9e52805619f9a0ab015c176f4d2",
       "last_verified_at": "2026-11-02T03:15:43.221Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-02T03:15:54.713Z",
       "history": [
         {
@@ -26991,6 +27117,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 389
@@ -27278,7 +27411,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:25c6ebe7dc6908dff738349c2ce8af06ff64cc53a7c67e44649d19228cebfd4f",
       "last_verified_at": "2026-11-02T03:15:42.764Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-02T03:15:55.674Z",
       "history": [
         {
@@ -27322,6 +27455,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 394
@@ -27843,7 +27983,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:375677370d38d18c70d5cfb1ccec27aeb8d8ca792f9a42c0ebc78771227aa1f9",
       "last_verified_at": "2026-11-04T05:52:11.084Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-04T05:52:11.232Z",
       "history": [
         {
@@ -27887,6 +28027,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 403
@@ -27905,7 +28052,7 @@
       "deadline": "2026-12-02T13:00:00-08:00",
       "content_hash": "sha256:e3bc46afffdf854c41331abd862da6036406a48029d61327e171f1e6fc237582",
       "last_verified_at": "2026-11-04T05:52:11.369Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-04T05:52:11.492Z",
       "history": [
         {
@@ -27949,6 +28096,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-02T13:00:00-08:00 passed"
         }
       ],
       "offer_number": 404
@@ -30364,7 +30518,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:a8e3a611cc8a578f133a1899dc070e3ee1dfe9735415bc2e651a11a89f98cd93",
       "last_verified_at": "2026-11-07T02:56:17.371Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-05T03:11:11.678Z",
       "history": [
         {
@@ -30450,6 +30604,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 442
@@ -30716,7 +30877,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:62a61965d68af22c79b3f8272b2a5c24d56160dac805399f77f267d3fd9c0ea6",
       "last_verified_at": "2026-11-08T02:58:33.365Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-08T02:58:39.315Z",
       "history": [
         {
@@ -30760,6 +30921,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 447
@@ -30902,7 +31070,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:061e863ea8d8817672fc62e36078b586c83a1411df8256e5c3ba714ab0877112",
       "last_verified_at": "2026-11-08T02:58:32.861Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-08T02:58:39.775Z",
       "history": [
         {
@@ -30946,6 +31114,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 450
@@ -31059,7 +31234,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:eeb066f60213557f8eb08fa3ebd1745933a03b85759dd6ce686ab53b814b1852",
       "last_verified_at": "2026-11-08T03:01:46.607Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-08T03:01:37.853Z",
       "history": [
         {
@@ -31110,6 +31285,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 452
@@ -31383,7 +31565,7 @@
       "deadline": "2026-12-01",
       "content_hash": "sha256:ecc72ac21ea2ba59c5e53151f62fba971f4ddfc17ce06e2e231096d6d554be6f",
       "last_verified_at": "2026-11-08T03:01:39.188Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-08T03:01:39.326Z",
       "history": [
         {
@@ -31427,6 +31609,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-03T02:50:59.035Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-01 passed"
         }
       ],
       "offer_number": 457
@@ -59281,6 +59470,431 @@
         }
       ],
       "offer_number": 872
+    },
+    "opp_7cbe2804049eeba2": {
+      "id": "opp_7cbe2804049eeba2",
+      "fingerprint": "8e739c806b155635",
+      "title": "Postdoctoral Research Associate",
+      "institution": "Queen Mary University of London, School of Mathematical Sciences",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTU568/postdoctoral-research-associate",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTU568/postdoctoral-research-associate",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-22",
+      "content_hash": "sha256:0bc3351fe9eb8a9fb23412f70c68a05966bf5d32eb05fb52466d9d85ca6ffe08",
+      "last_verified_at": "2026-12-03T03:05:18.016Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-03T02:57:31.447Z",
+      "history": [
+        {
+          "at": "2026-12-03T02:57:31.447Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-03T02:57:31.448Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-03T03:05:05.656Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-03T03:05:18.179Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-03T03:08:12.403Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-03T03:08:12.404Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-03T03:08:12.634Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-03T03:08:12.635Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 881
+    },
+    "opp_191b59c8066660e9": {
+      "id": "opp_191b59c8066660e9",
+      "fingerprint": "c8f88003d4df57db",
+      "title": "Postdoctoral Research Associate/Postdoctoral Research Fellow",
+      "institution": "University of Exeter, Faculty of Environment, Science and Economy",
+      "city": "Penryn",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTR794/postdoctoral-research-associate-postdoctoral-research-fellow",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTR794/postdoctoral-research-associate-postdoctoral-research-fellow",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-13",
+      "content_hash": "sha256:3b1f98c4232d93bb1446805797b42de482c3ef5c1ec98fc71f4c85bf117ce693",
+      "last_verified_at": "2026-12-03T03:05:17.632Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-03T02:57:31.629Z",
+      "history": [
+        {
+          "at": "2026-12-03T02:57:31.629Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-03T02:57:31.629Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-03T03:05:05.318Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-03T03:05:17.815Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-03T03:08:12.027Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-03T03:08:12.027Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-03T03:08:12.207Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-03T03:08:12.207Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 880
+    },
+    "opp_945819886fae57a5": {
+      "id": "opp_945819886fae57a5",
+      "fingerprint": "c5b679252c8963ae",
+      "title": "Research Associate/Fellow: Digital Chemistry and Chemputation",
+      "institution": "University of Glasgow, School of Chemistry",
+      "city": "Glasgow",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTR118/research-associate-fellow-digital-chemistry-and-chemputation",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTR118/research-associate-fellow-digital-chemistry-and-chemputation",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-07",
+      "content_hash": "sha256:7eb7d75893291c4bd79001acc408d1ad08ca8fec06c56cf590aaa8d355b49d0a",
+      "last_verified_at": "2026-12-03T03:05:04.480Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-03T02:59:21.380Z",
+      "history": [
+        {
+          "at": "2026-12-03T02:59:21.380Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-03T02:59:21.380Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-03T03:05:04.651Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-03T03:08:11.215Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-03T03:08:11.216Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-03T03:08:11.392Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-03T03:08:11.392Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 878
+    },
+    "opp_a0eb2efcd54eadcc": {
+      "id": "opp_a0eb2efcd54eadcc",
+      "fingerprint": "b1b11e774d42f9e2",
+      "title": "Research Assistant/Research Associate (Fixed Term)",
+      "institution": "University of Cambridge (ai@cam and the Bennett School of Public Policy)",
+      "city": "Cambridge",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTU533/research-assistant-research-associate-fixed-term",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTU533/research-assistant-research-associate-fixed-term",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-07",
+      "content_hash": "sha256:c8d53b75023a687b3a8a616ccd1a8520517e0e291169998c3e810c8b929c9550",
+      "last_verified_at": "2026-12-03T03:05:04.822Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-03T02:59:21.556Z",
+      "history": [
+        {
+          "at": "2026-12-03T02:59:21.556Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-03T02:59:21.556Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-03T03:05:04.995Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-03T03:08:11.614Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-03T03:08:11.614Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-03T03:08:11.815Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-03T03:08:11.816Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 879
+    },
+    "opp_328714e300865c6e": {
+      "id": "opp_328714e300865c6e",
+      "fingerprint": "5c100fc5cbffef88",
+      "title": "INTERACT-Africa Credit-Seeking Postgraduate Mobility Scholarships (Cohort 3, 2026/2027)",
+      "institution": "INTERACT-Africa Project (EU-funded), Moi University",
+      "city": null,
+      "country": "Kenya",
+      "source_url": "https://mu.ac.ke/index.php/2026/11/17/call-for-applications-interact-africa-credit-seeking-postgraduate-mobility-scholarships-cohort-3-2026-2027/",
+      "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+      "application_url": "https://mu.ac.ke/index.php/2026/11/17/call-for-applications-interact-africa-credit-seeking-postgraduate-mobility-scholarships-cohort-3-2026-2027/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-01T23:59:00+03:00",
+      "content_hash": "sha256:fefe71db533aa6e814e09af1d929fa01aa9e4f5347798cda550ed6872a91e528",
+      "last_verified_at": "2026-12-03T03:05:17.300Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-03T03:01:14.159Z",
+      "history": [
+        {
+          "at": "2026-12-03T03:01:14.159Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-03T03:01:14.159Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-03T03:05:17.456Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-03T03:08:10.825Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-03T03:08:10.825Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-03T03:08:11.027Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-03T03:08:11.027Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 877
+    },
+    "opp_0142e1737109d96f": {
+      "id": "opp_0142e1737109d96f",
+      "fingerprint": "875247d6456cd194",
+      "title": "Early-Career Research Fellowships",
+      "institution": "African Research Universities Alliance (ARUA)",
+      "city": null,
+      "country": null,
+      "source_url": "https://arua.org/early-career-research-fellowships/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://arua.org/early-career-research-fellowships/",
+      "application_status": "NEEDS_REVIEW",
+      "deadline": null,
+      "content_hash": "sha256:271edb7a1ded269f61c4ac210a5561223273f71d50f03960127551c103fd4db5",
+      "last_verified_at": "2026-12-03T03:04:07.577Z",
+      "pipeline_status": "NEEDS_REVIEW",
+      "first_seen": "2026-12-03T03:04:12.006Z",
+      "history": [
+        {
+          "at": "2026-12-03T03:04:12.006Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-03T03:04:12.007Z",
+          "from": "DISCOVERED",
+          "to": "NEEDS_REVIEW",
+          "actor": "opportunity-scout",
+          "reason": "application_status=NEEDS_REVIEW"
+        }
+      ]
+    },
+    "opp_e785ef3672cd0852": {
+      "id": "opp_e785ef3672cd0852",
+      "fingerprint": "133f76bfb4122ad1",
+      "title": "MathQuEST Postdoctoral Researcher on Towards a Quantum PCP Theorem",
+      "institution": "The University of Sydney, ARC Centre of Excellence in Mathematics for Quantum Era Security and Trust (MathQuEST)",
+      "city": "Sydney",
+      "country": "Australia",
+      "source_url": "https://researchersjob.com/?p=156600",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": null,
+      "application_status": "NEEDS_REVIEW",
+      "deadline": null,
+      "content_hash": "sha256:4a47aa95516b845f0809b91c0b82874431fe946f4930f38fa360d3e0f5652e51",
+      "last_verified_at": "2026-12-03T03:04:07.745Z",
+      "pipeline_status": "NEEDS_REVIEW",
+      "first_seen": "2026-12-03T03:04:12.170Z",
+      "history": [
+        {
+          "at": "2026-12-03T03:04:12.170Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-03T03:04:12.170Z",
+          "from": "DISCOVERED",
+          "to": "NEEDS_REVIEW",
+          "actor": "opportunity-scout",
+          "reason": "application_status=NEEDS_REVIEW"
+        }
+      ]
     }
   },
   "seen_urls": {
@@ -60496,7 +61110,14 @@
     "https://vacancyedu.com/2026/11/27/phd-degree-17-fully-funded-at-university-of-nottingham-nottingham-england": "opp_c4a9bd58c21d555a",
     "https://jobs.nottingham.ac.uk/vacancies.aspx?cat=599&type=10": "opp_c4a9bd58c21d555a",
     "https://vacancyedu.com/2026/11/25/postdoctoral-fellowship-08-at-university-of-leeds-west-yorkshire-england-2": "opp_b00b763923ec2426",
-    "https://jobs.leeds.ac.uk/vacancies.aspx?cat=741&type=8": "opp_b00b763923ec2426"
+    "https://jobs.leeds.ac.uk/vacancies.aspx?cat=741&type=8": "opp_b00b763923ec2426",
+    "https://jobs.ac.uk/job/DTU568/postdoctoral-research-associate": "opp_7cbe2804049eeba2",
+    "https://jobs.ac.uk/job/DTR794/postdoctoral-research-associate-postdoctoral-research-fellow": "opp_191b59c8066660e9",
+    "https://jobs.ac.uk/job/DTR118/research-associate-fellow-digital-chemistry-and-chemputation": "opp_945819886fae57a5",
+    "https://jobs.ac.uk/job/DTU533/research-assistant-research-associate-fixed-term": "opp_a0eb2efcd54eadcc",
+    "https://mu.ac.ke/index.php/2026/11/17/call-for-applications-interact-africa-credit-seeking-postgraduate-mobility-scholarships-cohort-3-2026-2027": "opp_328714e300865c6e",
+    "https://arua.org/early-career-research-fellowships": "opp_0142e1737109d96f",
+    "https://researchersjob.com/?p=156600": "opp_e785ef3672cd0852"
   },
-  "last_offer_number": 876
+  "last_offer_number": 881
 }
