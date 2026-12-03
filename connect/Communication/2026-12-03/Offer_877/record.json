@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "scholarship",
+  "title": {
+    "value": "INTERACT-Africa Credit-Seeking Postgraduate Mobility Scholarships (Cohort 3, 2026/2027)",
+    "evidence_url": "https://mu.ac.ke/index.php/2026/11/17/call-for-applications-interact-africa-credit-seeking-postgraduate-mobility-scholarships-cohort-3-2026-2027/",
+    "evidence_quote": "Call for Applications: INTERACT-Africa Credit-Seeking Postgraduate Mobility Scholarships (Cohort 3, 2026/2027)"
+  },
+  "institution": {
+    "name": "INTERACT-Africa Project (EU-funded), Moi University",
+    "website": "https://interactafrica.mu.ac.ke",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://mu.ac.ke/index.php/2026/11/17/call-for-applications-interact-africa-credit-seeking-postgraduate-mobility-scholarships-cohort-3-2026-2027/",
+  "source_url": "https://mu.ac.ke/index.php/2026/11/17/call-for-applications-interact-africa-credit-seeking-postgraduate-mobility-scholarships-cohort-3-2026-2027/",
+  "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+  "location": {
+    "city": null,
+    "country": "Kenya",
+    "country_code": "KE"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Postgraduate (MSc and PhD) dissertation/thesis research mobility",
+  "seniority": "Master's and PhD students",
+  "qualifications": [
+    "Master's or PhD student currently enrolled at an accredited African university (per the call excerpt)",
+    "Research is carried out at a partner host institution outside the applicant's country of citizenship or residence (per the call excerpt)"
+  ],
+  "skills": [],
+  "description_short": "INTERACT-Africa call for credit-seeking postgraduate mobility scholarships (PhD and MSc) for students enrolled at African universities, hosted by Moi University, Mbarara University of Science and Technology, Sokoine University of Agriculture or Addis Ababa University.",
+  "published_at": {
+    "value": "2026-11-17",
+    "evidence_url": "https://mu.ac.ke/index.php/2026/11/17/call-for-applications-interact-africa-credit-seeking-postgraduate-mobility-scholarships-cohort-3-2026-2027/",
+    "evidence_quote": "mu.ac.ke/index.php/2026/11/17/call-for-applications-interact-africa-credit-seeking-postgraduate-mobility-scholarships-cohort-3-2026-2027"
+  },
+  "deadline": {
+    "value": "2027-01-01T23:59:00+03:00",
+    "timezone": "Africa/Nairobi",
+    "evidence_url": "https://mu.ac.ke/index.php/2026/11/17/call-for-applications-interact-africa-credit-seeking-postgraduate-mobility-scholarships-cohort-3-2026-2027/",
+    "evidence_quote": "Application Deadline: 1st January 2027, before midnight (11:59 PM EAT)"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official Moi University call page dated 17 November 2026 (seen in search results) gives the deadline 1st January 2027, 11:59 PM EAT",
+    "Call states the scholarships are scheduled to commence in February 2027",
+    "Deadline 2027-01-01 is after 2026-12-23 (today 2026-12-03)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress refused the hosts); found by web search on the official domain, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are text shown in web-search result excerpts; re-check them word-for-word on the live page before publishing",
+    "published_at evidence is the dated URL path of the official post (2026/11/17), not on-page text",
+    "Host institutions are in Kenya, Uganda, Tanzania and Ethiopia; country recorded as Kenya (Moi University, the publishing institution); city left null",
+    "Search summary mentioned monthly stipends (PhD and MSc rates), insurance and research support; compensation left null until the exact wording is checked",
+    "Application procedure/portal link not seen; application_url is the official call page"
+  ],
+  "discovered_at": "2026-12-03T06:00:00.000Z",
+  "last_verified_at": "2026-12-03T03:05:17.300Z",
+  "id": "opp_328714e300865c6e",
+  "fingerprint": "5c100fc5cbffef88",
+  "content_hash": "sha256:fefe71db533aa6e814e09af1d929fa01aa9e4f5347798cda550ed6872a91e528"
+}
