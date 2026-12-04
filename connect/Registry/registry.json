@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-03T03:08:12.635Z",
+  "updated_at": "2026-12-04T03:01:33.977Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -10166,7 +10166,7 @@
       "deadline": "2026-12-03T17:00:00+09:00",
       "content_hash": "sha256:aa50c3ca1dfa8d27658c17edf5e3692711c9de149a3843677ecf4b555d4fcdfe",
       "last_verified_at": "2026-10-21T01:59:21.695Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-21T01:59:31.121Z",
       "history": [
         {
@@ -10210,6 +10210,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-04T02:49:38.522Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-03T17:00:00+09:00 passed"
         }
       ],
       "offer_number": 125
@@ -10414,7 +10421,7 @@
       "deadline": "2026-12-03T17:00:00-05:00",
       "content_hash": "sha256:4f596332c97fdec3186ce02d14de273ee35e6e14c3f120bdc3178ad3335288fe",
       "last_verified_at": "2026-10-21T01:59:22.481Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-21T01:59:31.957Z",
       "history": [
         {
@@ -10458,6 +10465,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-04T02:49:38.522Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-03T17:00:00-05:00 passed"
         }
       ],
       "offer_number": 129
@@ -11083,7 +11097,7 @@
       "deadline": "2026-12-02",
       "content_hash": "sha256:cdcd9b8e57e25b5b1f0feda34ed9d3cfb8f58c965254feefb2f2bb42fe8cbed1",
       "last_verified_at": "2026-10-22T02:01:01.955Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-22T02:01:20.015Z",
       "history": [
         {
@@ -11127,6 +11141,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-04T02:49:38.522Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-02 passed"
         }
       ],
       "offer_number": 139
@@ -17316,7 +17337,7 @@
       "deadline": "2026-12-02",
       "content_hash": "sha256:e1e1b074d717039ff3389f35867ec95e2501d62cb356903fd27640a5a51a3573",
       "last_verified_at": "2026-10-26T03:04:54.119Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-26T03:04:54.245Z",
       "history": [
         {
@@ -17360,6 +17381,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-04T02:49:38.522Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-02 passed"
         }
       ],
       "offer_number": 231
@@ -22085,7 +22113,7 @@
       "deadline": "2026-12-02",
       "content_hash": "sha256:bcaed34491b47f0d75e731917df60960cce4e9649305b0604bb2ef5f490a7804",
       "last_verified_at": "2026-10-30T03:20:12.038Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-30T03:20:22.878Z",
       "history": [
         {
@@ -22129,6 +22157,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-04T02:49:38.523Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-02 passed"
         }
       ],
       "offer_number": 311
@@ -30629,7 +30664,7 @@
       "deadline": "2026-12-02",
       "content_hash": "sha256:4725d654f008049b9a83f9125393dbe2ec82313f6d2259d1899df329b70726ab",
       "last_verified_at": "2026-11-08T02:58:33.492Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-08T02:58:38.733Z",
       "history": [
         {
@@ -30673,6 +30708,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-04T02:49:38.523Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-02 passed"
         }
       ],
       "offer_number": 443
@@ -59895,6 +59937,396 @@
           "reason": "application_status=NEEDS_REVIEW"
         }
       ]
+    },
+    "opp_e8ea473c894740fc": {
+      "id": "opp_e8ea473c894740fc",
+      "fingerprint": "009512f0086c0b14",
+      "title": "PhD positions in Scattering Amplitudes and Quantum Gravity at the Max Planck Institute for Gravitational Physics in Potsdam",
+      "institution": "Max Planck Institute for Gravitational Physics (Albert Einstein Institute)",
+      "city": "Potsdam",
+      "country": "Germany",
+      "source_url": "https://www.aei.mpg.de/jobs",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.aei.mpg.de/jobs",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:a99308e2d714ec8de7d593d1fddb1d8945b5e4e08feb82b2bc5ff2eab86b41bb",
+      "last_verified_at": "2026-12-04T02:56:54.677Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-04T02:57:00.996Z",
+      "history": [
+        {
+          "at": "2026-12-04T02:57:00.996Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-04T02:57:00.997Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-04T03:01:33.102Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-04T03:01:33.102Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-04T03:01:33.269Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-04T03:01:33.269Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 884
+    },
+    "opp_0d28005b95c1ebc6": {
+      "id": "opp_0d28005b95c1ebc6",
+      "fingerprint": "91f12a97abc45d3e",
+      "title": "Grand Union DTP",
+      "institution": "Brunel University of London",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.brunel.ac.uk/research/Research-degrees/DTPs/Grand-Union-DTP",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.granduniondtp.ac.uk/how-apply",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15T17:00:00+00:00",
+      "content_hash": "sha256:38e90374d2ace900327f31022b886b4434c4e8978343345bf5a4d254e07ebf88",
+      "last_verified_at": "2026-12-04T02:56:54.836Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-04T02:57:01.162Z",
+      "history": [
+        {
+          "at": "2026-12-04T02:57:01.162Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-04T02:57:01.162Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_328bea6122d7074e": {
+      "id": "opp_328bea6122d7074e",
+      "fingerprint": "d4dab63597d53cb3",
+      "title": "Postdoctoral Associate in Jewish Studies of Contemporary North America",
+      "institution": "Cornell University, Jewish Studies Program",
+      "city": "Ithaca",
+      "country": "United States",
+      "source_url": "https://academicjobsonline.org/ajo/jobs/33112",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://academicjobsonline.org/ajo/jobs/33112",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:d9ccae5be172b6b3e134a78d87f7991e103c799697a0caeda0e91505ec651b80",
+      "last_verified_at": "2026-12-04T02:56:54.965Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-04T02:57:01.347Z",
+      "history": [
+        {
+          "at": "2026-12-04T02:57:01.347Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-04T02:57:01.347Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_7bda10d06f9c3f27": {
+      "id": "opp_7bda10d06f9c3f27",
+      "fingerprint": "70ed12b87826e348",
+      "title": "Research Fellow in Laser Material Processing and Quantum Technology",
+      "institution": "University of Sussex",
+      "city": "Brighton",
+      "country": "United Kingdom",
+      "source_url": "https://jobs.sussex.ac.uk/job/e6bb2e42-c271-4b12-bb4a-814c8f0a72a9",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://jobs.sussex.ac.uk/job/e6bb2e42-c271-4b12-bb4a-814c8f0a72a9",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-03T23:59:00+00:00",
+      "content_hash": "sha256:4afdf347222b2b0be53d2d40dd9000152bce0f7149e77fae24e4f5f8bd045a79",
+      "last_verified_at": "2026-12-04T02:59:04.122Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-04T02:57:01.520Z",
+      "history": [
+        {
+          "at": "2026-12-04T02:57:01.520Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-04T02:57:01.520Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-04T02:59:04.274Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-04T03:01:32.407Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-04T03:01:32.407Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-04T03:01:32.591Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-04T03:01:32.592Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 882
+    },
+    "opp_8f76af7eadc63cb9": {
+      "id": "opp_8f76af7eadc63cb9",
+      "fingerprint": "a6e1be17d7580064",
+      "title": "Postdoc Position in Computational Modelling of Agency and Resilience",
+      "institution": "University of Zurich, Department of Psychology",
+      "city": "Zurich",
+      "country": "Switzerland",
+      "source_url": "https://jobs.uzh.ch/job-vacancies/postdoc-position-in-computational-modelling-of-agency-and-resilience/ce2480aa-07c3-4356-b53e-0a1d0d3f5fc9",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://jobs.uzh.ch/job-vacancies/postdoc-position-in-computational-modelling-of-agency-and-resilience/ce2480aa-07c3-4356-b53e-0a1d0d3f5fc9",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-05",
+      "content_hash": "sha256:72ca4ba302343e1569c698c94408f18d167a6a012d0fd1cc55e7b9592d4ea6a1",
+      "last_verified_at": "2026-12-04T02:59:04.464Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-04T02:57:01.682Z",
+      "history": [
+        {
+          "at": "2026-12-04T02:57:01.682Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-04T02:57:01.682Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-04T02:59:04.635Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-04T03:01:32.764Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-04T03:01:32.765Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-04T03:01:32.929Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-04T03:01:32.929Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 883
+    },
+    "opp_1b337d4954e69dd1": {
+      "id": "opp_1b337d4954e69dd1",
+      "fingerprint": "ff8e0b72c0efcfc1",
+      "title": "UZH Postdoc Grant",
+      "institution": "University of Zurich, Research and Grants Office",
+      "city": "Zurich",
+      "country": "Switzerland",
+      "source_url": "https://www.research.uzh.ch/en/funding/postdoc/uzhpostdoc.html",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.research.uzh.ch/en/funding/postdoc/uzhpostdoc.html",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-01T17:00:00+01:00",
+      "content_hash": "sha256:d907526ef0297d3c6d5baa60b7d657f4add1f38f149edfbdc8e773d5afc938c5",
+      "last_verified_at": "2026-12-04T02:56:55.365Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-04T02:57:01.851Z",
+      "history": [
+        {
+          "at": "2026-12-04T02:57:01.851Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-04T02:57:01.851Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-04T03:01:33.791Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-04T03:01:33.791Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-04T03:01:33.977Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-04T03:01:33.977Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 886
+    },
+    "opp_54a2a0513ced6a81": {
+      "id": "opp_54a2a0513ced6a81",
+      "fingerprint": "f2f0bb5e5da2cabb",
+      "title": "Spotlight Track",
+      "institution": "Conference on Parsimony and Learning (CPAL 2027)",
+      "city": "Tokyo",
+      "country": "Japan",
+      "source_url": "https://cpal.cc/spotlight_track/",
+      "source_list_url": "https://mlscientist.com/category/conference-calls/",
+      "application_url": "https://cpal.cc/spotlight_track/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-18T23:59:00-12:00",
+      "content_hash": "sha256:44adb20db2a692fb0148f62a43bc374773c972d7bef23bc5e37c3c9cf65b447a",
+      "last_verified_at": "2026-12-04T02:58:17.985Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-04T02:58:19.863Z",
+      "history": [
+        {
+          "at": "2026-12-04T02:58:19.863Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-04T02:58:19.863Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-04T03:01:33.446Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-04T03:01:33.446Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-04T03:01:33.621Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-04T03:01:33.621Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 885
     }
   },
   "seen_urls": {
@@ -61117,7 +61549,15 @@
     "https://jobs.ac.uk/job/DTU533/research-assistant-research-associate-fixed-term": "opp_a0eb2efcd54eadcc",
     "https://mu.ac.ke/index.php/2026/11/17/call-for-applications-interact-africa-credit-seeking-postgraduate-mobility-scholarships-cohort-3-2026-2027": "opp_328714e300865c6e",
     "https://arua.org/early-career-research-fellowships": "opp_0142e1737109d96f",
-    "https://researchersjob.com/?p=156600": "opp_e785ef3672cd0852"
+    "https://researchersjob.com/?p=156600": "opp_e785ef3672cd0852",
+    "https://aei.mpg.de/jobs": "opp_e8ea473c894740fc",
+    "https://brunel.ac.uk/research/Research-degrees/DTPs/Grand-Union-DTP": "opp_0d28005b95c1ebc6",
+    "https://granduniondtp.ac.uk/how-apply": "opp_0d28005b95c1ebc6",
+    "https://academicjobsonline.org/ajo/jobs/33112": "opp_328bea6122d7074e",
+    "https://jobs.sussex.ac.uk/job/e6bb2e42-c271-4b12-bb4a-814c8f0a72a9": "opp_7bda10d06f9c3f27",
+    "https://jobs.uzh.ch/job-vacancies/postdoc-position-in-computational-modelling-of-agency-and-resilience/ce2480aa-07c3-4356-b53e-0a1d0d3f5fc9": "opp_8f76af7eadc63cb9",
+    "https://research.uzh.ch/en/funding/postdoc/uzhpostdoc.html": "opp_1b337d4954e69dd1",
+    "https://cpal.cc/spotlight_track": "opp_54a2a0513ced6a81"
   },
-  "last_offer_number": 881
+  "last_offer_number": 886
 }

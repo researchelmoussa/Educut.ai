@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "other",
+  "title": {
+    "value": "Spotlight Track",
+    "evidence_url": "https://cpal.cc/spotlight_track/",
+    "evidence_quote": "Spotlight Track"
+  },
+  "institution": {
+    "name": "Conference on Parsimony and Learning (CPAL 2027)",
+    "website": "https://cpal.cc",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://cpal.cc/spotlight_track/",
+  "source_url": "https://cpal.cc/spotlight_track/",
+  "source_list_url": "https://mlscientist.com/category/conference-calls/",
+  "location": {
+    "city": "Tokyo",
+    "country": "Japan",
+    "country_code": "JP"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Machine learning: parsimony, low-dimensional structure and efficient learning",
+  "seniority": null,
+  "qualifications": [],
+  "skills": [],
+  "description_short": "Non-archival Recent Spotlight track of the Conference on Parsimony and Learning (CPAL 2027), taking timely work at different stages of development; the conference is held at Hitotsubashi Hall, Tokyo, 23–26 March 2027.",
+  "published_at": null,
+  "deadline": {
+    "value": "2027-01-18T23:59:00-12:00",
+    "timezone": "AoE (UTC-12)",
+    "evidence_url": "https://cpal.cc/deadlines/",
+    "evidence_quote": "January 18, 2027"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "CPAL homepage and Key Dates page list the Recent Spotlight deadline as January 18, 2027, 23:59 Anywhere on Earth",
+    "CPAL homepage news of December 2, 2026 announced extended final submission deadlines (call active within the freshness window)",
+    "Listed on mlscientist.com conference calls",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search",
+    "Deadline quote is a short fragment from search excerpts; check the exact wording on https://cpal.cc/deadlines/",
+    "Title is the page title 'Spotlight Track'; the homepage calls it 'Recent Spotlight'",
+    "Distinct from the already-registered CPAL 2027 Proceedings Track (opp_ea48a3f8c38a2f58, EXPIRED); the homepage now shows a 12 December 2026 proceedings deadline, not recorded",
+    "Conference counts toward the daily conference limit (1 of 5)"
+  ],
+  "discovered_at": "2026-12-04T04:00:00.000Z",
+  "last_verified_at": "2026-12-04T02:58:17.985Z",
+  "id": "opp_54a2a0513ced6a81",
+  "fingerprint": "f2f0bb5e5da2cabb",
+  "content_hash": "sha256:44adb20db2a692fb0148f62a43bc374773c972d7bef23bc5e37c3c9cf65b447a"
+}
