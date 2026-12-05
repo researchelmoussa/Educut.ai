@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-04T03:01:33.977Z",
+  "updated_at": "2026-12-05T03:08:22.684Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -30857,7 +30857,7 @@
       "deadline": "2026-12-03",
       "content_hash": "sha256:1dd14b6c075b0214b270e6be6e3681f6e540dd10da4c1118d7546afdd89182cf",
       "last_verified_at": "2026-11-08T02:58:33.908Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-08T02:58:39.174Z",
       "history": [
         {
@@ -30901,6 +30901,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-05T02:50:09.402Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-03 passed"
         }
       ],
       "offer_number": 446
@@ -60327,6 +60334,484 @@
         }
       ],
       "offer_number": 885
+    },
+    "opp_55bc3394ecd7c05c": {
+      "id": "opp_55bc3394ecd7c05c",
+      "fingerprint": "74494d669c006927",
+      "title": "Research Fellow in Discrete Mathematics and Group Theory",
+      "institution": "Monash University, School of Mathematics",
+      "city": "Melbourne",
+      "country": "Australia",
+      "source_url": "https://blogs.monash.edu/discretemaths/2026/11/16/job-advertisement/",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://blogs.monash.edu/discretemaths/2026/11/16/job-advertisement/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10T23:55:00+11:00",
+      "content_hash": "sha256:26862e308986579e0454cdc164eb5b664bd2249a9ea3998ae38aca76c0328aed",
+      "last_verified_at": "2026-12-05T02:58:15.151Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-05T02:58:20.400Z",
+      "history": [
+        {
+          "at": "2026-12-05T02:58:20.400Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-05T02:58:20.401Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-05T03:08:21.215Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-05T03:08:21.215Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-05T03:08:21.391Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-05T03:08:21.391Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 889
+    },
+    "opp_483874f51cd10a61": {
+      "id": "opp_483874f51cd10a61",
+      "fingerprint": "3c5b6d0ce0964625",
+      "title": "Community-Powered Cities - Unlocking local renewable energy in Greater Newcastle to deliver a more affordable, resilient and sustainable future",
+      "institution": "The University of Newcastle, Australia",
+      "city": "Newcastle",
+      "country": "Australia",
+      "source_url": "https://www.newcastle.edu.au/study/research/phd-scholarships/phd-scholarships/community-powered-cities-unlocking-local-renewable-energy-in-greater-newcastle-to-deliver-a-more-affordable-resilient-and-sustainable-future",
+      "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+      "application_url": "https://www.newcastle.edu.au/study/research/phd-scholarships/phd-scholarships/community-powered-cities-unlocking-local-renewable-energy-in-greater-newcastle-to-deliver-a-more-affordable-resilient-and-sustainable-future",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-13T17:00:00+11:00",
+      "content_hash": "sha256:809266453f7b78e060c7ece64ec673557295105640bb0e31143f503b75176292",
+      "last_verified_at": "2026-12-05T02:58:15.295Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-05T02:58:20.597Z",
+      "history": [
+        {
+          "at": "2026-12-05T02:58:20.598Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-05T02:58:20.598Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_6c6aac693c0d71c5": {
+      "id": "opp_6c6aac693c0d71c5",
+      "fingerprint": "1ac5650e85529382",
+      "title": "Sector transition: UKRI policy fellowships 2027",
+      "institution": "UK Research and Innovation (UKRI)",
+      "city": null,
+      "country": "United Kingdom",
+      "source_url": "https://www.ukri.org/opportunity/sector-transition-ukri-policy-fellowships-2027/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.ukri.org/opportunity/sector-transition-ukri-policy-fellowships-2027/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-16T16:00:00+00:00",
+      "content_hash": "sha256:54e929c5278497bd89ab74f82a65de56f5b2a464d31c3d95c08963d895c37d7d",
+      "last_verified_at": "2026-12-05T02:58:15.447Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-05T02:58:20.761Z",
+      "history": [
+        {
+          "at": "2026-12-05T02:58:20.762Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-05T02:58:20.762Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-05T03:08:22.376Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-05T03:08:22.376Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-05T03:08:22.684Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-05T03:08:22.684Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 892
+    },
+    "opp_99a6731791da7812": {
+      "id": "opp_99a6731791da7812",
+      "fingerprint": "48c32b8abde22391",
+      "title": "Cracking the Code: How Parents Can Shape Adolescents' Daily Coping Success",
+      "institution": "The University of Western Australia (UWA)",
+      "city": "Perth",
+      "country": "Australia",
+      "source_url": "https://researchdegrees.uwa.edu.au/scholarships",
+      "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+      "application_url": "https://researchdegrees.uwa.edu.au/courses/895qq/doctor-of-philosophy",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-29",
+      "content_hash": "sha256:a1079539e78fc2eea926b0772972f9513f12cec8f1df8acfc19ea2c3523c0be8",
+      "last_verified_at": "2026-12-05T03:05:21.340Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-05T02:58:20.953Z",
+      "history": [
+        {
+          "at": "2026-12-05T02:58:20.953Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-05T02:58:20.953Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-05T03:05:21.519Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-05T03:08:21.601Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-05T03:08:21.601Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-05T03:08:21.763Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-05T03:08:21.763Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 890
+    },
+    "opp_726b11a731ca9434": {
+      "id": "opp_726b11a731ca9434",
+      "fingerprint": "3d6e473f3c53c861",
+      "title": "DP25-supported PhD Scholarship #2: Space-relevant photothermal catalysis for in situ resource utilisation",
+      "institution": "The University of Western Australia (UWA)",
+      "city": "Perth",
+      "country": "Australia",
+      "source_url": "https://researchdegrees.uwa.edu.au/scholarships?ra=89w77",
+      "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+      "application_url": "https://researchdegrees.uwa.edu.au/scholarships?ra=89w77",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-16",
+      "content_hash": "sha256:1e11620309b5e35f8933f352b304acdc1f8827022dc2df1e48ce3bb23c3d3092",
+      "last_verified_at": "2026-12-05T02:58:15.811Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-05T02:58:21.150Z",
+      "history": [
+        {
+          "at": "2026-12-05T02:58:21.150Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-05T02:58:21.150Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-05T03:08:21.975Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-05T03:08:21.976Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-05T03:08:22.161Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-05T03:08:22.161Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 891
+    },
+    "opp_d6ca8dddf0ca5195": {
+      "id": "opp_d6ca8dddf0ca5195",
+      "fingerprint": "1c18a70964e6b5c8",
+      "title": "Traineeships in Banking Supervision - Generalist profile",
+      "institution": "European Central Bank (ECB)",
+      "city": "Frankfurt am Main",
+      "country": "Germany",
+      "source_url": "https://talent.ecb.europa.eu/careers/JobDetail/Traineeships-in-Banking-Supervision-Generalist-profile/15693",
+      "source_list_url": "https://fellowshipsguide.com/category/internships/",
+      "application_url": "https://talent.ecb.europa.eu/careers/JobDetail/Traineeships-in-Banking-Supervision-Generalist-profile/15693",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-11",
+      "content_hash": "sha256:dced4e085b217cca55a7f778f700b58a09db0b9bf6f2b8468ca88f6b190debce",
+      "last_verified_at": "2026-12-05T03:01:14.018Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-05T03:01:14.171Z",
+      "history": [
+        {
+          "at": "2026-12-05T03:01:14.171Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-05T03:01:14.171Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_96b5830f9b928d60": {
+      "id": "opp_96b5830f9b928d60",
+      "fingerprint": "828299978165b593",
+      "title": "Bolsa de PD em Inteligência Artificial / Computação Científica",
+      "institution": "SENAI CIMATEC (FAPESP postdoctoral fellowship opportunity)",
+      "city": null,
+      "country": "Brazil",
+      "source_url": "https://oportunidades.fapesp.br/centro-de-excelencia-em-pesquisa-aplicada-em-inteligencia-artificial-para-a-industria/10004/",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://oportunidades.fapesp.br/centro-de-excelencia-em-pesquisa-aplicada-em-inteligencia-artificial-para-a-industria/10004/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:511cd04900a6e726913a2ebbcd90fab85b51941d90ff73dd3d339ce0cff753f4",
+      "last_verified_at": "2026-12-05T03:01:14.365Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-05T03:01:14.552Z",
+      "history": [
+        {
+          "at": "2026-12-05T03:01:14.552Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-05T03:01:14.553Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_2d2094c951d1f411": {
+      "id": "opp_2d2094c951d1f411",
+      "fingerprint": "06c18e0240290a08",
+      "title": "PhD position: Safe deployment of semi-autonomous AI in radiology",
+      "institution": "University Medical Center Groningen (UMCG)",
+      "city": "Groningen",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/en/jobs/365856/phd-position-safe-deployment-of-semi-autonomous-ai-in-radiology/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365856/phd-position-safe-deployment-of-semi-autonomous-ai-in-radiology/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-06",
+      "content_hash": "sha256:a7f0234fa4e17285e51095cd3c9107229c0a063bd1d86ae3daa01401f1720c3a",
+      "last_verified_at": "2026-12-05T03:03:49.580Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-05T03:03:49.761Z",
+      "history": [
+        {
+          "at": "2026-12-05T03:03:49.761Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-05T03:03:49.762Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-05T03:08:20.359Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-05T03:08:20.359Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-05T03:08:20.595Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-05T03:08:20.595Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 887
+    },
+    "opp_d621caf529402b95": {
+      "id": "opp_d621caf529402b95",
+      "fingerprint": "b7c2a902ecbdb3e4",
+      "title": "Job Opening of Postdoctoral Researcher, Nuclear Physics Research Division",
+      "institution": "University of Tsukuba, Center for Computational Sciences",
+      "city": "Tsukuba",
+      "country": "Japan",
+      "source_url": "https://www.ccs.tsukuba.ac.jp/recruit-20270108e/",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.ccs.tsukuba.ac.jp/recruit-20270108e/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-08",
+      "content_hash": "sha256:70f23eb3a9e5420361e4d98729cbdcaddf2a376e20ee9a1fca72420fe167bd99",
+      "last_verified_at": "2026-12-05T03:03:49.931Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-05T03:03:50.125Z",
+      "history": [
+        {
+          "at": "2026-12-05T03:03:50.125Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-05T03:03:50.125Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-05T03:08:20.816Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-05T03:08:20.816Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-05T03:08:21.032Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-05T03:08:21.032Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 888
     }
   },
   "seen_urls": {
@@ -61557,7 +62042,17 @@
     "https://jobs.sussex.ac.uk/job/e6bb2e42-c271-4b12-bb4a-814c8f0a72a9": "opp_7bda10d06f9c3f27",
     "https://jobs.uzh.ch/job-vacancies/postdoc-position-in-computational-modelling-of-agency-and-resilience/ce2480aa-07c3-4356-b53e-0a1d0d3f5fc9": "opp_8f76af7eadc63cb9",
     "https://research.uzh.ch/en/funding/postdoc/uzhpostdoc.html": "opp_1b337d4954e69dd1",
-    "https://cpal.cc/spotlight_track": "opp_54a2a0513ced6a81"
+    "https://cpal.cc/spotlight_track": "opp_54a2a0513ced6a81",
+    "https://blogs.monash.edu/discretemaths/2026/11/16/job-advertisement": "opp_55bc3394ecd7c05c",
+    "https://newcastle.edu.au/study/research/phd-scholarships/phd-scholarships/community-powered-cities-unlocking-local-renewable-energy-in-greater-newcastle-to-deliver-a-more-affordable-resilient-and-sustainable-future": "opp_483874f51cd10a61",
+    "https://ukri.org/opportunity/sector-transition-ukri-policy-fellowships-2027": "opp_6c6aac693c0d71c5",
+    "https://researchdegrees.uwa.edu.au/scholarships": "opp_99a6731791da7812",
+    "https://researchdegrees.uwa.edu.au/courses/895qq/doctor-of-philosophy": "opp_99a6731791da7812",
+    "https://researchdegrees.uwa.edu.au/scholarships?ra=89w77": "opp_726b11a731ca9434",
+    "https://talent.ecb.europa.eu/careers/JobDetail/Traineeships-in-Banking-Supervision-Generalist-profile/15693": "opp_d6ca8dddf0ca5195",
+    "https://oportunidades.fapesp.br/centro-de-excelencia-em-pesquisa-aplicada-em-inteligencia-artificial-para-a-industria/10004": "opp_96b5830f9b928d60",
+    "https://academictransfer.com/en/jobs/365856/phd-position-safe-deployment-of-semi-autonomous-ai-in-radiology": "opp_2d2094c951d1f411",
+    "https://ccs.tsukuba.ac.jp/recruit-20270108e": "opp_d621caf529402b95"
   },
-  "last_offer_number": 886
+  "last_offer_number": 892
 }
