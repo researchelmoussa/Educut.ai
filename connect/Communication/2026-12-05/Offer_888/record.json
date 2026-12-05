@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "postdoc",
+  "title": {
+    "value": "Job Opening of Postdoctoral Researcher, Nuclear Physics Research Division",
+    "evidence_url": "https://www.ccs.tsukuba.ac.jp/recruit-20270108e/",
+    "evidence_quote": "Job Opening of Postdoctoral Researcher, Nuclear Physics Research Division（Deadline: January 8, 2027）"
+  },
+  "institution": {
+    "name": "University of Tsukuba, Center for Computational Sciences",
+    "website": "https://www.ccs.tsukuba.ac.jp",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.ccs.tsukuba.ac.jp/recruit-20270108e/",
+  "source_url": "https://www.ccs.tsukuba.ac.jp/recruit-20270108e/",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "location": {
+    "city": "Tsukuba",
+    "country": "Japan",
+    "country_code": "JP"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Theoretical and computational nuclear physics",
+  "seniority": "Postdoctoral",
+  "qualifications": [
+    "Ph.D., or expected by the appointment date (per posting excerpt)"
+  ],
+  "skills": [],
+  "description_short": "Postdoctoral researcher opening in the Nuclear Physics Research Division of the University of Tsukuba's Center for Computational Sciences, doing theoretical and numerical research for the TOMOE project. Start date April 1, 2027 (negotiable).",
+  "published_at": null,
+  "deadline": {
+    "value": "2027-01-08",
+    "timezone": "Asia/Tokyo",
+    "evidence_url": "https://www.ccs.tsukuba.ac.jp/recruit-20270108e/",
+    "evidence_quote": "Deadline: January 8, 2027"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "University of Tsukuba CCS recruitment page (seen in search results): application deadline January 8, 2027 (JST); start April 1, 2027 (negotiable)",
+    "Search metadata indicated the page was about 11 days old (within the 21-day freshness window)",
+    "Deadline 2027-01-08 is after 2026-12-25 (today 2026-12-05)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search and confirmed on the official domain, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are text shown in web-search result excerpts; re-check them word-for-word on the live page before publishing",
+    "Compensation/funding not recorded: verify on the official page before quoting any amount",
+    "Employment type not quoted on an official page, set to unspecified",
+    "Applications go through the JREC-IN portal; the JREC-IN listing link was not seen, so application_url is the official CCS posting page",
+    "Posting date inferred from search metadata, not from a dated statement on the page",
+    "Funding/project sponsor reported in search summaries is not stated in the record"
+  ],
+  "discovered_at": "2026-12-05T06:00:00.000Z",
+  "last_verified_at": "2026-12-05T03:03:49.931Z",
+  "id": "opp_d621caf529402b95",
+  "fingerprint": "b7c2a902ecbdb3e4",
+  "content_hash": "sha256:70f23eb3a9e5420361e4d98729cbdcaddf2a376e20ee9a1fca72420fe167bd99"
+}
