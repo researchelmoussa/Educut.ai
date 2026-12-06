@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-05T03:08:22.684Z",
+  "updated_at": "2026-12-06T03:07:58.196Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -2543,7 +2543,7 @@
       "deadline": "2026-12-04T23:59:00-12:00",
       "content_hash": "sha256:9ad913810c1f1a8e5ad2a2fae447bd2530321d4ef8822583a0afae6659dfddb7",
       "last_verified_at": "2026-10-15T01:55:32.376Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-15T01:55:32.555Z",
       "history": [
         {
@@ -2587,6 +2587,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-06T02:50:30.777Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-04T23:59:00-12:00 passed"
         }
       ],
       "offer_number": 33
@@ -7714,7 +7721,7 @@
       "deadline": "2026-12-04T23:59:00-12:00",
       "content_hash": "sha256:821a8a234ecf4bb54d26b9cbee99d6d5dfbd03606ea47fc714526c05ca50db8a",
       "last_verified_at": "2026-10-19T01:59:19.324Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-19T01:59:27.600Z",
       "history": [
         {
@@ -7758,6 +7765,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-06T02:50:30.777Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-04T23:59:00-12:00 passed"
         }
       ],
       "offer_number": 89
@@ -11352,7 +11366,7 @@
       "deadline": "2026-12-04",
       "content_hash": "sha256:018c461af444acad785e32ce630a477f7e80b32401e915f80ef5d4305731024d",
       "last_verified_at": "2026-10-22T02:01:01.632Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-22T02:01:20.714Z",
       "history": [
         {
@@ -11396,6 +11410,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-06T02:50:30.777Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-04 passed"
         }
       ],
       "offer_number": 143
@@ -11931,7 +11952,7 @@
       "deadline": "2026-12-04",
       "content_hash": "sha256:093b2a727c25d8800ce02cea13f8be0784ea244fc583f1476892c90651606ad8",
       "last_verified_at": "2026-10-22T02:03:03.558Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-22T02:01:22.237Z",
       "history": [
         {
@@ -11982,6 +12003,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-06T02:50:30.777Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-04 passed"
         }
       ],
       "offer_number": 152
@@ -15903,7 +15931,7 @@
       "deadline": "2026-12-04",
       "content_hash": "sha256:776a33167115475b7b0724bf957fd418a8e91524ccbc17ee03196a1def9d7eb7",
       "last_verified_at": "2026-10-25T03:02:56.440Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-25T03:03:06.306Z",
       "history": [
         {
@@ -15947,6 +15975,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-06T02:50:30.777Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-04 passed"
         }
       ],
       "offer_number": 209
@@ -20293,7 +20328,7 @@
       "deadline": "2026-12-04T23:59:00-05:00",
       "content_hash": "sha256:211b6defa7ca368b98c8b7b9b66aaeed2c3b3af3d7e27cac3cecafade446d3f0",
       "last_verified_at": "2026-10-28T03:03:20.541Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-28T03:03:20.667Z",
       "history": [
         {
@@ -20337,6 +20372,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-06T02:50:30.777Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-04T23:59:00-05:00 passed"
         }
       ],
       "offer_number": 283
@@ -21534,7 +21576,7 @@
       "deadline": "2026-12-05T23:59:59+03:00",
       "content_hash": "sha256:368bf96504c78f5fdc57ccecfd8e1e0661078bc2dcda3b7e7ab3015712feeac4",
       "last_verified_at": "2026-10-29T03:18:40.867Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-29T03:18:48.843Z",
       "history": [
         {
@@ -21578,6 +21620,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-06T02:50:30.777Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-05T23:59:59+03:00 passed"
         }
       ],
       "offer_number": 302
@@ -28776,7 +28825,7 @@
       "deadline": "2026-12-04",
       "content_hash": "sha256:0f47b1e2846fdb2a19b27a8ec54e93d1104241039fab2e049d79b0750ae8fa96",
       "last_verified_at": "2026-11-05T02:52:46.344Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-04T05:56:22.574Z",
       "history": [
         {
@@ -28869,6 +28918,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-06T02:50:30.777Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-04 passed"
         }
       ],
       "offer_number": 415
@@ -32117,7 +32173,7 @@
       "deadline": "2026-12-04",
       "content_hash": "sha256:ce3e8b68b4bf554454570d895981865d65911d4c5fff9fb8273839ece587f247",
       "last_verified_at": "2026-11-08T03:05:53.694Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-08T03:05:53.832Z",
       "history": [
         {
@@ -32161,6 +32217,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-06T02:50:30.777Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-04 passed"
         }
       ],
       "offer_number": 465
@@ -33503,7 +33566,7 @@
       "deadline": "2026-12-04",
       "content_hash": "sha256:261ad56cead19f5707c58f75eab46a0302adba6e987a78151133a5d3ade1bf99",
       "last_verified_at": "2026-11-10T03:02:32.594Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-10T03:02:44.678Z",
       "history": [
         {
@@ -33547,6 +33610,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-06T02:50:30.777Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-04 passed"
         }
       ],
       "offer_number": 486
@@ -60812,6 +60882,491 @@
         }
       ],
       "offer_number": 888
+    },
+    "opp_89c454bbded42901": {
+      "id": "opp_89c454bbded42901",
+      "fingerprint": "a989318524cf284c",
+      "title": "EPSRC FIBE3 CDT PhD studentship with AtkinsRéalis and M Group: Treating nature as infrastructure",
+      "institution": "University of Cambridge, Department of Engineering",
+      "city": "Cambridge",
+      "country": "United Kingdom",
+      "source_url": "https://www.cam.ac.uk/jobs/epsrc-fibe3-cdt-phd-studentship-with-atkinsrealis-and-m-group-treating-nature-as-infrastructure-nm51737",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.cam.ac.uk/jobs/epsrc-fibe3-cdt-phd-studentship-with-atkinsrealis-and-m-group-treating-nature-as-infrastructure-nm51737",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-04-14",
+      "content_hash": "sha256:081a7bd757e63038751b29dd67a6abc51876e538e652f8441b09a1fc8d1da99d",
+      "last_verified_at": "2026-12-06T03:00:27.394Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-06T03:00:34.898Z",
+      "history": [
+        {
+          "at": "2026-12-06T03:00:34.898Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-06T03:00:34.898Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-06T03:07:57.395Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-06T03:07:57.395Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-06T03:07:57.708Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-06T03:07:57.708Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 897
+    },
+    "opp_11d0295eba693f8d": {
+      "id": "opp_11d0295eba693f8d",
+      "fingerprint": "d3e3ba910918c03d",
+      "title": "Robotic Additive Manufacturing for Remote In-situ Repair of Vertical Tungsten Plasma-facing Tiles in Tokamaks PhD",
+      "institution": "Cranfield University",
+      "city": "Cranfield",
+      "country": "United Kingdom",
+      "source_url": "https://www.cranfield.ac.uk/research/phd/robotic-additive-manufacturing",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.cranfield.ac.uk/research/phd/robotic-additive-manufacturing",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-04-28",
+      "content_hash": "sha256:31393b6b1547e4d23d7aaab627f55b041ed46faa9962455349367868b78d257c",
+      "last_verified_at": "2026-12-06T03:00:27.710Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-06T03:00:35.117Z",
+      "history": [
+        {
+          "at": "2026-12-06T03:00:35.117Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-06T03:00:35.118Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-06T03:07:57.945Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-06T03:07:57.945Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-06T03:07:58.195Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-06T03:07:58.196Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 898
+    },
+    "opp_3ec10450feb1e128": {
+      "id": "opp_3ec10450feb1e128",
+      "fingerprint": "9f00d5d2def65d74",
+      "title": "NIHR ARC London Doctoral Award: PhD Studentship in Health Economics at Brunel University of London",
+      "institution": "Brunel University of London",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.brunel.ac.uk/research/research-degrees/phd-studentships/nihr-arc-london-doctoral-award-phd-studentship-in-health-economics-at-brunel-university-of-london-who-will-care-migration-policy-the-care-workforce-and-culturally-appropriate-care-for-an-ageing-diverse-population",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.brunel.ac.uk/research/research-degrees/phd-studentships/nihr-arc-london-doctoral-award-phd-studentship-in-health-economics-at-brunel-university-of-london-who-will-care-migration-policy-the-care-workforce-and-culturally-appropriate-care-for-an-ageing-diverse-population",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31T23:59:00+00:00",
+      "content_hash": "sha256:1f744320d87bf93ee6b80489974903f80accc935b438cb8b2a65e10345990f6c",
+      "last_verified_at": "2026-12-06T03:00:28.005Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-06T03:00:35.337Z",
+      "history": [
+        {
+          "at": "2026-12-06T03:00:35.337Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-06T03:00:35.337Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_cb29b431e0b0243c": {
+      "id": "opp_cb29b431e0b0243c",
+      "fingerprint": "af5698285aef5f32",
+      "title": "Electrochemical Engineering Postdoctoral Scholar",
+      "institution": "Lawrence Berkeley National Laboratory (Berkeley Lab)",
+      "city": "Berkeley",
+      "country": "United States",
+      "source_url": "https://jobs.lbl.gov/jobs/electrochemical-engineering-postdoctoral-scholar-7686",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://jobs.lbl.gov/jobs/electrochemical-engineering-postdoctoral-scholar-7686",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-01",
+      "content_hash": "sha256:e8d19d36bf50428f7f3f10ebe784a9b9226f3b332867633f033bebfb39e0c633",
+      "last_verified_at": "2026-12-06T03:00:28.340Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-06T03:00:35.551Z",
+      "history": [
+        {
+          "at": "2026-12-06T03:00:35.551Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-06T03:00:35.551Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-06T03:07:55.467Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-06T03:07:55.467Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-06T03:07:55.694Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-06T03:07:55.694Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 893
+    },
+    "opp_23c83eebee2a8006": {
+      "id": "opp_23c83eebee2a8006",
+      "fingerprint": "028576f1b7f3881e",
+      "title": "PhD Stipend in clinical metagenomics for neonatal sepsis diagnostics",
+      "institution": "Aalborg University, Department of Chemistry and Bioscience",
+      "city": "Aalborg",
+      "country": "Denmark",
+      "source_url": "https://www.vacancies.aau.dk/phd-positions",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.vacancies.aau.dk/phd-positions",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-01",
+      "content_hash": "sha256:c738000387e52403bd204224a385b9f4af06267da38aeb077ebdd8c4dad7cbc5",
+      "last_verified_at": "2026-12-06T03:07:52.994Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-06T03:00:35.765Z",
+      "history": [
+        {
+          "at": "2026-12-06T03:00:35.765Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-06T03:00:35.765Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-06T03:04:56.664Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-06T03:07:53.266Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-06T03:07:56.894Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-06T03:07:56.894Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-06T03:07:57.150Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-06T03:07:57.150Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 896
+    },
+    "opp_2873351b110efb5a": {
+      "id": "opp_2873351b110efb5a",
+      "fingerprint": "96b6f60306566f6a",
+      "title": "Veterinary Anatomic Pathology Residency",
+      "institution": "University of Nottingham",
+      "city": "Nottingham",
+      "country": "United Kingdom",
+      "source_url": "https://jobs.nottingham.ac.uk/MED2014",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://jobs.nottingham.ac.uk/MED2014",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-15",
+      "content_hash": "sha256:da0a9358071bd6b131062cabbbea10865255c6d1df91c968de8e1529e316522f",
+      "last_verified_at": "2026-12-06T03:00:28.999Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-06T03:00:35.974Z",
+      "history": [
+        {
+          "at": "2026-12-06T03:00:35.974Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-06T03:00:35.974Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_e9912c5f02f4324d": {
+      "id": "opp_e9912c5f02f4324d",
+      "fingerprint": "d291a68dca18f50a",
+      "title": "Post-Doctoral Fellow, Wireless Research Centre",
+      "institution": "University of Canterbury",
+      "city": "Christchurch",
+      "country": "New Zealand",
+      "source_url": "https://jobs.canterbury.ac.nz/jobdetails/ajid/A5Vua/Post-Doctoral-Fellow-Wireless-Research-Centre,34899",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://jobs.canterbury.ac.nz/jobdetails/ajid/A5Vua/Post-Doctoral-Fellow-Wireless-Research-Centre,34899",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31T23:55:00+13:00",
+      "content_hash": "sha256:c02b073b5009e1adc30db3c65ccf27fc0c5a41690c49cb6c5222ff6a3b317f22",
+      "last_verified_at": "2026-12-06T03:00:29.301Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-06T03:00:36.184Z",
+      "history": [
+        {
+          "at": "2026-12-06T03:00:36.184Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-06T03:00:36.184Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-06T03:07:56.392Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-06T03:07:56.392Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-06T03:07:56.628Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-06T03:07:56.628Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 895
+    },
+    "opp_528f200b55fc2e1a": {
+      "id": "opp_528f200b55fc2e1a",
+      "fingerprint": "43c5e1fa5ba14c71",
+      "title": "NIHR SPHR and CAM-DTP joint PhD Studentship",
+      "institution": "University of Cambridge, IMS Epidemiology",
+      "city": "Cambridge",
+      "country": "United Kingdom",
+      "source_url": "https://www.epi.ims.cam.ac.uk/blog/2026/11/20/applications-now-open-for-nihr-sphr-and-cam-dtp-joint-phd-studentship/",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.epi.ims.cam.ac.uk/blog/2026/11/20/applications-now-open-for-nihr-sphr-and-cam-dtp-joint-phd-studentship/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-06",
+      "content_hash": "sha256:e663c7bbd22094377544424bc4c6be864b931053af7fa66800897172397f39d2",
+      "last_verified_at": "2026-12-06T03:00:29.595Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-06T03:00:36.403Z",
+      "history": [
+        {
+          "at": "2026-12-06T03:00:36.403Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-06T03:00:36.403Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_80272db0dbcf78e1": {
+      "id": "opp_80272db0dbcf78e1",
+      "fingerprint": "cda827dd37d523fb",
+      "title": "Postdoc in industrial engineering and management",
+      "institution": "Linköping University, Department of Management and Engineering (IEI)",
+      "city": "Linköping",
+      "country": "Sweden",
+      "source_url": "https://liu.se/en/work-at-liu/vacancies/30310",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://liu.se/en/work-at-liu/vacancies/30310",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-11",
+      "content_hash": "sha256:fe3f511b7d923e7ee2fd192b3c3759fc32852254398464353a6485860b7d80fb",
+      "last_verified_at": "2026-12-06T03:03:55.638Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-06T03:03:55.975Z",
+      "history": [
+        {
+          "at": "2026-12-06T03:03:55.975Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-06T03:03:55.976Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-06T03:07:55.926Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-06T03:07:55.926Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-06T03:07:56.151Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-06T03:07:56.151Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 894
     }
   },
   "seen_urls": {
@@ -62052,7 +62607,16 @@
     "https://talent.ecb.europa.eu/careers/JobDetail/Traineeships-in-Banking-Supervision-Generalist-profile/15693": "opp_d6ca8dddf0ca5195",
     "https://oportunidades.fapesp.br/centro-de-excelencia-em-pesquisa-aplicada-em-inteligencia-artificial-para-a-industria/10004": "opp_96b5830f9b928d60",
     "https://academictransfer.com/en/jobs/365856/phd-position-safe-deployment-of-semi-autonomous-ai-in-radiology": "opp_2d2094c951d1f411",
-    "https://ccs.tsukuba.ac.jp/recruit-20270108e": "opp_d621caf529402b95"
+    "https://ccs.tsukuba.ac.jp/recruit-20270108e": "opp_d621caf529402b95",
+    "https://cam.ac.uk/jobs/epsrc-fibe3-cdt-phd-studentship-with-atkinsrealis-and-m-group-treating-nature-as-infrastructure-nm51737": "opp_89c454bbded42901",
+    "https://cranfield.ac.uk/research/phd/robotic-additive-manufacturing": "opp_11d0295eba693f8d",
+    "https://brunel.ac.uk/research/research-degrees/phd-studentships/nihr-arc-london-doctoral-award-phd-studentship-in-health-economics-at-brunel-university-of-london-who-will-care-migration-policy-the-care-workforce-and-culturally-appropriate-care-for-an-ageing-diverse-population": "opp_3ec10450feb1e128",
+    "https://jobs.lbl.gov/jobs/electrochemical-engineering-postdoctoral-scholar-7686": "opp_cb29b431e0b0243c",
+    "https://vacancies.aau.dk/phd-positions": "opp_23c83eebee2a8006",
+    "https://jobs.nottingham.ac.uk/MED2014": "opp_2873351b110efb5a",
+    "https://jobs.canterbury.ac.nz/jobdetails/ajid/A5Vua/Post-Doctoral-Fellow-Wireless-Research-Centre,34899": "opp_e9912c5f02f4324d",
+    "https://epi.ims.cam.ac.uk/blog/2026/11/20/applications-now-open-for-nihr-sphr-and-cam-dtp-joint-phd-studentship": "opp_528f200b55fc2e1a",
+    "https://liu.se/en/work-at-liu/vacancies/30310": "opp_80272db0dbcf78e1"
   },
-  "last_offer_number": 892
+  "last_offer_number": 898
 }
