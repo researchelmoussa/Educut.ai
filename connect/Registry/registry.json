@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-06T03:07:58.196Z",
+  "updated_at": "2026-12-07T03:09:56.217Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -30347,7 +30347,7 @@
       "deadline": "2026-12-05",
       "content_hash": "sha256:cd7458afd593a588a4b4e131d424e96c481a5efc1b7c2c0a3105e25655922385",
       "last_verified_at": "2026-11-05T03:07:53.665Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-05T03:07:53.849Z",
       "history": [
         {
@@ -30391,6 +30391,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-07T02:49:51.191Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-05 passed"
         }
       ],
       "offer_number": 438
@@ -61367,6 +61374,597 @@
         }
       ],
       "offer_number": 894
+    },
+    "opp_0652fc3bedd4585a": {
+      "id": "opp_0652fc3bedd4585a",
+      "fingerprint": "64ad2546377e5d19",
+      "title": "Research Associate",
+      "institution": "King's College London, Department of Global Health & Social Medicine",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.kcl.ac.uk/jobs/163486-research-associate",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.kcl.ac.uk/jobs/163486-research-associate",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10",
+      "content_hash": "sha256:63d483ee5dc944286e441ff3b1db5acf7599ce931b889e19a6b2904c6639c78c",
+      "last_verified_at": "2026-12-07T02:54:04.569Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-07T02:54:14.474Z",
+      "history": [
+        {
+          "at": "2026-12-07T02:54:14.474Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-07T02:54:14.474Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-07T03:09:53.758Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-07T03:09:53.758Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-07T03:09:53.996Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-07T03:09:53.997Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 902
+    },
+    "opp_c613e90cb539d939": {
+      "id": "opp_c613e90cb539d939",
+      "fingerprint": "dfefecc7299ba5b9",
+      "title": "Scientist (postdoc) in Earth Science",
+      "institution": "SRON Netherlands Institute for Space Research",
+      "city": "Leiden",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/en/jobs/365838/scientist-postdoc-in-earth-science/",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365838/scientist-postdoc-in-earth-science/apply/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-22T23:59:00+01:00",
+      "content_hash": "sha256:2d8bed4e26cb528a9b8e137dea5629327ae50420e3707c24b3e19812a97826e2",
+      "last_verified_at": "2026-12-07T02:54:04.759Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-07T02:54:14.728Z",
+      "history": [
+        {
+          "at": "2026-12-07T02:54:14.728Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-07T02:54:14.728Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-07T03:09:55.556Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-07T03:09:55.556Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-07T03:09:55.759Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-07T03:09:55.760Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 906
+    },
+    "opp_d4dea21e92c7bbc5": {
+      "id": "opp_d4dea21e92c7bbc5",
+      "fingerprint": "86643ce6c751a73b",
+      "title": "Lecturer in Health Data Science",
+      "institution": "King's College London, Department of Primary Care & Data Science",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.kcl.ac.uk/jobs/164387-lecturer-in-health-data-science",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.kcl.ac.uk/jobs/164387-lecturer-in-health-data-science",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10",
+      "content_hash": "sha256:9ea87828e3aaccabf5291fa5de62d283f662064dae866a0719a6aa02f0227900",
+      "last_verified_at": "2026-12-07T02:58:17.818Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-07T02:58:20.591Z",
+      "history": [
+        {
+          "at": "2026-12-07T02:58:20.591Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-07T02:58:20.592Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-07T03:09:54.681Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-07T03:09:54.681Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-07T03:09:54.888Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-07T03:09:54.888Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 904
+    },
+    "opp_8210bc3b44557aad": {
+      "id": "opp_8210bc3b44557aad",
+      "fingerprint": "285bf170910645d3",
+      "title": "Lecturer in Theoretical Physics",
+      "institution": "King's College London, Department of Mathematics",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.kcl.ac.uk/jobs/163467-lecturer-in-theoretical-physics",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.kcl.ac.uk/jobs/163467-lecturer-in-theoretical-physics",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-03",
+      "content_hash": "sha256:e6b05a6360f9c5631f260aecab527de46a5b245ddecb0a4e59317e41a77aabd7",
+      "last_verified_at": "2026-12-07T02:58:18.003Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-07T02:58:20.794Z",
+      "history": [
+        {
+          "at": "2026-12-07T02:58:20.794Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-07T02:58:20.795Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-07T03:09:52.455Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-07T03:09:52.455Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-07T03:09:52.667Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-07T03:09:52.667Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 899
+    },
+    "opp_cd1538704b8a3135": {
+      "id": "opp_cd1538704b8a3135",
+      "fingerprint": "7feab6c0ac44699a",
+      "title": "Lecturer in Population Mental Health",
+      "institution": "King's College London, IoPPN, Health Service & Population Research Department",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.kcl.ac.uk/jobs/164605-lecturer-in-population-mental-health",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.kcl.ac.uk/jobs/164605-lecturer-in-population-mental-health",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10",
+      "content_hash": "sha256:24ec5a4f532aa2bbb48289b9dcc1e1abf10d651391442e0a6df547324df684d4",
+      "last_verified_at": "2026-12-07T02:58:18.180Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-07T02:58:20.997Z",
+      "history": [
+        {
+          "at": "2026-12-07T02:58:20.997Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-07T02:58:20.997Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-07T03:09:54.226Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-07T03:09:54.226Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-07T03:09:54.447Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-07T03:09:54.447Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 903
+    },
+    "opp_de07e9dea4bff049": {
+      "id": "opp_de07e9dea4bff049",
+      "fingerprint": "87dcb4e2f9896aec",
+      "title": "2026-2 Recruitment Announcement for Research Positions at the Center for Complex Geometry",
+      "institution": "Institute for Basic Science (IBS), Center for Complex Geometry",
+      "city": "Daejeon",
+      "country": "Republic of Korea",
+      "source_url": "https://www.ibs.re.kr/prog/recruit/eng/sub04_01/view.do?pageIndex=1&idx=2204",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.ibs.re.kr/prog/recruit/eng/sub04_01/view.do?pageIndex=1&idx=2204",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-06T16:00:00+09:00",
+      "content_hash": "sha256:a9a9a068b0fee2a319cb756a9f454a61f2e5fb13cfee3af5e957e7705e434d87",
+      "last_verified_at": "2026-12-07T03:00:15.909Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-07T03:00:20.126Z",
+      "history": [
+        {
+          "at": "2026-12-07T03:00:20.126Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-07T03:00:20.126Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-07T03:09:52.912Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-07T03:09:52.912Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-07T03:09:53.113Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-07T03:09:53.113Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 900
+    },
+    "opp_3280a9ef79d97490": {
+      "id": "opp_3280a9ef79d97490",
+      "fingerprint": "61b9383fbd87154e",
+      "title": "3 PhD Positions in Formulation and Processing of Multilayer Polymer Coatings",
+      "institution": "Eindhoven University of Technology (TU/e), Department of Chemical Engineering and Chemistry",
+      "city": "Eindhoven",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/nl/jobs/366031",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.academictransfer.com/nl/jobs/366031",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-03-01",
+      "content_hash": "sha256:67cb82c21da2506e6f604fd67f7dc16c9fc6cf9b6a3c59389513c0025a3ec02b",
+      "last_verified_at": "2026-12-07T03:00:16.093Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-07T03:00:20.370Z",
+      "history": [
+        {
+          "at": "2026-12-07T03:00:20.370Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-07T03:00:20.371Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_747d8f4d41895b20": {
+      "id": "opp_747d8f4d41895b20",
+      "fingerprint": "33ce18a665337e14",
+      "title": "Amsterdam UMC Fellowship 2027 (2 fellows)",
+      "institution": "Amsterdam UMC",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/nl/jobs/365929/amsterdam-umc-fellowship-2027-2-fellows",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365929/amsterdam-umc-fellowship-2027-2-fellows/apply/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-25T23:59:00+01:00",
+      "content_hash": "sha256:4fafd9582bcae4df74f4b0b739443e9a3c4d36f716e84de27b0871f0a45cf70e",
+      "last_verified_at": "2026-12-07T03:03:09.776Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-07T03:03:10.031Z",
+      "history": [
+        {
+          "at": "2026-12-07T03:03:10.031Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-07T03:03:10.031Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-07T03:09:55.999Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-07T03:09:55.999Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-07T03:09:56.217Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-07T03:09:56.217Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 907
+    },
+    "opp_aacf9bb406703dbc": {
+      "id": "opp_aacf9bb406703dbc",
+      "fingerprint": "84dad6e18389305e",
+      "title": "PhD Position Coupled Irradiation-Corrosion Mechanisms in Molten Salts",
+      "institution": "Delft University of Technology (TU Delft)",
+      "city": "Delft",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/en/jobs/365960/phd-position-coupled-irradiation-corrosion-mechanisms-in-molten-salts/",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365960/phd-position-coupled-irradiation-corrosion-mechanisms-in-molten-salts/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:d74e765df9de86f27c53089c9ef78ff9d9c543c2c1ca9a47a0d901a689764835",
+      "last_verified_at": "2026-12-07T03:03:48.737Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-07T03:03:48.996Z",
+      "history": [
+        {
+          "at": "2026-12-07T03:03:48.996Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-07T03:03:48.997Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-07T03:09:55.140Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-07T03:09:55.141Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-07T03:09:55.346Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-07T03:09:55.346Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 905
+    },
+    "opp_26750cde0bfb5a18": {
+      "id": "opp_26750cde0bfb5a18",
+      "fingerprint": "c47f74d4735666c8",
+      "title": "Professor & Director of The Centre for Developmental Neurobiology",
+      "institution": "King's College London, Institute of Psychiatry, Psychology & Neuroscience (IoPPN)",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.kcl.ac.uk/jobs/160806-professor-and-director-of-the-centre-for-developmental-neurobiology",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.kcl.ac.uk/jobs/160806-professor-and-director-of-the-centre-for-developmental-neurobiology",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-08T10:00:00+00:00",
+      "content_hash": "sha256:85986123020103e6c343bddaca3c608910f5fdb7cb8880755c7086e67051f79f",
+      "last_verified_at": "2026-12-07T03:04:46.635Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-07T03:04:49.404Z",
+      "history": [
+        {
+          "at": "2026-12-07T03:04:49.404Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-07T03:04:49.404Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-07T03:09:53.349Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-07T03:09:53.349Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-07T03:09:53.548Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-07T03:09:53.549Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 901
     }
   },
   "seen_urls": {
@@ -62616,7 +63214,19 @@
     "https://jobs.nottingham.ac.uk/MED2014": "opp_2873351b110efb5a",
     "https://jobs.canterbury.ac.nz/jobdetails/ajid/A5Vua/Post-Doctoral-Fellow-Wireless-Research-Centre,34899": "opp_e9912c5f02f4324d",
     "https://epi.ims.cam.ac.uk/blog/2026/11/20/applications-now-open-for-nihr-sphr-and-cam-dtp-joint-phd-studentship": "opp_528f200b55fc2e1a",
-    "https://liu.se/en/work-at-liu/vacancies/30310": "opp_80272db0dbcf78e1"
+    "https://liu.se/en/work-at-liu/vacancies/30310": "opp_80272db0dbcf78e1",
+    "https://kcl.ac.uk/jobs/163486-research-associate": "opp_0652fc3bedd4585a",
+    "https://academictransfer.com/en/jobs/365838/scientist-postdoc-in-earth-science": "opp_c613e90cb539d939",
+    "https://academictransfer.com/en/jobs/365838/scientist-postdoc-in-earth-science/apply": "opp_c613e90cb539d939",
+    "https://kcl.ac.uk/jobs/164387-lecturer-in-health-data-science": "opp_d4dea21e92c7bbc5",
+    "https://kcl.ac.uk/jobs/163467-lecturer-in-theoretical-physics": "opp_8210bc3b44557aad",
+    "https://kcl.ac.uk/jobs/164605-lecturer-in-population-mental-health": "opp_cd1538704b8a3135",
+    "https://ibs.re.kr/prog/recruit/eng/sub04_01/view.do?idx=2204&pageIndex=1": "opp_de07e9dea4bff049",
+    "https://academictransfer.com/nl/jobs/366031": "opp_3280a9ef79d97490",
+    "https://academictransfer.com/nl/jobs/365929/amsterdam-umc-fellowship-2027-2-fellows": "opp_747d8f4d41895b20",
+    "https://academictransfer.com/en/jobs/365929/amsterdam-umc-fellowship-2027-2-fellows/apply": "opp_747d8f4d41895b20",
+    "https://academictransfer.com/en/jobs/365960/phd-position-coupled-irradiation-corrosion-mechanisms-in-molten-salts": "opp_aacf9bb406703dbc",
+    "https://kcl.ac.uk/jobs/160806-professor-and-director-of-the-centre-for-developmental-neurobiology": "opp_26750cde0bfb5a18"
   },
-  "last_offer_number": 898
+  "last_offer_number": 907
 }
