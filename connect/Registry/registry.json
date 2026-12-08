@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-07T03:09:56.217Z",
+  "updated_at": "2026-12-08T03:10:13.687Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -8659,7 +8659,7 @@
       "deadline": "2026-12-07T23:59:00+01:00",
       "content_hash": "sha256:f2bb578e80606edf95b0875c916718ad42f9dafcc57a9f81819836e55c7c5f3f",
       "last_verified_at": "2026-10-20T01:59:19.104Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-20T01:59:25.734Z",
       "history": [
         {
@@ -8703,6 +8703,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-08T02:49:41.619Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-07T23:59:00+01:00 passed"
         }
       ],
       "offer_number": 103
@@ -11049,7 +11056,7 @@
       "deadline": "2026-12-06",
       "content_hash": "sha256:df13f8e866cbb22d4f06b8d8aeb1575e6ad64cd098a6be7ac4e0a8ef1c557cdc",
       "last_verified_at": "2026-10-22T02:01:02.344Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-22T02:01:19.856Z",
       "history": [
         {
@@ -11093,6 +11100,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-08T02:49:41.619Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-06 passed"
         }
       ],
       "offer_number": 138
@@ -37475,7 +37489,7 @@
       "deadline": "2026-12-07T12:00:00+00:00",
       "content_hash": "sha256:5e8775dfdb73b9f1e1c4ba122abe6594dd03529edb12fb4152f24409902b414c",
       "last_verified_at": "2026-11-13T03:42:29.217Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-13T03:03:09.956Z",
       "history": [
         {
@@ -37554,6 +37568,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-08T02:49:41.620Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-07T12:00:00+00:00 passed"
         }
       ],
       "offer_number": 517
@@ -61965,6 +61986,940 @@
         }
       ],
       "offer_number": 901
+    },
+    "opp_4709398040fe3712": {
+      "id": "opp_4709398040fe3712",
+      "fingerprint": "1bdf1ccbddd72835",
+      "title": "PhD Research Scholar positions - Department of Economics",
+      "institution": "NHH Norwegian School of Economics",
+      "city": "Bergen",
+      "country": "Norway",
+      "source_url": "https://www.jobbnorge.no/en/available-jobs/job/312070/phd-research-scholar-positions-department-of-economics",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.jobbnorge.no/en/available-jobs/job/312070/phd-research-scholar-positions-department-of-economics",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:df9fd932d2a98f6ba37053d9dba85cea57d4da0408f7cd373b14ffd18c5b9634",
+      "last_verified_at": "2026-12-08T02:55:32.517Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-08T02:55:34.982Z",
+      "history": [
+        {
+          "at": "2026-12-08T02:55:34.982Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-08T02:55:34.982Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-08T03:10:12.752Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-08T03:10:12.753Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-08T03:10:12.921Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-08T03:10:12.921Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 919
+    },
+    "opp_c7b83751e623d8f7": {
+      "id": "opp_c7b83751e623d8f7",
+      "fingerprint": "15e831736880d920",
+      "title": "Lecturer/Senior Lecturer in Special Needs and Inclusive Education",
+      "institution": "National Institute of Education (NIE), Nanyang Technological University",
+      "city": "Singapore",
+      "country": "Singapore",
+      "source_url": "https://www.jobs.ac.uk/job/DTU940/lecturer-senior-lecturer-in-special-needs-and-inclusive-education",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTU940/lecturer-senior-lecturer-in-special-needs-and-inclusive-education",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2026-12-31",
+      "content_hash": "sha256:eb7b7e5f7ad5b65928f1d1f18c5745077ec578bc2cf15ccc37a45618a1f53478",
+      "last_verified_at": "2026-12-08T02:55:32.777Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-08T02:55:35.161Z",
+      "history": [
+        {
+          "at": "2026-12-08T02:55:35.161Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-08T02:55:35.161Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-08T03:10:07.926Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-08T03:10:07.926Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-08T03:10:08.136Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-08T03:10:08.136Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 908
+    },
+    "opp_2a13927d745c0b71": {
+      "id": "opp_2a13927d745c0b71",
+      "fingerprint": "897d292a8418dc9d",
+      "title": "Abdullah Al-Mubarak Research Fellowship in Islamic or Middle Eastern Studies",
+      "institution": "Pembroke College, University of Cambridge",
+      "city": "Cambridge",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTV811/abdullah-al-mubarak-research-fellowship-in-islamic-or-middle-eastern-studies",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.jobs.ac.uk/job/DTV811/abdullah-al-mubarak-research-fellowship-in-islamic-or-middle-eastern-studies",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-04",
+      "content_hash": "sha256:ac57c14117bf759d63b8ddc1fefa8c5eb8e161683b6cc82c4690ebff0b6a6689",
+      "last_verified_at": "2026-12-08T02:55:33.005Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-08T02:55:35.368Z",
+      "history": [
+        {
+          "at": "2026-12-08T02:55:35.368Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-08T02:55:35.368Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-08T03:10:08.746Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-08T03:10:08.746Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-08T03:10:08.999Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-08T03:10:08.999Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 910
+    },
+    "opp_467ee9210b4b30b2": {
+      "id": "opp_467ee9210b4b30b2",
+      "fingerprint": "62fa8985b6f3fd08",
+      "title": "Lecturer in Global Studies",
+      "institution": "Victoria University of Wellington",
+      "city": "Wellington",
+      "country": "New Zealand",
+      "source_url": "https://www.jobs.ac.uk/job/DTU442/lecturer-in-global-studies",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTU442/lecturer-in-global-studies",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:6c096f6946cc96e61ee126cc0092dee9ea0ce42116e385b6610cb8504a3b39f8",
+      "last_verified_at": "2026-12-08T02:55:33.224Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-08T02:55:35.570Z",
+      "history": [
+        {
+          "at": "2026-12-08T02:55:35.570Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-08T02:55:35.571Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-08T03:10:12.363Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-08T03:10:12.363Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-08T03:10:12.579Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-08T03:10:12.579Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 918
+    },
+    "opp_24704e31f43649c8": {
+      "id": "opp_24704e31f43649c8",
+      "fingerprint": "4fd7fd4a8269837e",
+      "title": "Lecturer/Assistant Professor",
+      "institution": "University College Dublin, School of Architecture, Planning and Environmental Policy",
+      "city": "Dublin",
+      "country": "Ireland",
+      "source_url": "https://www.jobs.ac.uk/job/DTS199/lecturer-assistant-professor",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTS199/lecturer-assistant-professor",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-04T12:00:00+00:00",
+      "content_hash": "sha256:6102a37df8efd18de4a24673a881dae991f2133d36954ec580522f8d4dd2a393",
+      "last_verified_at": "2026-12-08T02:56:49.643Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-08T02:57:04.238Z",
+      "history": [
+        {
+          "at": "2026-12-08T02:57:04.238Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-08T02:57:04.238Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-08T03:10:09.688Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-08T03:10:09.688Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-08T03:10:09.929Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-08T03:10:09.929Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 912
+    },
+    "opp_5004733047a7933c": {
+      "id": "opp_5004733047a7933c",
+      "fingerprint": "c4ac5e3048495164",
+      "title": "PhD Studentship: Classifying and modifying cognitive states",
+      "institution": "University of Surrey",
+      "city": "Guildford",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTW113/phd-studentship-classifying-and-modifying-cognitive-states",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTW113/phd-studentship-classifying-and-modifying-cognitive-states",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-03",
+      "content_hash": "sha256:c5122945fdae2203f6b7e953a52de3db679b65ef696c7fab771e2f2987031896",
+      "last_verified_at": "2026-12-08T02:56:49.912Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-08T02:57:04.437Z",
+      "history": [
+        {
+          "at": "2026-12-08T02:57:04.437Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-08T02:57:04.438Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-08T03:10:08.319Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-08T03:10:08.319Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-08T03:10:08.515Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-08T03:10:08.515Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 909
+    },
+    "opp_0d88bd12752e748d": {
+      "id": "opp_0d88bd12752e748d",
+      "fingerprint": "dd912037094e14d3",
+      "title": "PhD Research Scholar positions - Department of Strategy and Management",
+      "institution": "NHH Norwegian School of Economics",
+      "city": "Bergen",
+      "country": "Norway",
+      "source_url": "https://www.jobbnorge.no/en/available-jobs/job/312072/phd-research-scholar-positions-department-of-strategy-and-management",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.jobbnorge.no/en/available-jobs/job/312072/phd-research-scholar-positions-department-of-strategy-and-management",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:410b127683e322ead4f05cca989744ed79bc6a34f4c6c8ba8e039f4f1eeb2a7a",
+      "last_verified_at": "2026-12-08T02:57:00.407Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-08T02:57:04.623Z",
+      "history": [
+        {
+          "at": "2026-12-08T02:57:04.623Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-08T02:57:04.623Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-08T03:10:11.907Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-08T03:10:11.907Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-08T03:10:12.116Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-08T03:10:12.116Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 917
+    },
+    "opp_8fc6608371729908": {
+      "id": "opp_8fc6608371729908",
+      "fingerprint": "9f45a6a5c97c1485",
+      "title": "Senior Research Associate (Part Time, Fixed Term)",
+      "institution": "University of Cambridge, Department of Public Health and Primary Care",
+      "city": "Cambridge",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTW096/senior-research-associate-part-time-fixed-term",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTW096/senior-research-associate-part-time-fixed-term",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10",
+      "content_hash": "sha256:11c841743cd30e28b4a0fa878172ef1d083ed757a3f9dd772f6b22744360adf5",
+      "last_verified_at": "2026-12-08T02:56:50.312Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-08T02:57:04.833Z",
+      "history": [
+        {
+          "at": "2026-12-08T02:57:04.833Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-08T02:57:04.833Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-08T03:10:11.036Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-08T03:10:11.036Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-08T03:10:11.236Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-08T03:10:11.236Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 915
+    },
+    "opp_5091e8941064fbfd": {
+      "id": "opp_5091e8941064fbfd",
+      "fingerprint": "cf950ce651e6ea4c",
+      "title": "Lecturer/Senior Lecturer Manufacturing and Design (869606)",
+      "institution": "University of Strathclyde, Faculty of Engineering",
+      "city": "Glasgow",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTV216/lecturer-senior-lecturer-manufacturing-and-design-869606",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTV216/lecturer-senior-lecturer-manufacturing-and-design-869606",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-08",
+      "content_hash": "sha256:f452036b48422060d3e8661ce0d125c116dcdc6b2e74de2a1ca42e59c3dc2525",
+      "last_verified_at": "2026-12-08T02:56:50.569Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-08T02:57:05.025Z",
+      "history": [
+        {
+          "at": "2026-12-08T02:57:05.025Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-08T02:57:05.025Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-08T03:10:10.149Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-08T03:10:10.149Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-08T03:10:10.356Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-08T03:10:10.356Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 913
+    },
+    "opp_0c0d3f69918bd600": {
+      "id": "opp_0c0d3f69918bd600",
+      "fingerprint": "d794e04ad668594f",
+      "title": "NYU Shanghai Postdoctoral Fellowship Program",
+      "institution": "NYU Shanghai",
+      "city": "Shanghai",
+      "country": "China",
+      "source_url": "https://research.shanghai.nyu.edu/resources/office-postdoctoral-program/prospective-postdocs",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://apply.interfolio.com/198080",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-12T23:59:00-05:00",
+      "content_hash": "sha256:d4f9ff7d56a8bf4dbcd0e90b45376cd7ada2bc93173f7d8d64cedb4ebab7fec6",
+      "last_verified_at": "2026-12-08T03:00:14.288Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-08T03:00:18.429Z",
+      "history": [
+        {
+          "at": "2026-12-08T03:00:18.429Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-08T03:00:18.430Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-08T03:10:13.483Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-08T03:10:13.483Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-08T03:10:13.687Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-08T03:10:13.687Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 921
+    },
+    "opp_0f5ed5cf7caac3e0": {
+      "id": "opp_0f5ed5cf7caac3e0",
+      "fingerprint": "9714b1f1f6321c2f",
+      "title": "Summer Research Interns, Center for Computational Biology",
+      "institution": "Flatiron Institute, Simons Foundation",
+      "city": "New York",
+      "country": "United States",
+      "source_url": "https://apply.interfolio.com/198118",
+      "source_list_url": "https://fellowshipsguide.com/category/internships/",
+      "application_url": "https://apply.interfolio.com/198118",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15T23:59:00-05:00",
+      "content_hash": "sha256:c51c5af641b8bb3424b56ad705da50d9e653104070de9e0976f8be82d6c938ba",
+      "last_verified_at": "2026-12-08T03:00:14.491Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-08T03:00:18.611Z",
+      "history": [
+        {
+          "at": "2026-12-08T03:00:18.612Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-08T03:00:18.612Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-08T03:10:13.106Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-08T03:10:13.107Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-08T03:10:13.304Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-08T03:10:13.304Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 920
+    },
+    "opp_bef644382d4150fe": {
+      "id": "opp_bef644382d4150fe",
+      "fingerprint": "d57ea3119542c92a",
+      "title": "Teaching and Research Fellows for Innovative & Human-Centered AI",
+      "institution": "Colgate University, Data Studies Program",
+      "city": "Hamilton",
+      "country": "United States",
+      "source_url": "https://apply.interfolio.com/198515",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://apply.interfolio.com/198515",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15T23:59:00-05:00",
+      "content_hash": "sha256:006f7a8cb721804bc9279c6fd32a05e5fc7a340b9d49c6c2d9f9e10297fe717f",
+      "last_verified_at": "2026-12-08T03:00:14.705Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-08T03:00:18.824Z",
+      "history": [
+        {
+          "at": "2026-12-08T03:00:18.824Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-08T03:00:18.824Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_0c24297e409b1dee": {
+      "id": "opp_0c24297e409b1dee",
+      "fingerprint": "db3ba1e6873bb69a",
+      "title": "Professor / Reader of Law",
+      "institution": "University of Huddersfield, School of Business, Education and Law",
+      "city": "Huddersfield",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTU943/professor-reader-of-law",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTU943/professor-reader-of-law",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10",
+      "content_hash": "sha256:0ee9d7b4ba2da5126c540218426f4e84f051ad7c4b18f0ecae952cff5b4bd508",
+      "last_verified_at": "2026-12-08T03:01:43.021Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-08T03:01:56.331Z",
+      "history": [
+        {
+          "at": "2026-12-08T03:01:56.331Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-08T03:01:56.332Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-08T03:10:10.580Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-08T03:10:10.580Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-08T03:10:10.844Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-08T03:10:10.844Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 914
+    },
+    "opp_fc7df694706f69f6": {
+      "id": "opp_fc7df694706f69f6",
+      "fingerprint": "21f00f6337f88dee",
+      "title": "PhD Candidate within the COCO project: Circulation of Mortuary Practices in Early Medieval Europe",
+      "institution": "Leiden University, Faculty of Archaeology",
+      "city": "Leiden",
+      "country": "Netherlands",
+      "source_url": "https://careers.universiteitleiden.nl/job/PhD-Candidate-within-the-COCO-project-Circulation-of-Mortuary-Practices-in-Early-Medieval-Europe/17084-nl_NL/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://careers.universiteitleiden.nl/job/PhD-Candidate-within-the-COCO-project-Circulation-of-Mortuary-Practices-in-Early-Medieval-Europe/17084-nl_NL/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10",
+      "content_hash": "sha256:da5920c8bc389c4cfa2c16430fb81ac8bfed47fd43c7c6e0f9f2225af71faeaf",
+      "last_verified_at": "2026-12-08T03:02:25.628Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-08T03:02:25.875Z",
+      "history": [
+        {
+          "at": "2026-12-08T03:02:25.876Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-08T03:02:25.876Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-08T03:10:11.436Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-08T03:10:11.436Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-08T03:10:11.661Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-08T03:10:11.661Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 916
+    },
+    "opp_8218f9823bb458ba": {
+      "id": "opp_8218f9823bb458ba",
+      "fingerprint": "565b2f6d80cd92c2",
+      "title": "Health Sciences Librarian (Tenure Track)",
+      "institution": "Stony Brook University Libraries",
+      "city": "Stony Brook",
+      "country": "United States",
+      "source_url": "https://apply.interfolio.com/197497",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://apply.interfolio.com/197497",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10T23:59:00-05:00",
+      "content_hash": "sha256:bf8d792d6dd49dd30b1ab8bc5ae8e355c06657f34cc3bb9c65e4ded0d833ebc3",
+      "last_verified_at": "2026-12-08T03:03:51.003Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-08T03:03:58.675Z",
+      "history": [
+        {
+          "at": "2026-12-08T03:03:58.675Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-08T03:03:58.675Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_6ccf5b20d728edc7": {
+      "id": "opp_6ccf5b20d728edc7",
+      "fingerprint": "0e5af5eeec6c9ce1",
+      "title": "Two PhD candidate positions in Cultural Anthropology on the research project 'New Craft'",
+      "institution": "Leiden University, Institute of Cultural Anthropology & Development Sociology",
+      "city": "Leiden",
+      "country": "Netherlands",
+      "source_url": "https://careers.universiteitleiden.nl/job/Two-PhD-candidate-positions-in-Cultural-Anthropology-on-the-research-project-%27New-Craft%27/17074-nl_NL/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://careers.universiteitleiden.nl/job/Two-PhD-candidate-positions-in-Cultural-Anthropology-on-the-research-project-%27New-Craft%27/17074-nl_NL/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-04",
+      "content_hash": "sha256:bfb064ae94679d5e88fce8e668acb8a0c83a387a5e551742831b114c4a202a6d",
+      "last_verified_at": "2026-12-08T03:03:58.465Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-08T03:03:58.854Z",
+      "history": [
+        {
+          "at": "2026-12-08T03:03:58.854Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-08T03:03:58.854Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-08T03:10:09.231Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-08T03:10:09.231Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-08T03:10:09.475Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-08T03:10:09.475Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 911
     }
   },
   "seen_urls": {
@@ -63226,7 +64181,24 @@
     "https://academictransfer.com/nl/jobs/365929/amsterdam-umc-fellowship-2027-2-fellows": "opp_747d8f4d41895b20",
     "https://academictransfer.com/en/jobs/365929/amsterdam-umc-fellowship-2027-2-fellows/apply": "opp_747d8f4d41895b20",
     "https://academictransfer.com/en/jobs/365960/phd-position-coupled-irradiation-corrosion-mechanisms-in-molten-salts": "opp_aacf9bb406703dbc",
-    "https://kcl.ac.uk/jobs/160806-professor-and-director-of-the-centre-for-developmental-neurobiology": "opp_26750cde0bfb5a18"
+    "https://kcl.ac.uk/jobs/160806-professor-and-director-of-the-centre-for-developmental-neurobiology": "opp_26750cde0bfb5a18",
+    "https://jobbnorge.no/en/available-jobs/job/312070/phd-research-scholar-positions-department-of-economics": "opp_4709398040fe3712",
+    "https://jobs.ac.uk/job/DTU940/lecturer-senior-lecturer-in-special-needs-and-inclusive-education": "opp_c7b83751e623d8f7",
+    "https://jobs.ac.uk/job/DTV811/abdullah-al-mubarak-research-fellowship-in-islamic-or-middle-eastern-studies": "opp_2a13927d745c0b71",
+    "https://jobs.ac.uk/job/DTU442/lecturer-in-global-studies": "opp_467ee9210b4b30b2",
+    "https://jobs.ac.uk/job/DTS199/lecturer-assistant-professor": "opp_24704e31f43649c8",
+    "https://jobs.ac.uk/job/DTW113/phd-studentship-classifying-and-modifying-cognitive-states": "opp_5004733047a7933c",
+    "https://jobbnorge.no/en/available-jobs/job/312072/phd-research-scholar-positions-department-of-strategy-and-management": "opp_0d88bd12752e748d",
+    "https://jobs.ac.uk/job/DTW096/senior-research-associate-part-time-fixed-term": "opp_8fc6608371729908",
+    "https://jobs.ac.uk/job/DTV216/lecturer-senior-lecturer-manufacturing-and-design-869606": "opp_5091e8941064fbfd",
+    "https://research.shanghai.nyu.edu/resources/office-postdoctoral-program/prospective-postdocs": "opp_0c0d3f69918bd600",
+    "https://apply.interfolio.com/198080": "opp_0c0d3f69918bd600",
+    "https://apply.interfolio.com/198118": "opp_0f5ed5cf7caac3e0",
+    "https://apply.interfolio.com/198515": "opp_bef644382d4150fe",
+    "https://jobs.ac.uk/job/DTU943/professor-reader-of-law": "opp_0c24297e409b1dee",
+    "https://careers.universiteitleiden.nl/job/PhD-Candidate-within-the-COCO-project-Circulation-of-Mortuary-Practices-in-Early-Medieval-Europe/17084-nl_NL": "opp_fc7df694706f69f6",
+    "https://apply.interfolio.com/197497": "opp_8218f9823bb458ba",
+    "https://careers.universiteitleiden.nl/job/Two-PhD-candidate-positions-in-Cultural-Anthropology-on-the-research-project-%27New-Craft%27/17074-nl_NL": "opp_6ccf5b20d728edc7"
   },
-  "last_offer_number": 907
+  "last_offer_number": 921
 }
