@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "institution": {
+    "name": "University of Cambridge, Department of Public Health and Primary Care",
+    "website": "https://www.cam.ac.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "skills": [],
+  "pipeline_status": "DISCOVERED",
+  "application_status": "OPEN_LIKELY",
+  "discovered_at": "2026-12-08T02:56:49.448Z",
+  "last_verified_at": "2026-12-08T02:56:50.312Z",
+  "opportunity_type": "research",
+  "title": {
+    "value": "Senior Research Associate (Part Time, Fixed Term)",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTW096/senior-research-associate-part-time-fixed-term",
+    "evidence_quote": "Senior Research Associate (Part Time, Fixed Term) at University of Cambridge"
+  },
+  "application_url": "https://www.jobs.ac.uk/job/DTW096/senior-research-associate-part-time-fixed-term",
+  "source_url": "https://www.jobs.ac.uk/job/DTW096/senior-research-associate-part-time-fixed-term",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "location": {
+    "city": "Cambridge",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "field": "Primary care / end-of-life care research",
+  "seniority": "Senior Research Associate (postdoctoral)",
+  "qualifications": [
+    "PhD in a health, social science, engineering, healthcare systems, inclusive design or related discipline",
+    "Substantial postdoctoral research experience"
+  ],
+  "description_short": "Senior Research Associate in the Primary Care Unit, University of Cambridge Department of Public Health and Primary Care, in a team researching care for people dying at home. Requires a relevant PhD and substantial postdoctoral research experience.",
+  "published_at": {
+    "value": "2026-12-04",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTW096/senior-research-associate-part-time-fixed-term",
+    "evidence_quote": "Placed On: 4th December 2026"
+  },
+  "deadline": {
+    "value": "2027-01-10",
+    "timezone": "Europe/London",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTW096/senior-research-associate-part-time-fixed-term",
+    "evidence_quote": "closing date of 10 January 2027"
+  },
+  "status_evidence": [
+    "jobs.ac.uk advert DTW096 (job reference SN51916), seen in search results: placed 4 December 2026, closing 10 January 2027",
+    "jobs.cam.ac.uk listing reportedly gives 3 December 2026 as posting date",
+    "Posted within the 21-day freshness window; deadline after 2026-12-28",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are text shown in web-search result excerpts; re-check them word-for-word on the live page before publishing",
+    "Compensation, funding, duration, start date, headcount and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Deadline quote is a search-result rendering; re-check 'Closes' on the live advert",
+    "A jobs.ac.uk listing page showed a different entry for this department closing 17 December; confirm reference SN51916 closes 10 January 2027",
+    "Application URL is the jobs.ac.uk advert; the jobs.cam.ac.uk page for SN51916 was not identified",
+    "Title includes the employer's wording 'Part Time, Fixed Term'; employment_type left unspecified per policy"
+  ],
+  "id": "opp_8fc6608371729908",
+  "fingerprint": "9f45a6a5c97c1485",
+  "content_hash": "sha256:11c841743cd30e28b4a0fa878172ef1d083ed757a3f9dd772f6b22744360adf5"
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "institution": {
+    "name": "National Institute of Education (NIE), Nanyang Technological University",
+    "website": "https://www.ntu.edu.sg/nie",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "skills": [],
+  "pipeline_status": "DISCOVERED",
+  "application_status": "OPEN_LIKELY",
+  "discovered_at": "2026-12-08T02:55:23.897Z",
+  "last_verified_at": "2026-12-08T02:55:32.777Z",
+  "opportunity_type": "academic_position",
+  "title": {
+    "value": "Lecturer/Senior Lecturer in Special Needs and Inclusive Education",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU940/lecturer-senior-lecturer-in-special-needs-and-inclusive-education",
+    "evidence_quote": "Lecturer/Senior Lecturer in Special Needs and Inclusive Education at National Institute of Education"
+  },
+  "application_url": "https://www.jobs.ac.uk/job/DTU940/lecturer-senior-lecturer-in-special-needs-and-inclusive-education",
+  "source_url": "https://www.jobs.ac.uk/job/DTU940/lecturer-senior-lecturer-in-special-needs-and-inclusive-education",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "location": {
+    "city": "Singapore",
+    "country": "Singapore",
+    "country_code": "SG"
+  },
+  "field": "Special Needs and Inclusive Education",
+  "seniority": "Lecturer / Senior Lecturer",
+  "qualifications": [],
+  "description_short": "Lecturer/Senior Lecturer post in the Psychology and Child & Human Development Department at NIE Singapore, contributing to undergraduate, graduate and professional education programmes in Special Needs and Inclusive Education. Applications are submitted online with publications and impact statements.",
+  "published_at": {
+    "value": "2026-12-02",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU940/lecturer-senior-lecturer-in-special-needs-and-inclusive-education",
+    "evidence_quote": "placement date of 2 December 2026"
+  },
+  "deadline": {
+    "value": "2026-12-31",
+    "timezone": "Asia/Singapore",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU940/lecturer-senior-lecturer-in-special-needs-and-inclusive-education",
+    "evidence_quote": "The closing date for applications is 31 December 2026."
+  },
+  "status_evidence": [
+    "jobs.ac.uk advert DTU940 (seen in search results): 'The closing date for applications is 31 December 2026.'",
+    "NIE Upcoming Positions page (https://www.ntu.edu.sg/nie/faculty/upcoming-positions) lists Special Needs and Inclusive Education, Lecturer / Senior Lecturer, period of application 1 Dec 2026 to 31 Dec 2026 (per search summary)",
+    "Posted within the 21-day freshness window; deadline 2026-12-31 is after 2026-12-28",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are text shown in web-search result excerpts; re-check them word-for-word on the live page before publishing",
+    "Compensation, funding, duration, start date, headcount and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Posting date is from a search-result summary of the jobs.ac.uk advert, not an exact page label; re-check 'Placed On' on the live advert",
+    "A jobs.ac.uk category page shows a UK-style salary figure that does not fit a Singapore post; compensation not recorded",
+    "Application URL is the jobs.ac.uk advert ('Apply' button); an NTU careers-portal link for this exact post was not found",
+    "Deadline is close (31 December 2026); re-check before publishing"
+  ],
+  "id": "opp_c7b83751e623d8f7",
+  "fingerprint": "15e831736880d920",
+  "content_hash": "sha256:eb7b7e5f7ad5b65928f1d1f18c5745077ec578bc2cf15ccc37a45618a1f53478"
+}
