@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "discovered_at": "2026-12-09T04:00:00.000Z",
+  "last_verified_at": "2026-12-09T02:59:57.175Z",
+  "opportunity_type": "postdoc",
+  "title": {
+    "value": "Postdoctoral Research Fellow",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTV699/postdoctoral-research-fellow",
+    "evidence_quote": "Postdoctoral Research Fellow at University of Exeter"
+  },
+  "institution": {
+    "name": "University of Exeter, Faculty of Health and Life Sciences",
+    "website": "https://www.exeter.ac.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.jobs.ac.uk/job/DTV699/postdoctoral-research-fellow",
+  "source_url": "https://www.jobs.ac.uk/job/DTV699/postdoctoral-research-fellow",
+  "location": {
+    "city": "Exeter",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "field": "Health research",
+  "seniority": "Postdoctoral",
+  "qualifications": [],
+  "skills": [],
+  "description_short": "Postdoctoral research fellow post in the University of Exeter's Faculty of Health and Life Sciences, co-leading research projects with Professor Jane Blazeby; full or part time.",
+  "published_at": {
+    "value": "2026-12-03",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTV699/postdoctoral-research-fellow",
+    "evidence_quote": "Placed On: 3rd December 2026"
+  },
+  "deadline": {
+    "value": "2027-01-07",
+    "timezone": null,
+    "evidence_url": "https://www.jobs.ac.uk/job/DTV699/postdoctoral-research-fellow",
+    "evidence_quote": "Closes: 7th January 2027"
+  },
+  "status_evidence": [
+    "jobs.ac.uk advert DTV699 (job ref 2358), seen in web-search results: placed on 3 December 2026, closes 7 January 2027",
+    "Posted within the 21-day window; deadline after 2026-12-29",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official advert page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "The advert is the employer's own posting on jobs.ac.uk; the university's own vacancy page was not located",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Research topic, qualifications and city not detailed in the evidence seen; city assumed from the university name",
+    "Closing time not stated in the evidence seen",
+    "Other Exeter listings with similar titles show different dates; these dates are from the DTV699 advert"
+  ],
+  "id": "opp_f216af169261ff46",
+  "fingerprint": "a56e5bfd0b13270b",
+  "content_hash": "sha256:a8ef4ab07b57a8749c89460dbfc8ff84ad6eef9917bd0aca0c197c4f9e73ba54"
+}

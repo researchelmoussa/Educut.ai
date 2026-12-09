@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "discovered_at": "2026-12-09T06:15:00.000Z",
+  "last_verified_at": "2026-12-09T03:08:02.573Z",
+  "opportunity_type": "academic_position",
+  "title": {
+    "value": "Lecturer in Education",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTS579/lecturer-in-education",
+    "evidence_quote": "Lecturer in Education at University College Birmingham"
+  },
+  "institution": {
+    "name": "University College Birmingham",
+    "website": "https://www.ucb.ac.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.jobs.ac.uk/job/DTS579/lecturer-in-education",
+  "source_url": "https://www.jobs.ac.uk/job/DTS579/lecturer-in-education",
+  "location": {
+    "city": "Birmingham",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "field": "Early Years and Primary Education",
+  "seniority": "Lecturer",
+  "qualifications": [
+    "Application pack downloaded from the university's website via the advert"
+  ],
+  "skills": [
+    "Teaching",
+    "Early years and primary education"
+  ],
+  "description_short": "Lecturer post at University College Birmingham centred on Early Years and Primary Education teaching, with some work across programmes from HE3 to HE7.",
+  "published_at": {
+    "value": "2026-11-20",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTS579/lecturer-in-education",
+    "evidence_quote": "Placed On: 20th November 2026"
+  },
+  "deadline": {
+    "value": "2027-01-03",
+    "timezone": null,
+    "evidence_url": "https://www.jobs.ac.uk/job/DTS579/lecturer-in-education",
+    "evidence_quote": "closes 3rd January 2027"
+  },
+  "status_evidence": [
+    "jobs.ac.uk advert DTS579 (job ref REQ000666), seen in web-search results: placed on 20 November 2026, closes 3 January 2027",
+    "Posted within the 21-day window; deadline after 2026-12-29",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official advert page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "The advert is the employer's own posting on jobs.ac.uk; the employer's own vacancy page was not located",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Closing time not stated in the evidence seen",
+    "Qualifications not detailed in the evidence seen"
+  ],
+  "id": "opp_615f27c12a67c93b",
+  "fingerprint": "43cc2a20742d3a24",
+  "content_hash": "sha256:df32e79e8514908049c203ae78c1a9d699619d9126b47927ce9f2b31449567ae"
+}

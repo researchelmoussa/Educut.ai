@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "discovered_at": "2026-12-09T05:30:00.000Z",
+  "last_verified_at": "2026-12-09T03:05:11.275Z",
+  "opportunity_type": "research",
+  "title": {
+    "value": "Research Engineer (Fluid Laboratory and Marine Systems)",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU653/research-engineer-fluid-laboratory-and-marine-systems",
+    "evidence_quote": "Research Engineer (Fluid Laboratory and Marine Systems) at UCL"
+  },
+  "institution": {
+    "name": "UCL, Department of Mechanical Engineering",
+    "website": "https://www.ucl.ac.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.jobs.ac.uk/job/DTU653/research-engineer-fluid-laboratory-and-marine-systems",
+  "source_url": "https://www.jobs.ac.uk/job/DTU653/research-engineer-fluid-laboratory-and-marine-systems",
+  "location": {
+    "city": "London",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "field": "Mechanical engineering / marine hydrodynamics",
+  "seniority": "Research Engineer",
+  "qualifications": [
+    "Application: CV and supporting statement addressing each criterion in the job description and person specification"
+  ],
+  "skills": [
+    "Towing tank and wave tank operation",
+    "Experimental fluid mechanics"
+  ],
+  "description_short": "Research engineer post in UCL Mechanical Engineering centred on the department's fluid and marine laboratories, especially its towing and wave tanks, at the Bloomsbury campus.",
+  "published_at": {
+    "value": "2026-12-01",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU653/research-engineer-fluid-laboratory-and-marine-systems",
+    "evidence_quote": "Placed On: 1st December 2026"
+  },
+  "deadline": {
+    "value": "2027-01-03",
+    "timezone": null,
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU653/research-engineer-fluid-laboratory-and-marine-systems",
+    "evidence_quote": "closes on 3 January 2027"
+  },
+  "status_evidence": [
+    "jobs.ac.uk advert DTU653 (job ref B04-08140), seen in web-search results: placed on 1 December 2026, closes 3 January 2027",
+    "Posted within the 21-day window; deadline after 2026-12-29",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official advert page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "The advert is the employer's own posting on jobs.ac.uk; the university's own vacancy page was not located",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Deadline quote is the wording shown in search results; re-check the exact 'Closes' line on the live page",
+    "Closing time not stated in the evidence seen"
+  ],
+  "id": "opp_13142a1fbd677a88",
+  "fingerprint": "db30eaf464358322",
+  "content_hash": "sha256:a4cea76dad9a509c4cf6d27f6f298d7662126725c87fc1fd258e9739e4cdc8e0"
+}
