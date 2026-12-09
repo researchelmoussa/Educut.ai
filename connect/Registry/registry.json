@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-08T03:10:13.687Z",
+  "updated_at": "2026-12-09T03:15:03.433Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -223,7 +223,7 @@
       "deadline": "2026-12-08T23:59:00+00:00",
       "content_hash": "sha256:f7091619f05094e6a7bf31fecef6a214e58633eb7e9857b6750c32a0d775c3c7",
       "last_verified_at": "2026-10-11T19:37:43.468Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-13T10:30:32.997Z",
       "history": [
         {
@@ -267,6 +267,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-09T02:50:24.329Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-08T23:59:00+00:00 passed"
         }
       ],
       "offer_number": 4
@@ -9059,7 +9066,7 @@
       "deadline": "2026-12-07T23:59:00-05:00",
       "content_hash": "sha256:229bafd13d3b9344746a4a05364e952ab346278a864fc025e2c69ccd43674eed",
       "last_verified_at": "2026-10-20T01:59:20.171Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-20T01:59:26.778Z",
       "history": [
         {
@@ -9103,6 +9110,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-09T02:50:24.330Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-07T23:59:00-05:00 passed"
         }
       ],
       "offer_number": 109
@@ -13650,7 +13664,7 @@
       "deadline": "2026-12-07",
       "content_hash": "sha256:d47b3e3e48700d9a2b0441bfc9220231aa015dd2ecd0f3f79d9139efc02192b2",
       "last_verified_at": "2026-10-23T01:59:51.816Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-23T02:00:00.773Z",
       "history": [
         {
@@ -13694,6 +13708,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-09T02:50:24.330Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-07 passed"
         }
       ],
       "offer_number": 175
@@ -16145,7 +16166,7 @@
       "deadline": "2026-12-07",
       "content_hash": "sha256:71a182cfa347d7983fd694561d2348e07eb52065efcfe0066c49d1750104b54e",
       "last_verified_at": "2026-10-25T03:02:56.795Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-25T03:03:06.754Z",
       "history": [
         {
@@ -16189,6 +16210,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-09T02:50:24.330Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-07 passed"
         }
       ],
       "offer_number": 212
@@ -19439,7 +19467,7 @@
       "deadline": "2026-12-08T16:00:00+00:00",
       "content_hash": "sha256:dcd72a5a73979d2e0af456ee7d9a1b77a12fb19f9c7a32f2d9b87480b480211e",
       "last_verified_at": "2026-10-28T02:58:35.279Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-28T02:58:35.405Z",
       "history": [
         {
@@ -19483,6 +19511,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-09T02:50:24.330Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-08T16:00:00+00:00 passed"
         }
       ],
       "offer_number": 269
@@ -62920,6 +62955,1541 @@
         }
       ],
       "offer_number": 911
+    },
+    "opp_e37b7ffcde9f39d6": {
+      "id": "opp_e37b7ffcde9f39d6",
+      "fingerprint": "2922a94b54f34124",
+      "title": "Postdoctoral Associate (Muthukrishna Lab) (Collective Brains Project Economics & History)",
+      "institution": "New York University, Department of Psychology",
+      "city": "New York",
+      "country": "United States",
+      "source_url": "https://apply.interfolio.com/198107",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://apply.interfolio.com/198107",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:883fd8f257f5767a419033e068c082bef58004e6d0a507853806bbabc74b6081",
+      "last_verified_at": "2026-12-09T02:53:07.266Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T02:53:08.955Z",
+      "history": [
+        {
+          "at": "2026-12-09T02:53:08.955Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T02:53:08.955Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:13:10.673Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:13:10.674Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:15:01.212Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:15:01.212Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 939
+    },
+    "opp_aada86e15978b230": {
+      "id": "opp_aada86e15978b230",
+      "fingerprint": "5e17003f8ed5ea76",
+      "title": "Postdoctoral Research Associate in Psychiatric Genetics",
+      "institution": "King's College London, Social, Genetic & Developmental Psychiatry Centre (IoPPN)",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.kcl.ac.uk/jobs/165045-postdoctoral-research-associate-in-psychiatric-genetics",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.kcl.ac.uk/jobs/165045-postdoctoral-research-associate-in-psychiatric-genetics",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10",
+      "content_hash": "sha256:746e468ee2b02586f22fba9b5f9fcea25028ffbeb0c1b5c0ce3f4ca34d492ea5",
+      "last_verified_at": "2026-12-09T02:54:02.314Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T02:54:02.497Z",
+      "history": [
+        {
+          "at": "2026-12-09T02:54:02.497Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T02:54:02.497Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:12:27.187Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:12:27.187Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:14:59.409Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:14:59.409Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 934
+    },
+    "opp_f3b4a2ed2dc4fbf8": {
+      "id": "opp_f3b4a2ed2dc4fbf8",
+      "fingerprint": "df21e667d6ab7144",
+      "title": "Postdoctoral Research Associate",
+      "institution": "King's College London, Menzies Centre for Australian Studies",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.kcl.ac.uk/jobs/164845-postdoctoral-research-associate",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.kcl.ac.uk/jobs/164845-postdoctoral-research-associate",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10",
+      "content_hash": "sha256:5cecaa3bf84e903d44497ecb5132c800a81acec25a4fa4ac73a8ca852f017adc",
+      "last_verified_at": "2026-12-09T02:54:31.126Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T02:54:31.291Z",
+      "history": [
+        {
+          "at": "2026-12-09T02:54:31.291Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T02:54:31.291Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:12:27.560Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:12:27.560Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:14:59.768Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:14:59.768Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 935
+    },
+    "opp_eb3633c08bc02180": {
+      "id": "opp_eb3633c08bc02180",
+      "fingerprint": "e4daa441409a3f65",
+      "title": "AI Policy Specialist",
+      "institution": "Princeton University, Center for Information Technology Policy (CITP)",
+      "city": "Washington",
+      "country": "United States",
+      "source_url": "https://apply.interfolio.com/197763",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://apply.interfolio.com/197763",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-04-30T23:59:00-04:00",
+      "content_hash": "sha256:390e15b198b442805eca63b6baa9d901d7853d1b0a8b35fc7d544b59c58818ea",
+      "last_verified_at": "2026-12-09T02:56:14.702Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T02:56:14.931Z",
+      "history": [
+        {
+          "at": "2026-12-09T02:56:14.931Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T02:56:14.932Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:13:26.944Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:13:26.944Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:15:03.432Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:15:03.433Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 945
+    },
+    "opp_0752e871cdf8d3e2": {
+      "id": "opp_0752e871cdf8d3e2",
+      "fingerprint": "e34bded1ddb4cc2d",
+      "title": "Research Fellow",
+      "institution": "University of Warwick, Department of Politics and International Studies (PAIS)",
+      "city": "Coventry",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTV329/research-fellow",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTV329/research-fellow",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31T23:59:00+00:00",
+      "content_hash": "sha256:7ffa59ae6582d4edc4e5c9019df68584b19515408333b76d8d753b5f7af49af5",
+      "last_verified_at": "2026-12-09T02:59:56.984Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:00:00.721Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:00:00.721Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:00:00.721Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:13:12.113Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:13:12.113Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:15:02.723Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:15:02.724Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 943
+    },
+    "opp_f216af169261ff46": {
+      "id": "opp_f216af169261ff46",
+      "fingerprint": "a56e5bfd0b13270b",
+      "title": "Postdoctoral Research Fellow",
+      "institution": "University of Exeter, Faculty of Health and Life Sciences",
+      "city": "Exeter",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTV699/postdoctoral-research-fellow",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTV699/postdoctoral-research-fellow",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-07",
+      "content_hash": "sha256:a8ef4ab07b57a8749c89460dbfc8ff84ad6eef9917bd0aca0c197c4f9e73ba54",
+      "last_verified_at": "2026-12-09T02:59:57.175Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:00:00.932Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:00:00.932Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:00:00.932Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:14:21.642Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:14:21.642Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:14:58.667Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:14:58.667Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 932
+    },
+    "opp_b5033155d560567e": {
+      "id": "opp_b5033155d560567e",
+      "fingerprint": "cbcf218baf0ac189",
+      "title": "Postdoctoral Scientist",
+      "institution": "Cancer Research UK Manchester Institute, The University of Manchester",
+      "city": "Manchester",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTX113/postdoctoral-scientist-chromatin-regulation-in-cancer",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTX113/postdoctoral-scientist-chromatin-regulation-in-cancer",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-12T18:00:00+00:00",
+      "content_hash": "sha256:c1fc9495e67804a8bc201624ac41c4f82248899324120c13737b672012ffb653",
+      "last_verified_at": "2026-12-09T02:59:57.358Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-09T03:00:01.145Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:00:01.145Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:00:01.145Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_f9f051065c336817": {
+      "id": "opp_f9f051065c336817",
+      "fingerprint": "90b5071c1f7af16a",
+      "title": "Lecturer/Senior Lecturer (Teaching and Research or Education) in Mathematics",
+      "institution": "Brunel University London, Department of Mathematics",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTV786/lecturer-senior-lecturer-teaching-and-research-or-education-in-mathematics",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTV786/lecturer-senior-lecturer-teaching-and-research-or-education-in-mathematics",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10",
+      "content_hash": "sha256:16fec4cf3c4aa3cf5f7fbd53e48bf11d7746b8c52437e567725bfda8ce986f18",
+      "last_verified_at": "2026-12-09T03:00:57.147Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:00:57.327Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:00:57.327Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:00:57.327Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:12:27.928Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:12:27.928Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:15:00.114Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:15:00.114Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 936
+    },
+    "opp_28781cbc5568d919": {
+      "id": "opp_28781cbc5568d919",
+      "fingerprint": "1e8e9e9bf762bae2",
+      "title": "Assistant Professor (Education)",
+      "institution": "London School of Economics and Political Science, Marshall Institute",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTU914/assistant-professor-education",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTU914/assistant-professor-education",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10",
+      "content_hash": "sha256:d581938dce5ad781d541b63197013757dbe46aa8c1d39816ae78c144020f6e8f",
+      "last_verified_at": "2026-12-09T03:00:57.517Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:00:57.704Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:00:57.704Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:00:57.705Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:14:22.277Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:14:22.277Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:14:59.041Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:14:59.041Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 933
+    },
+    "opp_acb9ed32e0f12f08": {
+      "id": "opp_acb9ed32e0f12f08",
+      "fingerprint": "7e33cd72954bf3f4",
+      "title": "Research Assistant/Associate (Fixed Term)",
+      "institution": "University of Cambridge, Cambridge Digital Humanities",
+      "city": "Cambridge",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTV866/research-assistant-associate-fixed-term",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTV866/research-assistant-associate-fixed-term",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-03",
+      "content_hash": "sha256:19155671dfa9c363a29e3e8cc02b470b9a869240d655d86dd48b8164e94e0f6e",
+      "last_verified_at": "2026-12-09T03:00:57.882Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:00:58.074Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:00:58.074Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:00:58.075Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:11:55.962Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:11:55.962Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:14:56.181Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:14:56.181Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 925
+    },
+    "opp_74d24b981ab9ce72": {
+      "id": "opp_74d24b981ab9ce72",
+      "fingerprint": "fec53aa8f03417bf",
+      "title": "Postdoctoral Researcher: Leadership, AI and the Future of Work",
+      "institution": "Vrije Universiteit Amsterdam (VU), School of Business and Economics",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/en/jobs/365775/postdoctoral-researcher-leadership-ai-and-the-future-of-work",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://www.academictransfer.com/en/jobs/365775/postdoctoral-researcher-leadership-ai-and-the-future-of-work",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-05",
+      "content_hash": "sha256:ffcc7097310b1074ac0ed0070aff9e5dc5f7c992299aaf66c385e5a7fa535269",
+      "last_verified_at": "2026-12-09T03:01:48.289Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:01:48.473Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:01:48.473Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:01:48.473Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:13:23.559Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:13:23.559Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:14:57.564Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:14:57.564Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 929
+    },
+    "opp_4643ca17c90eafd2": {
+      "id": "opp_4643ca17c90eafd2",
+      "fingerprint": "fd498d51a0a0503b",
+      "title": "PhD in Bayesian Statistics and Deep Learning",
+      "institution": "University of Amsterdam (UvA)",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/en/jobs/366090/phd-in-bayesian-statistics-and-deep-learning/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366090/phd-in-bayesian-statistics-and-deep-learning/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:01c718fc1c676f54396efbb504e64f1ad83a5cbfbf29efad9f337a3dbf1e41b9",
+      "last_verified_at": "2026-12-09T03:02:31.369Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:02:31.551Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:02:31.551Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:02:31.551Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:13:11.760Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:13:11.761Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:15:02.328Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:15:02.328Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 942
+    },
+    "opp_47c9088a28230915": {
+      "id": "opp_47c9088a28230915",
+      "fingerprint": "a85cc07d6f4b7d15",
+      "title": "Associate Professor (Teaching) in Management Practice",
+      "institution": "UCL, School of Management",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTW728/associate-professor-teaching-in-management-practice",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTW728/associate-professor-teaching-in-management-practice",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-11",
+      "content_hash": "sha256:a30255b1f3384bb34a670b86f3be52fcd8529178280fca0de0cf25ab8237fbd6",
+      "last_verified_at": "2026-12-09T03:04:11.387Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:04:11.557Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:04:11.557Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:04:11.557Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:12:28.264Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:12:28.264Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:15:00.480Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:15:00.480Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 937
+    },
+    "opp_3702d3dc5a436c02": {
+      "id": "opp_3702d3dc5a436c02",
+      "fingerprint": "672f79bb4c652c30",
+      "title": "Research Associate in Atmospheric Dynamics",
+      "institution": "University of Bath, Department of Electronic & Electrical Engineering",
+      "city": "Bath",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTU536/research-associate-in-atmospheric-dynamics",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTU536/research-associate-in-atmospheric-dynamics",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-07",
+      "content_hash": "sha256:50448e9a6174a89e4f48b49f81c83d49fc3840f47c2ec8cc1a90f2e5000f6ab5",
+      "last_verified_at": "2026-12-09T03:05:10.936Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:05:11.098Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:05:11.098Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:05:11.098Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:13:24.846Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:13:24.846Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:14:58.288Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:14:58.288Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 931
+    },
+    "opp_13142a1fbd677a88": {
+      "id": "opp_13142a1fbd677a88",
+      "fingerprint": "db30eaf464358322",
+      "title": "Research Engineer (Fluid Laboratory and Marine Systems)",
+      "institution": "UCL, Department of Mechanical Engineering",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTU653/research-engineer-fluid-laboratory-and-marine-systems",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTU653/research-engineer-fluid-laboratory-and-marine-systems",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-03",
+      "content_hash": "sha256:a4cea76dad9a509c4cf6d27f6f298d7662126725c87fc1fd258e9739e4cdc8e0",
+      "last_verified_at": "2026-12-09T03:05:11.275Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:05:11.445Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:05:11.445Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:05:11.445Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:11:55.306Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:11:55.306Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:14:55.440Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:14:55.441Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 923
+    },
+    "opp_d719ddcdb9174788": {
+      "id": "opp_d719ddcdb9174788",
+      "fingerprint": "0276a374b7275379",
+      "title": "Future Leaders Fellowship - UKRI (Round 12)",
+      "institution": "Swansea University",
+      "city": "Swansea",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTU786/future-leaders-fellowship-ukri-round-12",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.jobs.ac.uk/job/DTU786/future-leaders-fellowship-ukri-round-12",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-13T10:00:00+00:00",
+      "content_hash": "sha256:57a452bff1a7c85476a1b0989d7627d0489603a54ae81141edef63655459f298",
+      "last_verified_at": "2026-12-09T03:05:11.639Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:05:11.810Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:05:11.810Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:05:11.810Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:12:28.612Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:12:28.612Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:15:00.845Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:15:00.846Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 938
+    },
+    "opp_0dbff0f233d429d6": {
+      "id": "opp_0dbff0f233d429d6",
+      "fingerprint": "c034754c1d23572f",
+      "title": "PhD: Synthesis, characterisation, and/or modelling of hydrogen storage materials",
+      "institution": "University of Nottingham",
+      "city": "Nottingham",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTU202/phd-synthesis-characterisation-and-or-modelling-of-hydrogen-storage-materials",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTU202/phd-synthesis-characterisation-and-or-modelling-of-hydrogen-storage-materials",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-28",
+      "content_hash": "sha256:a0b8c4b2aefa0b0e1018f3f0e638814c4862a76208d1a08abda3c76e5c6d82d4",
+      "last_verified_at": "2026-12-09T03:06:06.048Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:06:06.232Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:06:06.233Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:06:06.233Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:13:26.581Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:13:26.581Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:15:03.077Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:15:03.077Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 944
+    },
+    "opp_b0a795ca66997976": {
+      "id": "opp_b0a795ca66997976",
+      "fingerprint": "6654aa83eddb2563",
+      "title": "Associate Professor in Law",
+      "institution": "University of Leicester, Leicester Law School",
+      "city": "Leicester",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTU213/associate-professor-in-law",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTU213/associate-professor-in-law",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-04",
+      "content_hash": "sha256:e3a3d0cf21c37e0420c8538fd23b8de8d77ea43a864c349ba6a006c6e594b5f2",
+      "last_verified_at": "2026-12-09T03:06:06.384Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:06:06.572Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:06:06.572Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:06:06.572Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:13:22.212Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:13:22.212Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:14:56.860Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:14:56.860Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 927
+    },
+    "opp_f645bb9e3bd6c86b": {
+      "id": "opp_f645bb9e3bd6c86b",
+      "fingerprint": "42b7c64c1c5b1bda",
+      "title": "Assistant Professor in Corporate Law 1 year (Fixed Term)",
+      "institution": "University of Cambridge, Faculty of Law",
+      "city": "Cambridge",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTU026/assistant-professor-in-corporate-law-1-year-fixed-term",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTU026/assistant-professor-in-corporate-law-1-year-fixed-term",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-03",
+      "content_hash": "sha256:b559ac4dbd2346b64b6f8dd0128e5b3a4e96b8dd07dd092288b7421c3d3a5c10",
+      "last_verified_at": "2026-12-09T03:06:06.753Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:06:06.961Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:06:06.961Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:06:06.961Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:11:56.307Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:11:56.307Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:14:56.515Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:14:56.515Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 926
+    },
+    "opp_92fcb2345fc5db31": {
+      "id": "opp_92fcb2345fc5db31",
+      "fingerprint": "a463dddf3ac38e60",
+      "title": "ISRF Early-Career Fellowship",
+      "institution": "Independent Social Research Foundation (ISRF)",
+      "city": null,
+      "country": null,
+      "source_url": "https://www.jobs.ac.uk/job/DTT738/isrf-early-career-fellowship",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.jobs.ac.uk/job/DTT738/isrf-early-career-fellowship",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-29T17:00:00+00:00",
+      "content_hash": "sha256:8d6df0979c9e65ef6cf25fef03b1f4d79d536684091d8e7340c15729ddcfaa71",
+      "last_verified_at": "2026-12-09T03:08:16.076Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:06:07.320Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:06:07.321Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:06:07.321Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:08:16.256Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-09T03:13:11.393Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:13:11.393Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:15:01.994Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:15:01.994Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 941
+    },
+    "opp_7a22e69f9b6c112d": {
+      "id": "opp_7a22e69f9b6c112d",
+      "fingerprint": "1ca490f130f2f4e1",
+      "title": "AIB Assistant Professor in Nature and Creative Practice",
+      "institution": "Trinity College Dublin, The University of Dublin, School of Creative Arts",
+      "city": "Dublin",
+      "country": "Ireland",
+      "source_url": "https://www.jobs.ac.uk/job/DTS516/aib-assistant-professor-in-nature-and-creative-practice",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTS516/aib-assistant-professor-in-nature-and-creative-practice",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-06T12:00:00+00:00",
+      "content_hash": "sha256:d83b15e32a77aee296f01b9b398672d3126e5c86ce66f8145a96dd56fd6f6efe",
+      "last_verified_at": "2026-12-09T03:07:20.902Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:07:21.074Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:07:21.074Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:07:21.074Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:13:24.217Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:13:24.217Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:14:57.930Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:14:57.931Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 930
+    },
+    "opp_1246ab250c1aa910": {
+      "id": "opp_1246ab250c1aa910",
+      "fingerprint": "83dede572e57b87f",
+      "title": "Marie Skłodowska-Curie Doctoral Network Researcher",
+      "institution": "Imperial College London",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTS217/marie-skodowska-curie-doctoral-network-researcher",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTS217/marie-skodowska-curie-doctoral-network-researcher",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-03",
+      "content_hash": "sha256:d4321422f8da1d3c38fc6b282f5b0a868565fd657b846809776d5b097c58ad6c",
+      "last_verified_at": "2026-12-09T03:07:26.522Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:07:21.409Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:07:21.409Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:07:21.409Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:07:26.668Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-09T03:11:54.960Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:11:54.960Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:14:55.064Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:14:55.064Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 922
+    },
+    "opp_d47a9f1a71917671": {
+      "id": "opp_d47a9f1a71917671",
+      "fingerprint": "a16f365048470650",
+      "title": "Associate Professorship of Philosophy",
+      "institution": "University of Oxford, New College",
+      "city": "Oxford",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTR918/associate-professorship-of-philosophy",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTR918/associate-professorship-of-philosophy",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-04T23:59:00+00:00",
+      "content_hash": "sha256:01cf2ecd6a87debc378acb77ab57039444d97e15266f287ad659576ad1ada3f3",
+      "last_verified_at": "2026-12-09T03:07:21.577Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:07:21.756Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:07:21.756Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:07:21.757Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:13:22.886Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:13:22.886Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:14:57.231Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:14:57.231Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 928
+    },
+    "opp_615f27c12a67c93b": {
+      "id": "opp_615f27c12a67c93b",
+      "fingerprint": "43cc2a20742d3a24",
+      "title": "Lecturer in Education",
+      "institution": "University College Birmingham",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTS579/lecturer-in-education",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTS579/lecturer-in-education",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-03",
+      "content_hash": "sha256:df32e79e8514908049c203ae78c1a9d699619d9126b47927ce9f2b31449567ae",
+      "last_verified_at": "2026-12-09T03:08:02.573Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:08:02.749Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:08:02.749Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:08:02.749Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:11:55.641Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:11:55.641Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:14:55.813Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:14:55.813Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 924
+    },
+    "opp_c42bf75ecede9d4b": {
+      "id": "opp_c42bf75ecede9d4b",
+      "fingerprint": "eb164ce4d4fe253c",
+      "title": "UM Postdoctoral Fellow in Institute of Advanced Studies in Humanities and Social Sciences",
+      "institution": "University of Macau, Institute of Advanced Studies in Humanities and Social Sciences",
+      "city": "Macau",
+      "country": "Macau",
+      "source_url": "https://www.jobs.ac.uk/job/DTU875/um-postdoctoral-fellow-in-institute-of-advanced-studies-in-humanities-and-social-sciences",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTU875/um-postdoctoral-fellow-in-institute-of-advanced-studies-in-humanities-and-social-sciences",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-29",
+      "content_hash": "sha256:ac61fdf34510402b63bc5072bc3a93b180a174785eee26d0e52cab908efae9e9",
+      "last_verified_at": "2026-12-09T03:08:02.948Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-09T03:08:03.122Z",
+      "history": [
+        {
+          "at": "2026-12-09T03:08:03.122Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-09T03:08:03.122Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-09T03:13:11.036Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-09T03:13:11.036Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-09T03:15:01.599Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-09T03:15:01.600Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 940
     }
   },
   "seen_urls": {
@@ -64198,7 +65768,32 @@
     "https://jobs.ac.uk/job/DTU943/professor-reader-of-law": "opp_0c24297e409b1dee",
     "https://careers.universiteitleiden.nl/job/PhD-Candidate-within-the-COCO-project-Circulation-of-Mortuary-Practices-in-Early-Medieval-Europe/17084-nl_NL": "opp_fc7df694706f69f6",
     "https://apply.interfolio.com/197497": "opp_8218f9823bb458ba",
-    "https://careers.universiteitleiden.nl/job/Two-PhD-candidate-positions-in-Cultural-Anthropology-on-the-research-project-%27New-Craft%27/17074-nl_NL": "opp_6ccf5b20d728edc7"
+    "https://careers.universiteitleiden.nl/job/Two-PhD-candidate-positions-in-Cultural-Anthropology-on-the-research-project-%27New-Craft%27/17074-nl_NL": "opp_6ccf5b20d728edc7",
+    "https://apply.interfolio.com/198107": "opp_e37b7ffcde9f39d6",
+    "https://kcl.ac.uk/jobs/165045-postdoctoral-research-associate-in-psychiatric-genetics": "opp_aada86e15978b230",
+    "https://kcl.ac.uk/jobs/164845-postdoctoral-research-associate": "opp_f3b4a2ed2dc4fbf8",
+    "https://apply.interfolio.com/197763": "opp_eb3633c08bc02180",
+    "https://jobs.ac.uk/job/DTV329/research-fellow": "opp_0752e871cdf8d3e2",
+    "https://jobs.ac.uk/job/DTV699/postdoctoral-research-fellow": "opp_f216af169261ff46",
+    "https://jobs.ac.uk/job/DTX113/postdoctoral-scientist-chromatin-regulation-in-cancer": "opp_b5033155d560567e",
+    "https://jobs.ac.uk/job/DTV786/lecturer-senior-lecturer-teaching-and-research-or-education-in-mathematics": "opp_f9f051065c336817",
+    "https://jobs.ac.uk/job/DTU914/assistant-professor-education": "opp_28781cbc5568d919",
+    "https://jobs.ac.uk/job/DTV866/research-assistant-associate-fixed-term": "opp_acb9ed32e0f12f08",
+    "https://academictransfer.com/en/jobs/365775/postdoctoral-researcher-leadership-ai-and-the-future-of-work": "opp_74d24b981ab9ce72",
+    "https://academictransfer.com/en/jobs/366090/phd-in-bayesian-statistics-and-deep-learning": "opp_4643ca17c90eafd2",
+    "https://jobs.ac.uk/job/DTW728/associate-professor-teaching-in-management-practice": "opp_47c9088a28230915",
+    "https://jobs.ac.uk/job/DTU536/research-associate-in-atmospheric-dynamics": "opp_3702d3dc5a436c02",
+    "https://jobs.ac.uk/job/DTU653/research-engineer-fluid-laboratory-and-marine-systems": "opp_13142a1fbd677a88",
+    "https://jobs.ac.uk/job/DTU786/future-leaders-fellowship-ukri-round-12": "opp_d719ddcdb9174788",
+    "https://jobs.ac.uk/job/DTU202/phd-synthesis-characterisation-and-or-modelling-of-hydrogen-storage-materials": "opp_0dbff0f233d429d6",
+    "https://jobs.ac.uk/job/DTU213/associate-professor-in-law": "opp_b0a795ca66997976",
+    "https://jobs.ac.uk/job/DTU026/assistant-professor-in-corporate-law-1-year-fixed-term": "opp_f645bb9e3bd6c86b",
+    "https://jobs.ac.uk/job/DTT738/isrf-early-career-fellowship": "opp_92fcb2345fc5db31",
+    "https://jobs.ac.uk/job/DTS516/aib-assistant-professor-in-nature-and-creative-practice": "opp_7a22e69f9b6c112d",
+    "https://jobs.ac.uk/job/DTS217/marie-skodowska-curie-doctoral-network-researcher": "opp_1246ab250c1aa910",
+    "https://jobs.ac.uk/job/DTR918/associate-professorship-of-philosophy": "opp_d47a9f1a71917671",
+    "https://jobs.ac.uk/job/DTS579/lecturer-in-education": "opp_615f27c12a67c93b",
+    "https://jobs.ac.uk/job/DTU875/um-postdoctoral-fellow-in-institute-of-advanced-studies-in-humanities-and-social-sciences": "opp_c42bf75ecede9d4b"
   },
-  "last_offer_number": 921
+  "last_offer_number": 945
 }
