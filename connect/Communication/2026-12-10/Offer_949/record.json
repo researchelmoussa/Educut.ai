@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "discovered_at": "2026-12-10T02:57:04.354Z",
+  "last_verified_at": "2026-12-10T02:57:09.211Z",
+  "opportunity_type": "phd",
+  "title": {
+    "value": "Doctoral student in verifiable AI-generated computing systems",
+    "evidence_url": "https://www.kth.se/lediga-jobb/992801?l=en",
+    "evidence_quote": "\"Doctoral student in verifiable AI-generated computing systems\" position is 15 January 2027"
+  },
+  "institution": {
+    "name": "KTH Royal Institute of Technology, School of Electrical Engineering and Computer Science",
+    "website": "https://www.kth.se",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.kth.se/lediga-jobb/992801?l=en",
+  "source_url": "https://www.kth.se/lediga-jobb/992801?l=en",
+  "location": {
+    "city": "Stockholm",
+    "country": "Sweden",
+    "country_code": "SE"
+  },
+  "field": "Computer science / formal verification",
+  "seniority": "Doctoral",
+  "qualifications": [
+    "Second-cycle degree or substantially equivalent knowledge",
+    "English at B/6 level (mandatory)",
+    "Experience with formal verification tools such as Lean is a merit"
+  ],
+  "skills": [
+    "Formal verification",
+    "Machine learning",
+    "Computer systems"
+  ],
+  "description_short": "Doctoral position in the MINDS research group at KTH's School of Electrical Engineering and Computer Science, developing methods that check AI-generated software and hardware for correctness, reliability and security, drawing on formal verification and machine learning.",
+  "published_at": {
+    "value": "2026-12-03",
+    "evidence_url": "https://www.kth.se/lediga-jobb/992801?l=en",
+    "evidence_quote": "The full listing gives a publication date of 3 December 2026 and reference number PA-2026-4002."
+  },
+  "deadline": {
+    "value": "2027-01-15",
+    "timezone": "Europe/Stockholm",
+    "evidence_url": "https://www.kth.se/lediga-jobb/992801?l=en",
+    "evidence_quote": "Last application date 15.Jan.2027"
+  },
+  "status_evidence": [
+    "KTH posting 992801 (ref PA-2026-4002) seen in web-search results: published 3 December 2026, last application date 15.Jan.2027; KTH vacancies table also lists Application deadline: 2027-01-15",
+    "Posted within the 21-day window; deadline after 2026-12-30, year stated",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified"
+  ],
+  "id": "opp_c6c625bda5fd45e5",
+  "fingerprint": "d91cf2bc291f3369",
+  "content_hash": "sha256:e501172d4deb7e5b08c30b35e2f620d673364b3e64ed03237db0bb518ebaa04d"
+}

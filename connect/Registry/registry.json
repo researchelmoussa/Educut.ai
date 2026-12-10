@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-09T03:15:03.433Z",
+  "updated_at": "2026-12-10T03:16:13.826Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -8197,7 +8197,7 @@
       "deadline": "2026-12-09T15:00:00-05:00",
       "content_hash": "sha256:908aeab81b8e2f8bd3c1460ba9370e939b0681dc0059b3cabfe7b207ef1085b7",
       "last_verified_at": "2026-10-20T01:59:17.820Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-20T01:59:24.506Z",
       "history": [
         {
@@ -8241,6 +8241,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-10T02:50:01.717Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-09T15:00:00-05:00 passed"
         }
       ],
       "offer_number": 96
@@ -10863,7 +10870,7 @@
       "deadline": "2026-12-08",
       "content_hash": "sha256:ddc75e78b245615a2a282466c5b68f80a58c61707f4070cb6280d7f855dafcba",
       "last_verified_at": "2026-10-22T02:03:00.575Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-22T02:01:19.349Z",
       "history": [
         {
@@ -10914,6 +10921,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-10T02:50:01.717Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-08 passed"
         }
       ],
       "offer_number": 135
@@ -11718,7 +11732,7 @@
       "deadline": "2026-12-08",
       "content_hash": "sha256:5e67cf4798e6686d9de1ba9deb5c84133216b56e45333f77492f18e4c5d21eed",
       "last_verified_at": "2026-10-22T02:00:59.213Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-22T02:01:21.552Z",
       "history": [
         {
@@ -11762,6 +11776,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-10T02:50:01.717Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-08 passed"
         }
       ],
       "offer_number": 148
@@ -19770,7 +19791,7 @@
       "deadline": "2026-12-08",
       "content_hash": "sha256:d7e161c33ba8164729c78f2fdd0671e9c7fdae0cbf982271d8267f5e1274e3cd",
       "last_verified_at": "2026-10-28T03:02:15.261Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-28T02:58:36.701Z",
       "history": [
         {
@@ -19814,6 +19835,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-10T02:50:01.717Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-08 passed"
         }
       ],
       "offer_number": 274
@@ -24429,7 +24457,7 @@
       "deadline": "2026-12-08",
       "content_hash": "sha256:5fc975ffa045963c07392c4cad887609a0aad2fe64ec6aa618ffc63d3db26fdd",
       "last_verified_at": "2026-10-31T03:16:53.815Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-31T03:17:04.975Z",
       "history": [
         {
@@ -24473,6 +24501,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-10T02:50:01.717Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-08 passed"
         }
       ],
       "offer_number": 345
@@ -29342,7 +29377,7 @@
       "deadline": "2026-12-08",
       "content_hash": "sha256:c7a45b913e740b9e1b4ff920d99bdc02385ce2e47ac9873a2118bc189ebaebfc",
       "last_verified_at": "2026-11-04T05:58:43.017Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-04T05:58:43.191Z",
       "history": [
         {
@@ -29386,6 +29421,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-10T02:50:01.717Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-08 passed"
         }
       ],
       "offer_number": 421
@@ -29404,7 +29446,7 @@
       "deadline": "2026-12-08",
       "content_hash": "sha256:a4f8329341c2e8e74df1645ba38a4c5737b3f7bd6d5e4f78d8ec9ad5fe01083c",
       "last_verified_at": "2026-11-04T05:59:02.170Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-04T05:59:02.306Z",
       "history": [
         {
@@ -29448,6 +29490,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-10T02:50:01.717Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-08 passed"
         }
       ],
       "offer_number": 422
@@ -64490,6 +64539,750 @@
         }
       ],
       "offer_number": 940
+    },
+    "opp_de843efb56bdb4eb": {
+      "id": "opp_de843efb56bdb4eb",
+      "fingerprint": "bb2d3a6c85d58211",
+      "title": "Doctoral student in Probabilistic Machine Learning",
+      "institution": "KTH Royal Institute of Technology, School of Electrical Engineering and Computer Science",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "source_url": "https://www.kth.se/lediga-jobb/993487?l=en",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.kth.se/lediga-jobb/993487?l=en",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:9b1a2db29f303b85c17738a04ae9de1b0033949188f576a946a92d09dd74b142",
+      "last_verified_at": "2026-12-10T02:57:09.044Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-10T02:57:13.713Z",
+      "history": [
+        {
+          "at": "2026-12-10T02:57:13.713Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-10T02:57:13.713Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-10T03:14:18.174Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-10T03:14:18.174Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-10T03:16:11.526Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-10T03:16:11.526Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 950
+    },
+    "opp_c6c625bda5fd45e5": {
+      "id": "opp_c6c625bda5fd45e5",
+      "fingerprint": "d91cf2bc291f3369",
+      "title": "Doctoral student in verifiable AI-generated computing systems",
+      "institution": "KTH Royal Institute of Technology, School of Electrical Engineering and Computer Science",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "source_url": "https://www.kth.se/lediga-jobb/992801?l=en",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.kth.se/lediga-jobb/992801?l=en",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:e501172d4deb7e5b08c30b35e2f620d673364b3e64ed03237db0bb518ebaa04d",
+      "last_verified_at": "2026-12-10T02:57:09.211Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-10T02:57:13.916Z",
+      "history": [
+        {
+          "at": "2026-12-10T02:57:13.916Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-10T02:57:13.916Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-10T03:14:17.861Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-10T03:14:17.861Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-10T03:16:11.186Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-10T03:16:11.186Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 949
+    },
+    "opp_5ca2c50b3c057ed0": {
+      "id": "opp_5ca2c50b3c057ed0",
+      "fingerprint": "e6f4b793c577b0d0",
+      "title": "Doctoral student in high-performance computing for multiphase flows",
+      "institution": "KTH Royal Institute of Technology, School of Engineering Sciences",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "source_url": "https://www.kth.se/lediga-jobb/994064?l=en",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.kth.se/lediga-jobb/994064?l=en",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-08",
+      "content_hash": "sha256:bd849b89febc72987f828d1f5da7081cf17ea827e5a4b57c9cceedc42fd8b8b0",
+      "last_verified_at": "2026-12-10T02:57:09.383Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-10T02:57:14.104Z",
+      "history": [
+        {
+          "at": "2026-12-10T02:57:14.104Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-10T02:57:14.104Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-10T03:14:16.936Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-10T03:14:16.936Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-10T03:16:10.116Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-10T03:16:10.116Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 946
+    },
+    "opp_780aaaec4b451114": {
+      "id": "opp_780aaaec4b451114",
+      "fingerprint": "d8d3549f67f80920",
+      "title": "PhD student in Political Science",
+      "institution": "Lund University, Department of Political Science",
+      "city": "Lund",
+      "country": "Sweden",
+      "source_url": "https://lu.varbi.com/en/what:job/jobID:999027/type:job/where:4/apply:1",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://lu.varbi.com/en/what:job/jobID:999027/type:job/where:4/apply:1",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-07",
+      "content_hash": "sha256:b368c4f4da842a8a76e3f91678dd7ad2a9bbd98dba99804d51c2b8113f7872a9",
+      "last_verified_at": "2026-12-10T02:57:09.525Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-10T02:57:14.288Z",
+      "history": [
+        {
+          "at": "2026-12-10T02:57:14.288Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-10T02:57:14.288Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-10T03:14:55.016Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-10T03:14:55.017Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-10T03:16:12.832Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-10T03:16:12.832Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 954
+    },
+    "opp_c82dd8432d33d2ea": {
+      "id": "opp_c82dd8432d33d2ea",
+      "fingerprint": "7f5bdcdfad42a519",
+      "title": "Doctoral Student in Media and Communication (Children and digital media)",
+      "institution": "Lund University, Faculty of Social Sciences",
+      "city": "Lund",
+      "country": "Sweden",
+      "source_url": "https://lu.varbi.com/en/what:job/jobID:994380/type:job/where:4/apply:1",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://lu.varbi.com/en/what:job/jobID:994380/type:job/where:4/apply:1",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-28",
+      "content_hash": "sha256:410c4fa80215edc98ca4d17e5b7dadc6bf77bfcf7642b1d771119eca2fdc29d9",
+      "last_verified_at": "2026-12-10T02:57:09.682Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-10T02:57:14.459Z",
+      "history": [
+        {
+          "at": "2026-12-10T02:57:14.459Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-10T02:57:14.459Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-10T03:15:13.485Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-10T03:15:13.485Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-10T03:16:13.481Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-10T03:16:13.481Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 956
+    },
+    "opp_bf4398536caabd61": {
+      "id": "opp_bf4398536caabd61",
+      "fingerprint": "c1c12046776da178",
+      "title": "Assistant Professor - Integrated Circuits and Systems",
+      "institution": "University of Toronto, Edward S. Rogers Sr. Department of Electrical and Computer Engineering",
+      "city": "Toronto",
+      "country": "Canada",
+      "source_url": "https://jobs.utoronto.ca/job/Toronto-Assistant-Professor-Integrated-Circuits-and-Systems-ON/608546717",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://jobs.utoronto.ca/job/Toronto-Assistant-Professor-Integrated-Circuits-and-Systems-ON/608546717",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-03-04T23:59:00-05:00",
+      "content_hash": "sha256:6294cb36ded420aef5378362e84a69e3e9a2c62998ba91f2a22f485bfc847d57",
+      "last_verified_at": "2026-12-10T02:57:09.826Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-10T02:57:14.642Z",
+      "history": [
+        {
+          "at": "2026-12-10T02:57:14.642Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-10T02:57:14.642Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-10T03:15:13.840Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-10T03:15:13.840Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-10T03:16:13.826Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-10T03:16:13.826Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 957
+    },
+    "opp_9623afe479969d11": {
+      "id": "opp_9623afe479969d11",
+      "fingerprint": "fd28245d33630a22",
+      "title": "Postdoctoral Researcher in Sociology with a focus on AI, Power and Politics",
+      "institution": "Umeå University, Department of Sociology",
+      "city": "Umeå",
+      "country": "Sweden",
+      "source_url": "https://umu.varbi.com/en/what:job/jobID:996307",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://umu.varbi.com/en/what:job/jobID:996307",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-28",
+      "content_hash": "sha256:f51edf955271e0fca339398f11e2e62ccdc01624458153da8ed21019afe9501e",
+      "last_verified_at": "2026-12-10T03:03:06.461Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-10T03:03:06.611Z",
+      "history": [
+        {
+          "at": "2026-12-10T03:03:06.611Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-10T03:03:06.611Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-10T03:14:55.345Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-10T03:14:55.345Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-10T03:16:13.162Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-10T03:16:13.163Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 955
+    },
+    "opp_35b7c23ab87b9677": {
+      "id": "opp_35b7c23ab87b9677",
+      "fingerprint": "83bb5434fb062613",
+      "title": "Doctoral Researcher (Software Engineering, DataOps and MLOps)",
+      "institution": "Tampere University, Faculty of Information Technology and Communication Sciences",
+      "city": null,
+      "country": "Finland",
+      "source_url": "https://tuni.rekrytointi.com/paikat/?jgid=3&jid=3239&o=A_RJ",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://tuni.rekrytointi.com/paikat/?jgid=3&jid=3239&o=A_RJ",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-18T23:59:00+02:00",
+      "content_hash": "sha256:ea9e0398b224ba422218c2f8f3d9e343267034949ab016014192c6aceb2011ad",
+      "last_verified_at": "2026-12-10T03:03:06.762Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-10T03:03:06.946Z",
+      "history": [
+        {
+          "at": "2026-12-10T03:03:06.946Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-10T03:03:06.946Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-10T03:14:54.023Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-10T03:14:54.023Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-10T03:16:11.854Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-10T03:16:11.854Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 951
+    },
+    "opp_e1114a4040a724c6": {
+      "id": "opp_e1114a4040a724c6",
+      "fingerprint": "b8e96735fbd42b9a",
+      "title": "PhD on the dynamics of digitized experimentation",
+      "institution": "Erasmus University Rotterdam, International Institute of Social Studies (ISS)",
+      "city": "The Hague",
+      "country": "Netherlands",
+      "source_url": "https://www.eur.nl/en/working-at-eur/vacancies/phd-dynamics-digitized-experimentation",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.eur.nl/en/working-at-eur/vacancies/phd-dynamics-digitized-experimentation",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10",
+      "content_hash": "sha256:1eda7d54accfdf91a9897ee27285e6537d4b56f4cb72a4e992c70d051b91284f",
+      "last_verified_at": "2026-12-10T03:05:55.958Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-10T03:05:56.142Z",
+      "history": [
+        {
+          "at": "2026-12-10T03:05:56.142Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-10T03:05:56.143Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-10T03:14:17.544Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-10T03:14:17.544Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-10T03:16:10.826Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-10T03:16:10.826Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 948
+    },
+    "opp_0b468060b8397b9b": {
+      "id": "opp_0b468060b8397b9b",
+      "fingerprint": "2bbbed654ab8c861",
+      "title": "PhD position: Rethinking how people and goods move in climate-neutral cities",
+      "institution": "University of Twente",
+      "city": "Enschede",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/nl/jobs/366082/phd-position-rethinking-how-people-and-goods-move-in-climate-neutral-cities",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.academictransfer.com/nl/jobs/366082/phd-position-rethinking-how-people-and-goods-move-in-climate-neutral-cities",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:efb08406dbdb3f747573bebe4f75d46fb86f1f2fae79648c2e77c2f0ab12a265",
+      "last_verified_at": "2026-12-10T03:05:56.296Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-10T03:05:56.445Z",
+      "history": [
+        {
+          "at": "2026-12-10T03:05:56.445Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-10T03:05:56.445Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-10T03:14:54.352Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-10T03:14:54.352Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-10T03:16:12.192Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-10T03:16:12.192Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 952
+    },
+    "opp_f2eb4762a5c26e58": {
+      "id": "opp_f2eb4762a5c26e58",
+      "fingerprint": "d12a0abe9c4d6324",
+      "title": "PhD Position in Human Neuroscience: Neuromodulation of Human Pyramidal Neurons",
+      "institution": "Vrije Universiteit Amsterdam, Department of Integrative Neurophysiology (CNCR)",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "source_url": "https://workingat.vu.nl/vacancies/phd-position-in-human-neuroscience-neuromodulation-of-human-pyramidal-neurons-amsterdam-1366138",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://workingat.vu.nl/vacancies/phd-position-in-human-neuroscience-neuromodulation-of-human-pyramidal-neurons-amsterdam-1366138",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:0e10fb2d0942c2389299e79c51356f3ccf59941a3103cd5fc548607d20fc48f4",
+      "last_verified_at": "2026-12-10T03:05:56.604Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-10T03:05:56.757Z",
+      "history": [
+        {
+          "at": "2026-12-10T03:05:56.757Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-10T03:05:56.757Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-10T03:14:54.666Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-10T03:14:54.666Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-10T03:16:12.522Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-10T03:16:12.522Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 953
+    },
+    "opp_73ad77093e93e9ed": {
+      "id": "opp_73ad77093e93e9ed",
+      "fingerprint": "07c9c1de3dd03723",
+      "title": "Assistant Professor in Humanitarian Studies",
+      "institution": "Erasmus University Rotterdam, International Institute of Social Studies (ISS)",
+      "city": "The Hague",
+      "country": "Netherlands",
+      "source_url": "https://www.eur.nl/en/vacancy/1364468",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.eur.nl/en/vacancy/1364468",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10",
+      "content_hash": "sha256:34d7c3351a3694ef605c3824895d28f82be28b4b8310fcc5fce1a6a30f433c72",
+      "last_verified_at": "2026-12-10T03:07:34.907Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-10T03:07:35.061Z",
+      "history": [
+        {
+          "at": "2026-12-10T03:07:35.061Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-10T03:07:35.061Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-10T03:14:17.248Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-10T03:14:17.248Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-10T03:16:10.463Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-10T03:16:10.464Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 947
     }
   },
   "seen_urls": {
@@ -65793,7 +66586,19 @@
     "https://jobs.ac.uk/job/DTS217/marie-skodowska-curie-doctoral-network-researcher": "opp_1246ab250c1aa910",
     "https://jobs.ac.uk/job/DTR918/associate-professorship-of-philosophy": "opp_d47a9f1a71917671",
     "https://jobs.ac.uk/job/DTS579/lecturer-in-education": "opp_615f27c12a67c93b",
-    "https://jobs.ac.uk/job/DTU875/um-postdoctoral-fellow-in-institute-of-advanced-studies-in-humanities-and-social-sciences": "opp_c42bf75ecede9d4b"
+    "https://jobs.ac.uk/job/DTU875/um-postdoctoral-fellow-in-institute-of-advanced-studies-in-humanities-and-social-sciences": "opp_c42bf75ecede9d4b",
+    "https://kth.se/lediga-jobb/993487?l=en": "opp_de843efb56bdb4eb",
+    "https://kth.se/lediga-jobb/992801?l=en": "opp_c6c625bda5fd45e5",
+    "https://kth.se/lediga-jobb/994064?l=en": "opp_5ca2c50b3c057ed0",
+    "https://lu.varbi.com/en/what:job/jobID:999027/type:job/where:4/apply:1": "opp_780aaaec4b451114",
+    "https://lu.varbi.com/en/what:job/jobID:994380/type:job/where:4/apply:1": "opp_c82dd8432d33d2ea",
+    "https://jobs.utoronto.ca/job/Toronto-Assistant-Professor-Integrated-Circuits-and-Systems-ON/608546717": "opp_bf4398536caabd61",
+    "https://umu.varbi.com/en/what:job/jobID:996307": "opp_9623afe479969d11",
+    "https://tuni.rekrytointi.com/paikat?jgid=3&jid=3239&o=A_RJ": "opp_35b7c23ab87b9677",
+    "https://eur.nl/en/working-at-eur/vacancies/phd-dynamics-digitized-experimentation": "opp_e1114a4040a724c6",
+    "https://academictransfer.com/nl/jobs/366082/phd-position-rethinking-how-people-and-goods-move-in-climate-neutral-cities": "opp_0b468060b8397b9b",
+    "https://workingat.vu.nl/vacancies/phd-position-in-human-neuroscience-neuromodulation-of-human-pyramidal-neurons-amsterdam-1366138": "opp_f2eb4762a5c26e58",
+    "https://eur.nl/en/vacancy/1364468": "opp_73ad77093e93e9ed"
   },
-  "last_offer_number": 945
+  "last_offer_number": 957
 }
