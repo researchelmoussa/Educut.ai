@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "discovered_at": "2026-12-10T03:03:06.331Z",
+  "last_verified_at": "2026-12-10T03:03:06.762Z",
+  "opportunity_type": "phd",
+  "title": {
+    "value": "Doctoral Researcher (Software Engineering, DataOps and MLOps)",
+    "evidence_url": "https://tuni.rekrytointi.com/paikat/?jgid=3&jid=3239&o=A_RJ",
+    "evidence_quote": "Doctoral Researcher (Software Engineering, DataOps and MLOps) / Väitöskirjatutkija (ohjelmistotuotanto, DataOps ja MLOps)"
+  },
+  "institution": {
+    "name": "Tampere University, Faculty of Information Technology and Communication Sciences",
+    "website": "https://www.tuni.fi",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://tuni.rekrytointi.com/paikat/?jgid=3&jid=3239&o=A_RJ",
+  "source_url": "https://tuni.rekrytointi.com/paikat/?jgid=3&jid=3239&o=A_RJ",
+  "location": {
+    "city": null,
+    "country": "Finland",
+    "country_code": "FI"
+  },
+  "field": "Software engineering / MLOps",
+  "seniority": "Doctoral",
+  "qualifications": [
+    "Master's degree in software engineering or data science (preferred), or in computer science or machine learning",
+    "Proficiency in Python and experience building xOps pipelines",
+    "Study right in the relevant doctoral programme at Tampere University"
+  ],
+  "skills": [
+    "DataOps",
+    "MLOps",
+    "Python"
+  ],
+  "description_short": "Doctoral researcher position in the xOps research group, Computing Sciences unit, Tampere University, researching DataOps practices and maturity levels for AI-intensive systems as the data foundation for operating machine learning and language-based models.",
+  "published_at": {
+    "value": "2026-11-27",
+    "evidence_url": "https://tuni.rekrytointi.com/paikat/?jgid=3&jid=3239&o=A_RJ",
+    "evidence_quote": "Application period starts: 2026-11-27 12:30"
+  },
+  "deadline": {
+    "value": "2027-01-18T23:59:00+02:00",
+    "timezone": "Europe/Helsinki",
+    "evidence_url": "https://tuni.rekrytointi.com/paikat/?jgid=3&jid=3239&o=A_RJ",
+    "evidence_quote": "Application period ends: 2027-01-18 23:59"
+  },
+  "status_evidence": [
+    "Tampere University recruitment posting jid 3239 seen in web-search results: Application period starts 2026-11-27 12:30, ends 2027-01-18 23:59 (EET/UTC+2)",
+    "Posted within the 21-day window; deadline after 2026-12-30, year stated",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "City not stated in the evidence seen (Tampere University has more than one campus), so city left null",
+    "Title recorded without the Finnish half of the bilingual heading"
+  ],
+  "id": "opp_35b7c23ab87b9677",
+  "fingerprint": "83bb5434fb062613",
+  "content_hash": "sha256:ea9e0398b224ba422218c2f8f3d9e343267034949ab016014192c6aceb2011ad"
+}

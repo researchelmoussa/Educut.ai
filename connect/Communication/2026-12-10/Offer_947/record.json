@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "discovered_at": "2026-12-10T03:07:34.764Z",
+  "last_verified_at": "2026-12-10T03:07:34.907Z",
+  "opportunity_type": "academic_position",
+  "title": {
+    "value": "Assistant Professor in Humanitarian Studies",
+    "evidence_url": "https://www.eur.nl/en/vacancy/1364468",
+    "evidence_quote": "Assistant Professor in Humanitarian Studies"
+  },
+  "institution": {
+    "name": "Erasmus University Rotterdam, International Institute of Social Studies (ISS)",
+    "website": "https://www.eur.nl",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.eur.nl/en/vacancy/1364468",
+  "source_url": "https://www.eur.nl/en/vacancy/1364468",
+  "location": {
+    "city": "The Hague",
+    "country": "Netherlands",
+    "country_code": "NL"
+  },
+  "field": "Humanitarian and development studies",
+  "seniority": "Faculty (Assistant Professor)",
+  "qualifications": [],
+  "skills": [
+    "Teaching and thesis supervision",
+    "Research funding applications"
+  ],
+  "description_short": "Assistant Professor post at Erasmus University Rotterdam's International Institute of Social Studies, part of The Hague Humanitarian Studies Centre, teaching mainly in the Societies in Crisis and development studies master's programmes and supervising MA and PhD theses.",
+  "published_at": {
+    "value": "2026-12-04",
+    "evidence_url": "https://www.eur.nl/en/vacancy/1364468",
+    "evidence_quote": "Published Friday 4 Dec 2026, deadline Sunday 10 Jan 2027"
+  },
+  "deadline": {
+    "value": "2027-01-10",
+    "timezone": "Europe/Amsterdam",
+    "evidence_url": "https://www.eur.nl/en/vacancy/1364468",
+    "evidence_quote": "Published Friday 4 Dec 2026, deadline Sunday 10 Jan 2027"
+  },
+  "status_evidence": [
+    "Erasmus University Rotterdam vacancy 1364468 seen in web-search results: published Friday 4 Dec 2026, deadline Sunday 10 Jan 2027; AcademicTransfer copy (366128) shows the same dates and location 's-Gravenhage",
+    "Posted within the 21-day window; deadline after 2026-12-30, year stated",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Qualifications not seen in the search results",
+    "City taken from the AcademicTransfer copy of the posting ('s-Gravenhage) and the centre's name"
+  ],
+  "id": "opp_73ad77093e93e9ed",
+  "fingerprint": "07c9c1de3dd03723",
+  "content_hash": "sha256:34d7c3351a3694ef605c3824895d28f82be28b4b8310fcc5fce1a6a30f433c72"
+}

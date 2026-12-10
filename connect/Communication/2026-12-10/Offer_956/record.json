@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "discovered_at": "2026-12-10T02:57:04.354Z",
+  "last_verified_at": "2026-12-10T02:57:09.682Z",
+  "opportunity_type": "phd",
+  "title": {
+    "value": "Doctoral Student in Media and Communication (Children and digital media)",
+    "evidence_url": "https://lu.varbi.com/en/what:job/jobID:994380/type:job/where:4/apply:1",
+    "evidence_quote": "Doctoral Student in Media and Communication (Children and digital media)"
+  },
+  "institution": {
+    "name": "Lund University, Faculty of Social Sciences",
+    "website": "https://www.lunduniversity.lu.se",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://lu.varbi.com/en/what:job/jobID:994380/type:job/where:4/apply:1",
+  "source_url": "https://lu.varbi.com/en/what:job/jobID:994380/type:job/where:4/apply:1",
+  "location": {
+    "city": "Lund",
+    "country": "Sweden",
+    "country_code": "SE"
+  },
+  "field": "Media and communication studies",
+  "seniority": "Doctoral",
+  "qualifications": [
+    "At least 30 second-cycle credits in Media and Communication Studies",
+    "Independent scholarly work of at least 15 second-cycle credits",
+    "Proven ability to conduct fieldwork in Swedish"
+  ],
+  "skills": [
+    "Participatory, qualitative and creative research methods",
+    "Research with children"
+  ],
+  "description_short": "Doctoral position in Media and Communication Studies at Lund University, connected to the DigiRights project and using participatory, qualitative and creative methods with children aged 8 to 16 in Sweden. Fieldwork ability in Swedish is required.",
+  "published_at": {
+    "value": "2026-12-01",
+    "evidence_url": "https://lu.varbi.com/en/what:job/jobID:994380/type:job/where:4/apply:1",
+    "evidence_quote": "Its listing shows a publication date of 1 December 2026, and the page lists the city as Lund."
+  },
+  "deadline": {
+    "value": "2027-02-28",
+    "timezone": "Europe/Stockholm",
+    "evidence_url": "https://lu.varbi.com/en/what:job/jobID:994380/type:job/where:4/apply:1",
+    "evidence_quote": "The application deadline is 28 February 2027"
+  },
+  "status_evidence": [
+    "Lund University Varbi posting 994380 (ref PA2026/3454) seen in web-search results: published 1 December 2026, deadline 28 February 2027; Lund vacancies page lists the same reference and last application date",
+    "Posted within the 21-day window; deadline after 2026-12-30, year stated",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified"
+  ],
+  "id": "opp_c82dd8432d33d2ea",
+  "fingerprint": "7f5bdcdfad42a519",
+  "content_hash": "sha256:410c4fa80215edc98ca4d17e5b7dadc6bf77bfcf7642b1d771119eca2fdc29d9"
+}

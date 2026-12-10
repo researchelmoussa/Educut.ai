@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "discovered_at": "2026-12-10T02:57:04.354Z",
+  "last_verified_at": "2026-12-10T02:57:09.383Z",
+  "opportunity_type": "phd",
+  "title": {
+    "value": "Doctoral student in high-performance computing for multiphase flows",
+    "evidence_url": "https://www.kth.se/lediga-jobb/994064?l=en",
+    "evidence_quote": "Doctoral student in high-performance computing for multiphase flows, in Engineering Mechanics at KTH's School of Engineering Sciences, Stockholm"
+  },
+  "institution": {
+    "name": "KTH Royal Institute of Technology, School of Engineering Sciences",
+    "website": "https://www.kth.se",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.kth.se/lediga-jobb/994064?l=en",
+  "source_url": "https://www.kth.se/lediga-jobb/994064?l=en",
+  "location": {
+    "city": "Stockholm",
+    "country": "Sweden",
+    "country_code": "SE"
+  },
+  "field": "Engineering mechanics / computational fluid dynamics",
+  "seniority": "Doctoral",
+  "qualifications": [
+    "Second-cycle degree, or at least 240 credits including 60 second-cycle credits, or equivalent knowledge",
+    "English at B/6 level",
+    "Experience in CFD, high-order methods, parallel programming or CPU/GPU computing is a merit"
+  ],
+  "skills": [
+    "Computational fluid dynamics",
+    "High-performance computing",
+    "Numerical methods"
+  ],
+  "description_short": "Doctoral position in Engineering Mechanics at KTH's School of Engineering Sciences, developing numerical methods and computing tools for multiphase flow simulation within the MultiNeko project, which extends the Neko CFD solver.",
+  "published_at": {
+    "value": "2026-12-03",
+    "evidence_url": "https://www.kth.se/lediga-jobb/994064?l=en",
+    "evidence_quote": "Published December 3, 2026."
+  },
+  "deadline": {
+    "value": "2027-01-08",
+    "timezone": "Europe/Stockholm",
+    "evidence_url": "https://www.kth.se/lediga-jobb?l=en",
+    "evidence_quote": "The KTH vacancy list shows an application deadline of January 8, 2027 (reference PA-2026-4074)."
+  },
+  "status_evidence": [
+    "KTH posting 994064 (ref PA-2026-4074) seen in web-search results: published 3 December 2026; KTH vacancy list shows application deadline 8 January 2027",
+    "Posted within the 21-day window; deadline after 2026-12-30, year stated",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Deadline seen on KTH's official vacancy list rather than in the posting text itself"
+  ],
+  "id": "opp_5ca2c50b3c057ed0",
+  "fingerprint": "e6f4b793c577b0d0",
+  "content_hash": "sha256:bd849b89febc72987f828d1f5da7081cf17ea827e5a4b57c9cceedc42fd8b8b0"
+}
