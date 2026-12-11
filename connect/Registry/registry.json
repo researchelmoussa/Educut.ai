@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-10T03:16:13.826Z",
+  "updated_at": "2026-12-11T03:05:29.651Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -19557,7 +19557,7 @@
       "deadline": "2026-12-09",
       "content_hash": "sha256:b8adf690c2d722ede90ace34fcd90f653e73a0e780b236121a04dc796fe47d2f",
       "last_verified_at": "2026-10-28T02:58:35.557Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-28T02:58:35.678Z",
       "history": [
         {
@@ -19601,6 +19601,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-11T02:51:39.583Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-09 passed"
         }
       ],
       "offer_number": 270
@@ -65283,6 +65290,440 @@
         }
       ],
       "offer_number": 947
+    },
+    "opp_c76ed5e8f0da4ae0": {
+      "id": "opp_c76ed5e8f0da4ae0",
+      "fingerprint": "1838fdff66ca2968",
+      "title": "Postdoctoral Position in Theoretical Particle Physics",
+      "institution": "Sorbonne Université, Laboratoire de Physique Théorique et Hautes Energies (LPTHE)",
+      "city": "Paris",
+      "country": "France",
+      "source_url": "https://academicjobsonline.org/ajo/jobs/33564",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://academicjobsonline.org/ajo/jobs/33564",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-06",
+      "content_hash": "sha256:37115c182acecfd31eb4f0e1fccaf974fd0e048290133a7b9eb08a866b66af00",
+      "last_verified_at": "2026-12-11T02:55:27.193Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-11T02:55:27.296Z",
+      "history": [
+        {
+          "at": "2026-12-11T02:55:27.296Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-11T02:55:27.296Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-11T03:04:57.829Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-11T03:04:57.830Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-11T03:05:28.546Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-11T03:05:28.546Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 959
+    },
+    "opp_ac8294c6b8b09ead": {
+      "id": "opp_ac8294c6b8b09ead",
+      "fingerprint": "bf2535a46759171c",
+      "title": "Lecturer in Artificial Intelligence and Machine Learning",
+      "institution": "King's College London, Department of Informatics",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTX661/lecturer-in-artificial-intelligence-and-machine-learning",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTX661/lecturer-in-artificial-intelligence-and-machine-learning",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-24",
+      "content_hash": "sha256:bc2fe09e85944fd487720504172923b355bab7c0dcbf46f1c94eae7c1ffcaa88",
+      "last_verified_at": "2026-12-11T02:56:31.106Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-11T02:56:31.216Z",
+      "history": [
+        {
+          "at": "2026-12-11T02:56:31.217Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-11T02:56:31.217Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-11T03:04:58.341Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-11T03:04:58.341Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-11T03:05:29.427Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-11T03:05:29.427Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 963
+    },
+    "opp_a6ab889505aee486": {
+      "id": "opp_a6ab889505aee486",
+      "fingerprint": "c969eca6d73badc4",
+      "title": "Senior Lecturer, Visual Communication Design",
+      "institution": "University for the Creative Arts, Institute of Creativity and Innovation",
+      "city": "Zhangzhou",
+      "country": "China",
+      "source_url": "https://www.jobs.ac.uk/job/DTW175/senior-lecturer-visual-communication-design",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTW175/senior-lecturer-visual-communication-design",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:dbb19252f3079b9a8270723e7b824751742f0f9c919544a0e99f67f21d888640",
+      "last_verified_at": "2026-12-11T02:57:37.197Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-11T02:57:37.294Z",
+      "history": [
+        {
+          "at": "2026-12-11T02:57:37.294Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-11T02:57:37.294Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-11T03:04:58.472Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-11T03:04:58.472Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-11T03:05:29.651Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-11T03:05:29.651Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 964
+    },
+    "opp_f7c973e1ff0beb3b": {
+      "id": "opp_f7c973e1ff0beb3b",
+      "fingerprint": "a4b74bd45bbbea01",
+      "title": "Research Associate in Games Technology for Behavioural Research",
+      "institution": "Imperial College London, Dyson School of Design Engineering",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTX084/research-associate-in-games-technology-for-behavioural-research",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTX084/research-associate-in-games-technology-for-behavioural-research",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-04",
+      "content_hash": "sha256:501c864aead69332b1133675f6957cd4d916942bab3392722ed83a83e05224b5",
+      "last_verified_at": "2026-12-11T02:58:09.708Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-11T02:58:09.805Z",
+      "history": [
+        {
+          "at": "2026-12-11T02:58:09.805Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-11T02:58:09.805Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-11T03:04:57.704Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-11T03:04:57.704Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-11T03:05:28.338Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-11T03:05:28.338Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 958
+    },
+    "opp_3373422c8f7d195a": {
+      "id": "opp_3373422c8f7d195a",
+      "fingerprint": "2cba9d44454a97c6",
+      "title": "Postdoctoral Research Assistant in Machine Learning for Brain-Computer Interfaces",
+      "institution": "University of Oxford, Department of Engineering Science",
+      "city": "Oxford",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTX569/postdoctoral-research-assistant-in-machine-learning-for-brain-computer-interfaces",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTX569/postdoctoral-research-assistant-in-machine-learning-for-brain-computer-interfaces",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15T12:00:00+00:00",
+      "content_hash": "sha256:02ae8bdb5bb85f8897b89b0b771c0c9110b176b4315730ef4ad129a646f3785d",
+      "last_verified_at": "2026-12-11T02:58:09.914Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-11T02:58:10.008Z",
+      "history": [
+        {
+          "at": "2026-12-11T02:58:10.008Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-11T02:58:10.008Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-11T03:04:57.956Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-11T03:04:57.956Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-11T03:05:28.769Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-11T03:05:28.769Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 960
+    },
+    "opp_c6616d37e6e42cab": {
+      "id": "opp_c6616d37e6e42cab",
+      "fingerprint": "63c251d7e3083c82",
+      "title": "Three Assistant Professors in Cybersecurity and AI",
+      "institution": "Eindhoven University of Technology (TU/e)",
+      "city": "Eindhoven",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/en/jobs/366116/three-assistant-professors-in-cybersecurity-and-ai",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366116/three-assistant-professors-in-cybersecurity-and-ai",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-17",
+      "content_hash": "sha256:1c5ac2cb79592bdf7b7d67e9089084ac878c4cf1e89acf48004c7746a9a5f347",
+      "last_verified_at": "2026-12-11T02:59:29.642Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-11T02:59:29.734Z",
+      "history": [
+        {
+          "at": "2026-12-11T02:59:29.735Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-11T02:59:29.735Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-11T03:04:58.206Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-11T03:04:58.206Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-11T03:05:29.206Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-11T03:05:29.206Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 962
+    },
+    "opp_45856f95f81dea47": {
+      "id": "opp_45856f95f81dea47",
+      "fingerprint": "8d4dd13b70596225",
+      "title": "PhD Studentship: PhD student in the Transnational Investors in the British Slave Trade",
+      "institution": "King's College London, Department of History",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTT011/phd-studentship-phd-student-in-the-transnational-investors-in-the-british-slave-trade",
+      "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+      "application_url": "https://www.jobs.ac.uk/job/DTT011/phd-studentship-phd-student-in-the-transnational-investors-in-the-british-slave-trade",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-17",
+      "content_hash": "sha256:5cdb6b3edc6f17afe06b4bd55e523e98e13e51a17df5699b539fb8c1662d309a",
+      "last_verified_at": "2026-12-11T03:01:06.327Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-11T03:01:06.433Z",
+      "history": [
+        {
+          "at": "2026-12-11T03:01:06.433Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-11T03:01:06.433Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-11T03:04:58.077Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-11T03:04:58.077Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-11T03:05:28.975Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-11T03:05:28.976Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 961
     }
   },
   "seen_urls": {
@@ -66598,7 +67039,14 @@
     "https://eur.nl/en/working-at-eur/vacancies/phd-dynamics-digitized-experimentation": "opp_e1114a4040a724c6",
     "https://academictransfer.com/nl/jobs/366082/phd-position-rethinking-how-people-and-goods-move-in-climate-neutral-cities": "opp_0b468060b8397b9b",
     "https://workingat.vu.nl/vacancies/phd-position-in-human-neuroscience-neuromodulation-of-human-pyramidal-neurons-amsterdam-1366138": "opp_f2eb4762a5c26e58",
-    "https://eur.nl/en/vacancy/1364468": "opp_73ad77093e93e9ed"
+    "https://eur.nl/en/vacancy/1364468": "opp_73ad77093e93e9ed",
+    "https://academicjobsonline.org/ajo/jobs/33564": "opp_c76ed5e8f0da4ae0",
+    "https://jobs.ac.uk/job/DTX661/lecturer-in-artificial-intelligence-and-machine-learning": "opp_ac8294c6b8b09ead",
+    "https://jobs.ac.uk/job/DTW175/senior-lecturer-visual-communication-design": "opp_a6ab889505aee486",
+    "https://jobs.ac.uk/job/DTX084/research-associate-in-games-technology-for-behavioural-research": "opp_f7c973e1ff0beb3b",
+    "https://jobs.ac.uk/job/DTX569/postdoctoral-research-assistant-in-machine-learning-for-brain-computer-interfaces": "opp_3373422c8f7d195a",
+    "https://academictransfer.com/en/jobs/366116/three-assistant-professors-in-cybersecurity-and-ai": "opp_c6616d37e6e42cab",
+    "https://jobs.ac.uk/job/DTT011/phd-studentship-phd-student-in-the-transnational-investors-in-the-british-slave-trade": "opp_45856f95f81dea47"
   },
-  "last_offer_number": 957
+  "last_offer_number": 964
 }
