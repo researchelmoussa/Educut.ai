@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "discovered_at": "2026-12-12T02:56:39.000Z",
+  "last_verified_at": "2026-12-12T02:56:39.296Z",
+  "opportunity_type": "academic_position",
+  "title": {
+    "value": "Associate Professor in Engineering Science (Computer Engineering Hardware)",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTX195/associate-professor-in-engineering-science-computer-engineering-hardware",
+    "evidence_quote": "Associate Professor in Engineering Science (Computer Engineering Hardware)"
+  },
+  "institution": {
+    "name": "University of Oxford, Department of Engineering Science",
+    "website": "https://www.ox.ac.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.jobs.ac.uk/job/DTX195/associate-professor-in-engineering-science-computer-engineering-hardware",
+  "source_url": "https://www.jobs.ac.uk/job/DTX195/associate-professor-in-engineering-science-computer-engineering-hardware",
+  "location": {
+    "city": "Oxford",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "field": "Computer engineering hardware",
+  "seniority": "Faculty (Associate Professor)",
+  "qualifications": [],
+  "skills": [
+    "Computer engineering hardware"
+  ],
+  "description_short": "Associate Professor post in Engineering Science (Computer Engineering Hardware) at the University of Oxford, held with a Tutorial Fellowship at Christ Church. Applicants submit a supporting statement, CV and research proposal in one combined PDF.",
+  "published_at": {
+    "value": "2026-12-08",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTX195/associate-professor-in-engineering-science-computer-engineering-hardware",
+    "evidence_quote": "Placed On: 8th December 2026"
+  },
+  "deadline": {
+    "value": "2027-01-11T12:00:00+00:00",
+    "timezone": "Europe/London",
+    "evidence_url": "https://eng.ox.ac.uk/jobs",
+    "evidence_quote": "Closing date: Jan 11, 2027"
+  },
+  "status_evidence": [
+    "jobs.ac.uk advert (DTX195, ref DF26CHC/189827) seen in search results: placed 8th December 2026, applications due by 12:00 noon on Monday 11 January 2027",
+    "Department of Engineering Science vacancies page lists the same post with closing date Jan 11, 2027",
+    "Posted within the 21-day window (on/after 2026-11-21); deadline after 2027-01-01, year stated",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Qualifications not seen in the search results",
+    "A department job-detail page under a similar heading described a different vacancy; the jobs.ac.uk advert and the department vacancies list agree on 11 January 2027"
+  ],
+  "id": "opp_5e0053e2f5485aa2",
+  "fingerprint": "612aedee58237014",
+  "content_hash": "sha256:cfdacb620f1d07bb5633e06bb3c64455d86a295d4f51c6859a5b33fdccc89133"
+}
