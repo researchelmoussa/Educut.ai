@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-11T03:05:29.651Z",
+  "updated_at": "2026-12-12T03:10:18.165Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -678,7 +678,7 @@
       "deadline": "2026-12-10",
       "content_hash": "sha256:021ef0388a04d72d643688c0f04c5a1330889fe91411105f4be6b4c1139b55b9",
       "last_verified_at": "2026-10-12T07:05:03.913Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-13T10:30:35.069Z",
       "history": [
         {
@@ -722,6 +722,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-12T02:51:42.891Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-10 passed"
         }
       ],
       "offer_number": 11
@@ -11284,7 +11291,7 @@
       "deadline": "2026-12-10",
       "content_hash": "sha256:50cebc1c4a2ff55d4010269f44e260fa78fafb6ece17dac39c633bb69e454347",
       "last_verified_at": "2026-10-22T02:01:11.541Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-22T02:01:20.360Z",
       "history": [
         {
@@ -11328,6 +11335,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-12T02:51:42.891Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-10 passed"
         }
       ],
       "offer_number": 141
@@ -18846,7 +18860,7 @@
       "deadline": "2026-12-10",
       "content_hash": "sha256:8fff71aff3c894ceda9f30c3414628e9534498fa5d05051de3edbe4d86f12c89",
       "last_verified_at": "2026-10-27T03:09:01.629Z",
-      "pipeline_status": "UNDER_REVIEW",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-27T03:09:01.778Z",
       "history": [
         {
@@ -18876,6 +18890,13 @@
           "to": "UNDER_REVIEW",
           "actor": "validator",
           "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-12T02:51:42.891Z",
+          "from": "UNDER_REVIEW",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-10 passed"
         }
       ],
       "offer_number": 255
@@ -35036,7 +35057,7 @@
       "deadline": "2026-12-11T17:00:00+09:00",
       "content_hash": "sha256:18d559f762c3f29f7eb383eeabf9c5a07bd74fb98533e2adfa1014c4dd072b74",
       "last_verified_at": "2026-11-11T03:06:09.710Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-11T03:01:17.063Z",
       "history": [
         {
@@ -35115,6 +35136,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-12T02:51:42.891Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-11T17:00:00+09:00 passed"
         }
       ],
       "offer_number": 507
@@ -35901,7 +35929,7 @@
       "deadline": "2026-12-11T17:00:00+00:00",
       "content_hash": "sha256:c808c313d687cfacff8cd1d881ef1b7a9c6c4aebcc02f9de346c63a5ad39f49e",
       "last_verified_at": "2026-11-12T02:57:14.008Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-12T02:57:14.122Z",
       "history": [
         {
@@ -35945,6 +35973,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-12T02:51:42.891Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-11T17:00:00+00:00 passed"
         }
       ],
       "offer_number": 514
@@ -37359,7 +37394,7 @@
       "deadline": "2026-12-10",
       "content_hash": "sha256:f12de8cbfa68fa13a4687802071fe61aaac6e1812319bc0d73c9a1d7ac8884b9",
       "last_verified_at": "2026-11-13T03:03:02.394Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-13T03:03:09.485Z",
       "history": [
         {
@@ -37403,6 +37438,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-12T02:51:42.891Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-10 passed"
         }
       ],
       "offer_number": 519
@@ -37684,7 +37726,7 @@
       "deadline": "2026-12-11T12:00:00+00:00",
       "content_hash": "sha256:5115ea3dc4838979f8c936885e86eb1b416b1db964330c99e40b21c9bf14a862",
       "last_verified_at": "2026-11-13T03:42:31.323Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-13T03:03:10.128Z",
       "history": [
         {
@@ -37763,6 +37805,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-12T02:51:42.891Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-11T12:00:00+00:00 passed"
         }
       ],
       "offer_number": 520
@@ -37843,7 +37892,7 @@
       "deadline": "2026-12-10",
       "content_hash": "sha256:83d588bb815c5894072f93c33f5176fe0afc1a4ede65d534d3eb608381474c4b",
       "last_verified_at": "2026-11-13T03:03:03.103Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-13T03:03:10.462Z",
       "history": [
         {
@@ -37887,6 +37936,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-12T02:51:42.891Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-10 passed"
         }
       ],
       "offer_number": 518
@@ -65724,6 +65780,730 @@
         }
       ],
       "offer_number": 961
+    },
+    "opp_63bc2e6f4da695f0": {
+      "id": "opp_63bc2e6f4da695f0",
+      "fingerprint": "ddd347e31ccde636",
+      "title": "Post-Doctoral Research Associate in Optimisation for Machine Learning",
+      "institution": "Imperial College London, Department of Computing",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTX381/post-doctoral-research-associate-in-optimisation-for-machine-learning",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTX381/post-doctoral-research-associate-in-optimisation-for-machine-learning",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-17",
+      "content_hash": "sha256:24afb34f0fda35365f066988c31adca6628f41f1e30533e5c1c6954699537057",
+      "last_verified_at": "2026-12-12T03:06:30.734Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-12T02:56:42.327Z",
+      "history": [
+        {
+          "at": "2026-12-12T02:56:42.327Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-12T02:56:42.327Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-12T03:06:30.847Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-12T03:09:17.535Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-12T03:09:17.535Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-12T03:10:17.192Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-12T03:10:17.192Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 971
+    },
+    "opp_5e0053e2f5485aa2": {
+      "id": "opp_5e0053e2f5485aa2",
+      "fingerprint": "612aedee58237014",
+      "title": "Associate Professor in Engineering Science (Computer Engineering Hardware)",
+      "institution": "University of Oxford, Department of Engineering Science",
+      "city": "Oxford",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTX195/associate-professor-in-engineering-science-computer-engineering-hardware",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTX195/associate-professor-in-engineering-science-computer-engineering-hardware",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-11T12:00:00+00:00",
+      "content_hash": "sha256:cfdacb620f1d07bb5633e06bb3c64455d86a295d4f51c6859a5b33fdccc89133",
+      "last_verified_at": "2026-12-12T02:56:39.296Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-12T02:56:42.467Z",
+      "history": [
+        {
+          "at": "2026-12-12T02:56:42.467Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-12T02:56:42.468Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-12T03:08:05.007Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-12T03:08:05.007Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-12T03:10:16.695Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-12T03:10:16.695Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 969
+    },
+    "opp_f9deb437cb55bfa0": {
+      "id": "opp_f9deb437cb55bfa0",
+      "fingerprint": "d018c7532f4df8a2",
+      "title": "Medieval Libraries of Great Britain Project Researcher",
+      "institution": "University of Oxford",
+      "city": "Oxford",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTW660/medieval-libraries-of-great-britain-project-researcher",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.jobs.ac.uk/job/DTW660/medieval-libraries-of-great-britain-project-researcher",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-08T12:00:00+00:00",
+      "content_hash": "sha256:2a989ea2a3abec039b91d79dbb4f2c8bc1a95a64072a19b69102fdaa9839131b",
+      "last_verified_at": "2026-12-12T03:06:31.958Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-12T02:56:42.583Z",
+      "history": [
+        {
+          "at": "2026-12-12T02:56:42.583Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-12T02:56:42.583Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-12T03:06:32.073Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-12T03:08:04.559Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-12T03:08:04.559Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-12T03:10:16.205Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-12T03:10:16.205Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 967
+    },
+    "opp_69ab583812935990": {
+      "id": "opp_69ab583812935990",
+      "fingerprint": "ba6f110d020f02f9",
+      "title": "Postdoctoral Fellow in Systems Neuroscience through the NORPOD program",
+      "institution": "University of Oslo, Norwegian Centre for Molecular Biosciences and Medicine",
+      "city": "Oslo",
+      "country": "Norway",
+      "source_url": "https://www.jobbnorge.no/en/available-jobs/job/313125/postdoctoral-fellow-in-systems-neuroscience-through-the-norpod-program",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobbnorge.no/en/available-jobs/job/313125/postdoctoral-fellow-in-systems-neuroscience-through-the-norpod-program",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:75511813992fc7e644a9f310690f0a082417895a3dfda37e35601c41d63a8e06",
+      "last_verified_at": "2026-12-12T03:00:52.940Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-12T03:00:53.059Z",
+      "history": [
+        {
+          "at": "2026-12-12T03:00:53.059Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-12T03:00:53.059Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-12T03:09:17.975Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-12T03:09:17.975Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-12T03:10:17.673Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-12T03:10:17.673Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 973
+    },
+    "opp_8c0946f8ba675d30": {
+      "id": "opp_8c0946f8ba675d30",
+      "fingerprint": "fb3c76039eea31af",
+      "title": "Postdoctoral Research Fellow position in Digital Dependencies and Ecological Thinking",
+      "institution": "University of Oslo, Department of Informatics",
+      "city": "Oslo",
+      "country": "Norway",
+      "source_url": "https://www.jobbnorge.no/en/available-jobs/job/312463/postdoctoral-research-fellow-position-in-digital-dependencies-and-ecological-thinking",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobbnorge.no/en/available-jobs/job/312463/postdoctoral-research-fellow-position-in-digital-dependencies-and-ecological-thinking",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-22",
+      "content_hash": "sha256:eb4373840de63a0e4bca96ceca7e4f02267ad4e7d90853cfbbbcf963336dd613",
+      "last_verified_at": "2026-12-12T03:06:31.465Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-12T03:00:53.302Z",
+      "history": [
+        {
+          "at": "2026-12-12T03:00:53.302Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-12T03:00:53.302Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-12T03:06:31.588Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-12T03:09:17.744Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-12T03:09:17.744Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-12T03:10:17.428Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-12T03:10:17.428Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 972
+    },
+    "opp_1e5d444e0c0d2ca5": {
+      "id": "opp_1e5d444e0c0d2ca5",
+      "fingerprint": "3031166ef31b6506",
+      "title": "Postdoctoral Fellow in Sociology/Human Geography",
+      "institution": "University of Oslo, Department of Sociology and Human Geography",
+      "city": "Oslo",
+      "country": "Norway",
+      "source_url": "https://www.jobbnorge.no/en/available-jobs/job/312767/postdoctoral-fellow-in-sociology-human-geography",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobbnorge.no/en/available-jobs/job/312767/postdoctoral-fellow-in-sociology-human-geography",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-01",
+      "content_hash": "sha256:98104211c165cdc39f1871e9e5b4bd900c44f6424c9fc79cb17a168d137359d0",
+      "last_verified_at": "2026-12-12T03:00:53.413Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-12T03:00:53.531Z",
+      "history": [
+        {
+          "at": "2026-12-12T03:00:53.531Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-12T03:00:53.531Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-12T03:09:18.210Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-12T03:09:18.210Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-12T03:10:17.935Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-12T03:10:17.935Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 974
+    },
+    "opp_8700e0b738dfac5c": {
+      "id": "opp_8700e0b738dfac5c",
+      "fingerprint": "57d97498381dd93c",
+      "title": "Fully Funded PhD Scholarships (Multiple Disciplines)",
+      "institution": "Dublin City University",
+      "city": "Dublin",
+      "country": "Ireland",
+      "source_url": "https://www.jobs.ac.uk/job/DTX090/fully-funded-phd-scholarships-multiple-disciplines",
+      "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+      "application_url": "https://www.jobs.ac.uk/job/DTX090/fully-funded-phd-scholarships-multiple-disciplines",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-04",
+      "content_hash": "sha256:25b9d4cd68062411aa290cf042cd83258e09d079eb2a43c55ac9d2f12dc61987",
+      "last_verified_at": "2026-12-12T03:06:30.967Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-12T03:00:53.756Z",
+      "history": [
+        {
+          "at": "2026-12-12T03:00:53.756Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-12T03:00:53.756Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-12T03:06:31.087Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-12T03:09:42.711Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-12T03:09:42.711Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-12T03:10:18.165Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-12T03:10:18.165Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 975
+    },
+    "opp_a8fe6e6858c8e095": {
+      "id": "opp_a8fe6e6858c8e095",
+      "fingerprint": "9deac6d889b77017",
+      "title": "Postdoctoral Research Associate in Non-Equilibrium Many-Body Physics",
+      "institution": "King's College London, Department of Mathematics",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.kcl.ac.uk/jobs/165225-postdoctoral-research-associate-in-non-equilibrium-many-body-physics",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://www.kcl.ac.uk/jobs/165225-postdoctoral-research-associate-in-non-equilibrium-many-body-physics",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10",
+      "content_hash": "sha256:24b0c5ce989c3e59fe47b9f66fa39020eebb71d0b0edcfafd6c5b4f3fbf46ab0",
+      "last_verified_at": "2026-12-12T03:03:15.846Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-12T03:03:15.941Z",
+      "history": [
+        {
+          "at": "2026-12-12T03:03:15.941Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-12T03:03:15.942Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-12T03:08:04.791Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-12T03:08:04.791Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-12T03:10:16.445Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-12T03:10:16.445Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 968
+    },
+    "opp_0c55706016867ebf": {
+      "id": "opp_0c55706016867ebf",
+      "fingerprint": "21cb39c7a8f9a571",
+      "title": "Lecturer in Sociology",
+      "institution": "University of Reading, Department of Politics and International Relations",
+      "city": "Reading",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTU739/lecturer-in-sociology",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTU739/lecturer-in-sociology",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-05T23:59:00+00:00",
+      "content_hash": "sha256:8ac10a7828ffd44a0d8ece1d68cde217505697f0accb646291c8047ee6e31a2e",
+      "last_verified_at": "2026-12-12T03:06:30.490Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-12T03:03:16.153Z",
+      "history": [
+        {
+          "at": "2026-12-12T03:03:16.153Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-12T03:03:16.153Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-12T03:06:30.613Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-12T03:08:04.327Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-12T03:08:04.328Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-12T03:10:15.964Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-12T03:10:15.964Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 966
+    },
+    "opp_efe97d1d3c218f92": {
+      "id": "opp_efe97d1d3c218f92",
+      "fingerprint": "a03390ae65d4b4be",
+      "title": "Assistant Professor in Political Theory",
+      "institution": "University of Amsterdam (UvA), Department of Political Science",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/en/jobs/366086/assistant-professor-in-political-theory",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://werkenbij.uva.nl/en/vacancies/assistant-professor-in-political-theory-netherlands-15697",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-04",
+      "content_hash": "sha256:02e96ba94118bccd93ce09f5812f330ff16b62757393bece8cfae43cc629906a",
+      "last_verified_at": "2026-12-12T03:06:31.720Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-12T03:05:33.577Z",
+      "history": [
+        {
+          "at": "2026-12-12T03:05:33.577Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-12T03:05:33.578Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-12T03:08:04.087Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-12T03:08:04.087Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-12T03:10:15.699Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-12T03:10:15.699Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 965
+    },
+    "opp_88e3366ea6397fba": {
+      "id": "opp_88e3366ea6397fba",
+      "fingerprint": "c56d241bfc759dae",
+      "title": "Associate Professorship (or Professorship) of Literature in English",
+      "institution": "University of Oxford, Lady Margaret Hall",
+      "city": "Oxford",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTX232/associate-professorship-or-professorship-of-literature-in-english",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTX232/associate-professorship-or-professorship-of-literature-in-english",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:f46c8efe4c0cb41a292b9b05b7337d7157c1f8c7e43ac648c4e2b0045f51a267",
+      "last_verified_at": "2026-12-12T03:06:31.212Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-12T03:05:33.814Z",
+      "history": [
+        {
+          "at": "2026-12-12T03:05:33.814Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-12T03:05:33.814Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-12T03:06:31.332Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-12T03:09:17.308Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-12T03:09:17.308Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-12T03:10:16.943Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-12T03:10:16.943Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 970
     }
   },
   "seen_urls": {
@@ -67046,7 +67826,19 @@
     "https://jobs.ac.uk/job/DTX084/research-associate-in-games-technology-for-behavioural-research": "opp_f7c973e1ff0beb3b",
     "https://jobs.ac.uk/job/DTX569/postdoctoral-research-assistant-in-machine-learning-for-brain-computer-interfaces": "opp_3373422c8f7d195a",
     "https://academictransfer.com/en/jobs/366116/three-assistant-professors-in-cybersecurity-and-ai": "opp_c6616d37e6e42cab",
-    "https://jobs.ac.uk/job/DTT011/phd-studentship-phd-student-in-the-transnational-investors-in-the-british-slave-trade": "opp_45856f95f81dea47"
+    "https://jobs.ac.uk/job/DTT011/phd-studentship-phd-student-in-the-transnational-investors-in-the-british-slave-trade": "opp_45856f95f81dea47",
+    "https://jobs.ac.uk/job/DTX381/post-doctoral-research-associate-in-optimisation-for-machine-learning": "opp_63bc2e6f4da695f0",
+    "https://jobs.ac.uk/job/DTX195/associate-professor-in-engineering-science-computer-engineering-hardware": "opp_5e0053e2f5485aa2",
+    "https://jobs.ac.uk/job/DTW660/medieval-libraries-of-great-britain-project-researcher": "opp_f9deb437cb55bfa0",
+    "https://jobbnorge.no/en/available-jobs/job/313125/postdoctoral-fellow-in-systems-neuroscience-through-the-norpod-program": "opp_69ab583812935990",
+    "https://jobbnorge.no/en/available-jobs/job/312463/postdoctoral-research-fellow-position-in-digital-dependencies-and-ecological-thinking": "opp_8c0946f8ba675d30",
+    "https://jobbnorge.no/en/available-jobs/job/312767/postdoctoral-fellow-in-sociology-human-geography": "opp_1e5d444e0c0d2ca5",
+    "https://jobs.ac.uk/job/DTX090/fully-funded-phd-scholarships-multiple-disciplines": "opp_8700e0b738dfac5c",
+    "https://kcl.ac.uk/jobs/165225-postdoctoral-research-associate-in-non-equilibrium-many-body-physics": "opp_a8fe6e6858c8e095",
+    "https://jobs.ac.uk/job/DTU739/lecturer-in-sociology": "opp_0c55706016867ebf",
+    "https://academictransfer.com/en/jobs/366086/assistant-professor-in-political-theory": "opp_efe97d1d3c218f92",
+    "https://werkenbij.uva.nl/en/vacancies/assistant-professor-in-political-theory-netherlands-15697": "opp_efe97d1d3c218f92",
+    "https://jobs.ac.uk/job/DTX232/associate-professorship-or-professorship-of-literature-in-english": "opp_88e3366ea6397fba"
   },
-  "last_offer_number": 964
+  "last_offer_number": 975
 }
