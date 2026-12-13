@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-12T03:10:18.165Z",
+  "updated_at": "2026-12-13T03:04:23.837Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -17125,7 +17125,7 @@
       "deadline": "2026-12-11",
       "content_hash": "sha256:3fd71d52e3adacd3d4347b1d9681104b7e707f52e6a1b4b841147ce0b29a1cc8",
       "last_verified_at": "2026-10-26T02:59:56.054Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-26T02:59:56.172Z",
       "history": [
         {
@@ -17169,6 +17169,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-13T02:49:33.779Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-11 passed"
         }
       ],
       "offer_number": 226
@@ -25126,7 +25133,7 @@
       "deadline": "2026-12-11",
       "content_hash": "sha256:3030f8d1ded71cc4ca11c2968685c485b1a41267b203641eafaa7cfb7b359d30",
       "last_verified_at": "2026-10-31T03:16:53.429Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-31T03:17:06.807Z",
       "history": [
         {
@@ -25170,6 +25177,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-13T02:49:33.779Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-11 passed"
         }
       ],
       "offer_number": 355
@@ -27145,7 +27159,7 @@
       "deadline": "2026-12-11",
       "content_hash": "sha256:fdb4a76e037527fd6a88632e2be33cc45d35bbb1e9801677ea7c3cf73d2c79d3",
       "last_verified_at": "2026-11-02T03:15:41.323Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-02T03:15:54.366Z",
       "history": [
         {
@@ -27189,6 +27203,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-13T02:49:33.780Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-11 passed"
         }
       ],
       "offer_number": 387
@@ -42468,7 +42489,7 @@
       "deadline": "2026-12-11",
       "content_hash": "sha256:039fc5d7049d4165cc2f6fa26257e0d8432cec22064e4b9bb1732e59263b6c17",
       "last_verified_at": "2026-11-16T03:14:46.392Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-16T03:07:19.702Z",
       "history": [
         {
@@ -42547,6 +42568,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-13T02:49:33.780Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-11 passed"
         }
       ],
       "offer_number": 592
@@ -66504,6 +66532,569 @@
         }
       ],
       "offer_number": 970
+    },
+    "opp_46bbb8f48d5a096d": {
+      "id": "opp_46bbb8f48d5a096d",
+      "fingerprint": "87474b14da0135de",
+      "title": "Policy Fellow and Researcher",
+      "institution": "University of Oxford, Blavatnik School of Government",
+      "city": "Oxford",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTX019/policy-fellow-and-researcher",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTX019/policy-fellow-and-researcher",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-25T12:00:00+00:00",
+      "content_hash": "sha256:8165baea322ee6240266a5f4610e63ba7fe6749d332a9493c3cd05659a293d31",
+      "last_verified_at": "2026-12-13T02:52:59.589Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-13T02:52:59.687Z",
+      "history": [
+        {
+          "at": "2026-12-13T02:52:59.687Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-13T02:52:59.687Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-13T03:03:41.261Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-13T03:03:41.261Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-13T03:04:23.559Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-13T03:04:23.560Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 983
+    },
+    "opp_7e218acb0752c478": {
+      "id": "opp_7e218acb0752c478",
+      "fingerprint": "1c357ed94880226b",
+      "title": "PDRA Offshore Energy Law & Policy - UOD2487",
+      "institution": "University of Dundee",
+      "city": "Dundee",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTX876/pdra-offshore-energy-law-and-policy-uod2487",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTX876/pdra-offshore-energy-law-and-policy-uod2487",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-06T23:59:00+00:00",
+      "content_hash": "sha256:919f39f0ecbe4da8c8426e4582ed9761510380919052c2ffb152e6ab1bafd7b4",
+      "last_verified_at": "2026-12-13T02:52:59.786Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-13T02:52:59.880Z",
+      "history": [
+        {
+          "at": "2026-12-13T02:52:59.880Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-13T02:52:59.880Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-13T03:02:49.683Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-13T03:02:49.683Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-13T03:04:22.224Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-13T03:04:22.224Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 978
+    },
+    "opp_459593f4e4607699": {
+      "id": "opp_459593f4e4607699",
+      "fingerprint": "bf854b719a899260",
+      "title": "Postdoc in Cognitive Science: Extending Human Thinking through AI Collaboration",
+      "institution": "Lund University, Lund University Cognitive Science (LUCS)",
+      "city": "Lund",
+      "country": "Sweden",
+      "source_url": "https://lu.varbi.com/en/what:job/jobID:975211/type:job/where:4/apply:1",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://lu.varbi.com/en/what:job/jobID:975211/type:job/where:4/apply:1",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:84da9b2308ab5391cf9ca11c7cccf11a8632ab0fa69b767a58bc50bcdbd14811",
+      "last_verified_at": "2026-12-13T02:52:59.977Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-13T02:53:00.066Z",
+      "history": [
+        {
+          "at": "2026-12-13T02:53:00.066Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-13T02:53:00.066Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-13T03:03:41.465Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-13T03:03:41.465Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-13T03:04:23.836Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-13T03:04:23.837Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 984
+    },
+    "opp_87c3c656d19aeccc": {
+      "id": "opp_87c3c656d19aeccc",
+      "fingerprint": "fbc4818caa94b053",
+      "title": "Postdoc Position: Informal Care and Working Hours",
+      "institution": "Radboud University",
+      "city": "Nijmegen",
+      "country": "Netherlands",
+      "source_url": "https://www.ru.nl/en/working-at/job-opportunities/postdoc-position-informal-care-and-working-hours",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.ru.nl/en/working-at/job-opportunities/postdoc-position-informal-care-and-working-hours",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-03",
+      "content_hash": "sha256:4ff53f1f411e89f0106f2366e003c13f6869bee2dfe1a5ecbf93c9d851dbf83e",
+      "last_verified_at": "2026-12-13T02:53:00.162Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-13T02:53:00.259Z",
+      "history": [
+        {
+          "at": "2026-12-13T02:53:00.259Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-13T02:53:00.260Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-13T03:02:49.277Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-13T03:02:49.277Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-13T03:04:21.673Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-13T03:04:21.674Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 976
+    },
+    "opp_bab37c0b2b8df65f": {
+      "id": "opp_bab37c0b2b8df65f",
+      "fingerprint": "350efa2c7f7a2e75",
+      "title": "Postdoctoral Research Associate",
+      "institution": "Durham University, Department of Mathematical Sciences",
+      "city": "Durham",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTV184/postdoctoral-research-associate",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTV184/postdoctoral-research-associate",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10",
+      "content_hash": "sha256:eeb2b273bc1cc7951b2716b2197b587f8247745ac2e4d9a977723177044dc92a",
+      "last_verified_at": "2026-12-13T02:55:22.996Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-13T02:55:23.096Z",
+      "history": [
+        {
+          "at": "2026-12-13T02:55:23.096Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-13T02:55:23.096Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-13T03:02:49.884Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-13T03:02:49.884Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-13T03:04:22.514Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-13T03:04:22.514Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 979
+    },
+    "opp_a618edbc8f0c24b1": {
+      "id": "opp_a618edbc8f0c24b1",
+      "fingerprint": "7beb9874c09961ea",
+      "title": "Postdoctoral researcher in gerontology",
+      "institution": "Lund University, Faculty of Medicine",
+      "city": "Lund",
+      "country": "Sweden",
+      "source_url": "https://lu.varbi.com/en/what:job/jobID:999240/type:job/where:4/apply:1",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://lu.varbi.com/en/what:job/jobID:999240/type:job/where:4/apply:1",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:9414b130786e230d9f8861e0609a86246ee4f05936cceeea6ac515bd2d30b3eb",
+      "last_verified_at": "2026-12-13T02:56:26.107Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-13T02:56:26.196Z",
+      "history": [
+        {
+          "at": "2026-12-13T02:56:26.196Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-13T02:56:26.196Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-13T03:03:40.823Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-13T03:03:40.823Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-13T03:04:22.943Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-13T03:04:22.943Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 981
+    },
+    "opp_3c1be301bd892696": {
+      "id": "opp_3c1be301bd892696",
+      "fingerprint": "5ad3a9183a0d8f28",
+      "title": "Postdoctoral position in Electrical Engineering focusing towards joint communication and control",
+      "institution": "Lund University, Department of Electrical and Information Technology (LTH)",
+      "city": "Lund",
+      "country": "Sweden",
+      "source_url": "https://lu.varbi.com/en/what:job/jobID:994269/type:job/where:4/apply:1",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://lu.varbi.com/en/what:job/jobID:994269/type:job/where:4/apply:1",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-05",
+      "content_hash": "sha256:fcfa1507e0284737560d89a969679228e847e500e62629ec9181905f7a577bfd",
+      "last_verified_at": "2026-12-13T02:56:26.295Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-13T02:56:26.393Z",
+      "history": [
+        {
+          "at": "2026-12-13T02:56:26.393Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-13T02:56:26.393Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-13T03:02:49.487Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-13T03:02:49.488Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-13T03:04:21.950Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-13T03:04:21.950Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 977
+    },
+    "opp_b7216935b1cd1c39": {
+      "id": "opp_b7216935b1cd1c39",
+      "fingerprint": "eb52fafb9b5b6e9e",
+      "title": "Postdoctoral position: Wastewater-based pathogen phylogenetics",
+      "institution": "ETH Zurich, Department of Biosystems Science and Engineering (D-BSSE)",
+      "city": "Basel",
+      "country": "Switzerland",
+      "source_url": "https://jobs.ethz.ch/job/view/JOPG_ethz_VPDNOHsIFq1FFuq20r",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://jobs.ethz.ch/job/view/JOPG_ethz_VPDNOHsIFq1FFuq20r",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:4f12396d0adc3f991f73c795ce931557e8eaf6ab8f314268f3151aba21ce595d",
+      "last_verified_at": "2026-12-13T02:57:28.633Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-13T02:57:28.730Z",
+      "history": [
+        {
+          "at": "2026-12-13T02:57:28.730Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-13T02:57:28.730Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-13T03:03:41.048Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-13T03:03:41.048Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-13T03:04:23.245Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-13T03:04:23.245Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 982
+    },
+    "opp_0aed6044609e9b16": {
+      "id": "opp_0aed6044609e9b16",
+      "fingerprint": "18dbc43daa6f62a4",
+      "title": "Postdoctoral Researcher & Coordinator - Human–Building Coordination (HBC): A Shared and Integrated Decision-Making Framework for Intelligent Buildings (SNSF)",
+      "institution": "ETH Zurich, Chair of Architecture and Building Systems",
+      "city": "Zurich",
+      "country": "Switzerland",
+      "source_url": "https://jobs.ethz.ch/job/view/JOPG_ethz_q8Od9TRfcXasHnztUF",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://jobs.ethz.ch/job/view/JOPG_ethz_q8Od9TRfcXasHnztUF",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:0dc4f0aa4e6872b6aa7180896685f1c4ff08d0f46005f840025e8da050b7ee68",
+      "last_verified_at": "2026-12-13T02:57:28.838Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-13T02:57:28.936Z",
+      "history": [
+        {
+          "at": "2026-12-13T02:57:28.936Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-13T02:57:28.937Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ],
+      "offer_number": 980
+    },
+    "opp_80b45f6d3c59a085": {
+      "id": "opp_80b45f6d3c59a085",
+      "fingerprint": "8ee454eee3083520",
+      "title": "Research Fellow in Clinical Immunopeptidomics",
+      "institution": "Monash University",
+      "city": null,
+      "country": "Australia",
+      "source_url": "https://careers.pageuppeople.com/513/cw/en/job/702301/research-fellow-in-clinical-immunopeptidomics",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://careers.pageuppeople.com/513/cw/en/job/702301/research-fellow-in-clinical-immunopeptidomics",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10T23:55:00+11:00",
+      "content_hash": "sha256:925802ccce7ff95302e17223d84afdf10f1a547a02186782fccef8aaa71da256",
+      "last_verified_at": "2026-12-13T02:59:09.799Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-13T02:59:09.896Z",
+      "history": [
+        {
+          "at": "2026-12-13T02:59:09.896Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-13T02:59:09.896Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
     }
   },
   "seen_urls": {
@@ -67838,7 +68429,17 @@
     "https://jobs.ac.uk/job/DTU739/lecturer-in-sociology": "opp_0c55706016867ebf",
     "https://academictransfer.com/en/jobs/366086/assistant-professor-in-political-theory": "opp_efe97d1d3c218f92",
     "https://werkenbij.uva.nl/en/vacancies/assistant-professor-in-political-theory-netherlands-15697": "opp_efe97d1d3c218f92",
-    "https://jobs.ac.uk/job/DTX232/associate-professorship-or-professorship-of-literature-in-english": "opp_88e3366ea6397fba"
+    "https://jobs.ac.uk/job/DTX232/associate-professorship-or-professorship-of-literature-in-english": "opp_88e3366ea6397fba",
+    "https://jobs.ac.uk/job/DTX019/policy-fellow-and-researcher": "opp_46bbb8f48d5a096d",
+    "https://jobs.ac.uk/job/DTX876/pdra-offshore-energy-law-and-policy-uod2487": "opp_7e218acb0752c478",
+    "https://lu.varbi.com/en/what:job/jobID:975211/type:job/where:4/apply:1": "opp_459593f4e4607699",
+    "https://ru.nl/en/working-at/job-opportunities/postdoc-position-informal-care-and-working-hours": "opp_87c3c656d19aeccc",
+    "https://jobs.ac.uk/job/DTV184/postdoctoral-research-associate": "opp_bab37c0b2b8df65f",
+    "https://lu.varbi.com/en/what:job/jobID:999240/type:job/where:4/apply:1": "opp_a618edbc8f0c24b1",
+    "https://lu.varbi.com/en/what:job/jobID:994269/type:job/where:4/apply:1": "opp_3c1be301bd892696",
+    "https://jobs.ethz.ch/job/view/JOPG_ethz_VPDNOHsIFq1FFuq20r": "opp_b7216935b1cd1c39",
+    "https://jobs.ethz.ch/job/view/JOPG_ethz_q8Od9TRfcXasHnztUF": "opp_0aed6044609e9b16",
+    "https://careers.pageuppeople.com/513/cw/en/job/702301/research-fellow-in-clinical-immunopeptidomics": "opp_80b45f6d3c59a085"
   },
-  "last_offer_number": 975
+  "last_offer_number": 984
 }
