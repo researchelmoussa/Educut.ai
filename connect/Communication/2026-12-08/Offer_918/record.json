@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "institution": {
+    "name": "Victoria University of Wellington",
+    "website": "https://www.wgtn.ac.nz",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "skills": [],
+  "pipeline_status": "DISCOVERED",
+  "application_status": "OPEN_LIKELY",
+  "discovered_at": "2026-12-08T02:55:23.865Z",
+  "last_verified_at": "2026-12-08T02:55:33.224Z",
+  "opportunity_type": "academic_position",
+  "title": {
+    "value": "Lecturer in Global Studies",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU442/lecturer-in-global-studies",
+    "evidence_quote": "Lecturer in Global Studies at Victoria University of Wellington"
+  },
+  "application_url": "https://www.jobs.ac.uk/job/DTU442/lecturer-in-global-studies",
+  "source_url": "https://www.jobs.ac.uk/job/DTU442/lecturer-in-global-studies",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "location": {
+    "city": "Wellington",
+    "country": "New Zealand",
+    "country_code": "NZ"
+  },
+  "field": "Global Studies",
+  "seniority": "Lecturer",
+  "qualifications": [
+    "PhD in Global Studies or related field",
+    "Record of scholarship and of tertiary teaching (per search summary)"
+  ],
+  "description_short": "Lecturer in Global Studies in the School of Languages and Cultures at Victoria University of Wellington, teaching undergraduate and postgraduate Global Studies courses, supervising postgraduates and maintaining an active research profile. Applications go through the university's careers page.",
+  "published_at": {
+    "value": "2026-12-02",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU442/lecturer-in-global-studies",
+    "evidence_quote": "placed on 2nd December 2026"
+  },
+  "deadline": {
+    "value": "2027-01-15",
+    "timezone": "Pacific/Auckland",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU442/lecturer-in-global-studies",
+    "evidence_quote": "closes on 15th January 2027"
+  },
+  "status_evidence": [
+    "jobs.ac.uk advert DTU442 (seen in search results): placed 2 December 2026, closes 15 January 2027, job reference 987640720",
+    "Advert states: 'Please apply for the role directly on our careers page and not via email'",
+    "Posted within the 21-day freshness window; deadline after 2026-12-28",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are text shown in web-search result excerpts; re-check them word-for-word on the live page before publishing",
+    "Compensation, funding, duration, start date, headcount and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Date quotes are from search-result renderings of the jobs.ac.uk advert, not exact page labels; re-check 'Placed On' / 'Closes' on the live advert",
+    "Application URL is the jobs.ac.uk advert; the university careers-page posting (ref 987640720) was not found in search results",
+    "Closing time of day and time zone not confirmed",
+    "A second, undated jobs.ac.uk listing with the same title exists; may be an earlier cycle"
+  ],
+  "id": "opp_467ee9210b4b30b2",
+  "fingerprint": "62fa8985b6f3fd08",
+  "content_hash": "sha256:6c096f6946cc96e61ee126cc0092dee9ea0ce42116e385b6610cb8504a3b39f8"
+}

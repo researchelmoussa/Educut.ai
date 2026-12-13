@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "fellowship",
+  "title": {
+    "value": "Willem F. Duisenberg Fellowship",
+    "evidence_url": "https://nias.knaw.nl/fellowships/willem-f-duisenberg-fellowship",
+    "evidence_quote": "Willem F. Duisenberg Fellowship"
+  },
+  "institution": {
+    "name": "Netherlands Institute for Advanced Study in the Humanities and Social Sciences (NIAS-KNAW)",
+    "website": "https://nias.knaw.nl",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://nias.knaw.nl/application-for-a-duisenbergfellowship",
+  "source_url": "https://nias.knaw.nl/fellowships/willem-f-duisenberg-fellowship",
+  "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+  "location": {
+    "city": null,
+    "country": null,
+    "country_code": null
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Applied monetary economics, macroeconomics, public finance",
+  "seniority": "Researchers and policymakers",
+  "qualifications": [
+    "Researchers or policymakers working in applied monetary economics, macroeconomics or public finance"
+  ],
+  "skills": [],
+  "description_short": "NIAS-KNAW's Willem F. Duisenberg Fellowship hosts a researcher or policymaker in applied monetary economics, macroeconomics or public finance; the call for the 2028–2029 academic year runs 15 January to 15 March 2027.",
+  "published_at": null,
+  "deadline": {
+    "value": "2027-03-15T12:00:00+01:00",
+    "timezone": "Europe/Amsterdam",
+    "evidence_url": "https://nias.knaw.nl/fellowships/willem-f-duisenberg-fellowship",
+    "evidence_quote": "The call for the 2028–2029 academic year opens on 15 January 2027 and closes on 15 March 2027 at noon (CET)."
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "NIAS Duisenberg page (seen in search results): call for 2028–2029 opens 15 January 2027 and closes 15 March 2027 at noon CET",
+    "The page currently shows 'Application Closed' for the previous (2027–2028) call",
+    "Deadline 2027-03-15 is after 2026-12-21 (today 2026-12-01)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search and confirmed on the official domain, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are text shown in web-search result excerpts; re-check them word-for-word on the live page before publishing",
+    "Applications are NOT open yet: the call opens on 15 January 2027; the post must say so",
+    "Fellowship length reported as five or ten months in search results; not stated in the record",
+    "Compensation/funding not recorded: verify on the official page before quoting any amount",
+    "Employment type not quoted on an official page, set to unspecified",
+    "Location not stated in the evidence seen (NIAS is understood to be in Amsterdam, Netherlands); left null - confirm before publishing"
+  ],
+  "discovered_at": "2026-12-01T06:00:00.000Z",
+  "last_verified_at": "2026-12-01T02:54:25.559Z",
+  "id": "opp_3dfbbbabb2ba14c2",
+  "fingerprint": "4fd1ab4dbb89aef3",
+  "content_hash": "sha256:e37a911b39b7b2cc7cea6177876cfc6231d7d17811ca9ce8a0ccaa1007c7eddc"
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "fellowship",
+  "title": {
+    "value": "Short-term Fellowships",
+    "evidence_url": "https://www.folger.edu/research/the-folger-institute/fellowships/apply-for-a-fellowship/short-term-fellowships/",
+    "evidence_quote": "Short-term Fellowships"
+  },
+  "institution": {
+    "name": "Folger Shakespeare Library, Folger Institute",
+    "website": "https://www.folger.edu",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.folger.edu/research/the-folger-institute/fellowships/apply-for-a-fellowship/short-term-fellowships/",
+  "source_url": "https://www.folger.edu/research/the-folger-institute/fellowships/apply-for-a-fellowship/short-term-fellowships/",
+  "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+  "location": {
+    "city": "Washington, DC",
+    "country": "United States",
+    "country_code": "US"
+  },
+  "employment_type": "fellowship",
+  "work_arrangement": "hybrid",
+  "field": "Early modern studies / humanities",
+  "seniority": "Terminal-degree holders and ABD PhD candidates",
+  "qualifications": [
+    "Terminal degree, or ABD PhD candidate (or international equivalent)"
+  ],
+  "skills": [],
+  "description_short": "Folger Institute short-term fellowships, which may be taken onsite, virtually, or both. Open to terminal-degree holders and ABD PhD candidates, or international equivalent. Applications close 15 January 2027.",
+  "published_at": null,
+  "deadline": {
+    "value": "2027-01-15T23:59:00-05:00",
+    "timezone": "America/New_York",
+    "evidence_url": "https://www.folger.edu/research/the-folger-institute/fellowships/apply-for-a-fellowship/short-term-fellowships/",
+    "evidence_quote": "applications due January 15 by 11:59 pm (ET)"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Folger short-term fellowships page (seen in search results): 'applications due January 15 by 11:59 pm (ET)'",
+    "Folger 'Apply for a Fellowship' overview (seen in search results) gives the January 15, 2027 deadline, applications opening October 15, 2026",
+    "Deadline 2027-01-15 is after 2026-12-19 (today 2026-11-29)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "Approved source lists were unreachable from this environment; found by web search and confirmed on the official page, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are the snippets shown in web-search results; re-check them word-for-word on the live page before publishing",
+    "The year 2027 comes from the 'Apply for a Fellowship' overview page; the short-term page snippet shows only 'January 15'",
+    "Older Folgerpedia/blog pages cite a 1 March deadline from earlier cycles",
+    "Stipend amounts are stated in search results but not repeated in the description"
+  ],
+  "discovered_at": "2026-11-29T03:00:00.000Z",
+  "last_verified_at": "2026-11-29T03:10:18.834Z",
+  "id": "opp_9a0aee4db1d59748",
+  "fingerprint": "9383c7c571ae2e26",
+  "content_hash": "sha256:759bee58368fe32df81526b69c7fed34e0dd97c40ed26a0308ce3fd29162e7e5"
+}

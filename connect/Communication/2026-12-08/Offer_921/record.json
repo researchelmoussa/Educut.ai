@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "institution": {
+    "name": "NYU Shanghai",
+    "website": "https://shanghai.nyu.edu",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "skills": [],
+  "pipeline_status": "DISCOVERED",
+  "application_status": "OPEN_LIKELY",
+  "discovered_at": "2026-12-08T03:00:14.058Z",
+  "last_verified_at": "2026-12-08T03:00:14.288Z",
+  "opportunity_type": "postdoc",
+  "title": {
+    "value": "NYU Shanghai Postdoctoral Fellowship Program",
+    "evidence_url": "https://apply.interfolio.com/198080",
+    "evidence_quote": "NYU Shanghai Postdoctoral Fellowship Program"
+  },
+  "application_url": "https://apply.interfolio.com/198080",
+  "source_url": "https://research.shanghai.nyu.edu/resources/office-postdoctoral-program/prospective-postdocs",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "location": {
+    "city": "Shanghai",
+    "country": "China",
+    "country_code": "CN"
+  },
+  "field": "Multidisciplinary (host faculty mentor required)",
+  "seniority": "Postdoctoral fellow (within three years of PhD)",
+  "qualifications": [
+    "PhD completed by the start date",
+    "Within three years of PhD conferral; total postdoctoral time capped at three years",
+    "Interest from a prospective NYU Shanghai faculty mentor before applying; host faculty endorsement letter and three recommendation letters"
+  ],
+  "description_short": "Postdoctoral fellowship programme at NYU Shanghai for recent PhD holders who secure a prospective NYU Shanghai faculty mentor before applying. Applications include a host faculty endorsement letter and three recommendation letters, submitted through Interfolio.",
+  "published_at": {
+    "value": "2026-11-23",
+    "evidence_url": "https://apply.interfolio.com/198080",
+    "evidence_quote": "Open Date Nov 23, 2026"
+  },
+  "deadline": {
+    "value": "2027-02-12T23:59:00-05:00",
+    "timezone": "America/New_York",
+    "evidence_url": "https://apply.interfolio.com/198080",
+    "evidence_quote": "Deadline Feb 12, 2027 at 11:59 PM Eastern Time"
+  },
+  "status_evidence": [
+    "Interfolio posting 198080 (seen in search results): open date 23 November 2026, deadline 12 February 2027 at 11:59 PM Eastern Time",
+    "NYU Shanghai's own call for applications (research.shanghai.nyu.edu) gives the same deadline, per search summary",
+    "Posted within the 21-day freshness window (15 days ago); deadline after 2026-12-28",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are text shown in web-search result excerpts; re-check them word-for-word on the live page before publishing",
+    "Compensation, funding, duration, start date, headcount and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Date quotes are reconstructed from search-result renderings of the Interfolio header fields (Open Date / Deadline); re-check exact wording on the live posting",
+    "Start date and immigration conditions deliberately not recorded"
+  ],
+  "id": "opp_0c0d3f69918bd600",
+  "fingerprint": "d794e04ad668594f",
+  "content_hash": "sha256:d4f9ff7d56a8bf4dbcd0e90b45376cd7ada2bc93173f7d8d64cedb4ebab7fec6"
+}

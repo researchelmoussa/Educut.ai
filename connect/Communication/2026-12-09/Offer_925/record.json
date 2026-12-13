@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "discovered_at": "2026-12-09T04:20:00.000Z",
+  "last_verified_at": "2026-12-09T03:00:57.882Z",
+  "opportunity_type": "research",
+  "title": {
+    "value": "Research Assistant/Associate (Fixed Term)",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTV866/research-assistant-associate-fixed-term",
+    "evidence_quote": "Research Assistant/Associate (Fixed Term) at University of Cambridge"
+  },
+  "institution": {
+    "name": "University of Cambridge, Cambridge Digital Humanities",
+    "website": "https://www.cam.ac.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.jobs.ac.uk/job/DTV866/research-assistant-associate-fixed-term",
+  "source_url": "https://www.jobs.ac.uk/job/DTV866/research-assistant-associate-fixed-term",
+  "location": {
+    "city": "Cambridge",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "field": "Digital humanities",
+  "seniority": "Research Assistant / Research Associate",
+  "qualifications": [
+    "PhD expected, or near completion; appointment at Research Associate level depends on the award of a PhD",
+    "Application: CV with two referees, statement of interest of up to 500 words, two writing samples"
+  ],
+  "skills": [
+    "Digital humanities research",
+    "Academic writing"
+  ],
+  "description_short": "Research assistant or associate post on the Colombo digital humanities project, based in Cambridge Digital Humanities at the University of Cambridge.",
+  "published_at": {
+    "value": "2026-12-03",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTV866/research-assistant-associate-fixed-term",
+    "evidence_quote": "placed date of 3 December 2026"
+  },
+  "deadline": {
+    "value": "2027-01-03",
+    "timezone": null,
+    "evidence_url": "https://www.jobs.ac.uk/job/DTV866/research-assistant-associate-fixed-term",
+    "evidence_quote": "closing date of 3 January 2027"
+  },
+  "status_evidence": [
+    "jobs.ac.uk advert DTV866 (job ref VM51861), seen in web-search results: placed 3 December 2026, closing date 3 January 2027",
+    "Posted within the 21-day window; deadline after 2026-12-29",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official advert page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "The advert is the employer's own posting on jobs.ac.uk; the university's own vacancy page was not located",
+    "Date quotes are the wording shown in search results of the advert; re-check the exact 'Placed On' / 'Closes' wording on the live page",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Closing time not stated in the evidence seen"
+  ],
+  "id": "opp_acb9ed32e0f12f08",
+  "fingerprint": "7e33cd72954bf3f4",
+  "content_hash": "sha256:19155671dfa9c363a29e3e8cc02b470b9a869240d655d86dd48b8164e94e0f6e"
+}

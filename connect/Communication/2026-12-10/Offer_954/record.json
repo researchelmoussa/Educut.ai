@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "discovered_at": "2026-12-10T02:57:04.354Z",
+  "last_verified_at": "2026-12-10T02:57:09.525Z",
+  "opportunity_type": "phd",
+  "title": {
+    "value": "PhD student in Political Science",
+    "evidence_url": "https://lu.varbi.com/en/what:job/jobID:999027/type:job/where:4/apply:1",
+    "evidence_quote": "PhD student in Political Science"
+  },
+  "institution": {
+    "name": "Lund University, Department of Political Science",
+    "website": "https://www.lunduniversity.lu.se",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://lu.varbi.com/en/what:job/jobID:999027/type:job/where:4/apply:1",
+  "source_url": "https://lu.varbi.com/en/what:job/jobID:999027/type:job/where:4/apply:1",
+  "location": {
+    "city": "Lund",
+    "country": "Sweden",
+    "country_code": "SE"
+  },
+  "field": "Political science",
+  "seniority": "Doctoral",
+  "qualifications": [
+    "At least 60 credits in political science or equivalent knowledge",
+    "Graded thesis of at least 15 second-cycle credits in political science or an equivalent discipline",
+    "Admission to third-cycle studies"
+  ],
+  "skills": [
+    "Political science research",
+    "Academic writing in Swedish or English"
+  ],
+  "description_short": "Doctoral position in political science at Lund University's Faculty of Social Sciences. Applicants need at least 60 credits in political science and a graded second-cycle thesis; assessment covers thesis quality, prior grades and personal suitability.",
+  "published_at": {
+    "value": "2026-12-07",
+    "evidence_url": "https://lu.varbi.com/en/what:job/jobID:999027/type:job/where:4/apply:1",
+    "evidence_quote": "The job ad at jobID 999027 is listed as published, with a publication date of 7 December 2026."
+  },
+  "deadline": {
+    "value": "2027-02-07",
+    "timezone": "Europe/Stockholm",
+    "evidence_url": "https://lu.varbi.com/en/what:job/jobID:999027/type:job/where:4/apply:1",
+    "evidence_quote": "The application deadline is 7 February 2027, and the position is a four-year, full-time PhD post in Lund (reference PA2026/3612)"
+  },
+  "status_evidence": [
+    "Lund University Varbi posting 999027 (ref PA2026/3612) seen in web-search results: published 7 December 2026, last application date 7 February 2027; Lund vacancies page lists the same dates",
+    "Posted within the 21-day window; deadline after 2026-12-30, year stated",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "A second posting with the same title (PA2026/3610) has the same dates; this record is PA2026/3612 only",
+    "Department name inferred from the posting contact (Head of PhD studies, svet.lu.se)"
+  ],
+  "id": "opp_780aaaec4b451114",
+  "fingerprint": "d8d3549f67f80920",
+  "content_hash": "sha256:b368c4f4da842a8a76e3f91678dd7ad2a9bbd98dba99804d51c2b8113f7872a9"
+}

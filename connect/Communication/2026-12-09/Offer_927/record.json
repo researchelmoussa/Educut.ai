@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "discovered_at": "2026-12-09T05:45:00.000Z",
+  "last_verified_at": "2026-12-09T03:06:06.384Z",
+  "opportunity_type": "academic_position",
+  "title": {
+    "value": "Associate Professor in Law",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU213/associate-professor-in-law",
+    "evidence_quote": "Associate Professor in Law at University of Leicester"
+  },
+  "institution": {
+    "name": "University of Leicester, Leicester Law School",
+    "website": "https://le.ac.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.jobs.ac.uk/job/DTU213/associate-professor-in-law",
+  "source_url": "https://www.jobs.ac.uk/job/DTU213/associate-professor-in-law",
+  "location": {
+    "city": "Leicester",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "field": "Law",
+  "seniority": "Associate Professor (Teaching Focused or Professional Practice contract)",
+  "qualifications": [],
+  "skills": [
+    "Legal education"
+  ],
+  "description_short": "Associate professor post at Leicester Law School, University of Leicester, on a Teaching Focused or Professional Practice contract.",
+  "published_at": {
+    "value": "2026-11-30",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU213/associate-professor-in-law",
+    "evidence_quote": "placed on 30th November 2026"
+  },
+  "deadline": {
+    "value": "2027-01-04",
+    "timezone": null,
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU213/associate-professor-in-law",
+    "evidence_quote": "closes on 4 January 2027"
+  },
+  "status_evidence": [
+    "jobs.ac.uk advert DTU213, seen in web-search results: placed on 30 November 2026, closes 4 January 2027",
+    "Posted within the 21-day window; deadline after 2026-12-29",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)",
+    "Other jobs.ac.uk search pages show stale dates for this title; the DTU213 advert date is used"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official advert page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "The advert is the employer's own posting on jobs.ac.uk; the employer's own page was not located",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Date quotes are the wording shown in search results; re-check the exact 'Placed On' / 'Closes' lines on the live page",
+    "Qualifications not detailed in the evidence seen",
+    "Closing time not stated in the evidence seen"
+  ],
+  "id": "opp_b0a795ca66997976",
+  "fingerprint": "6654aa83eddb2563",
+  "content_hash": "sha256:e3a3d0cf21c37e0420c8538fd23b8de8d77ea43a864c349ba6a006c6e594b5f2"
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "scholarship",
+  "title": {
+    "value": "Undergraduate Science Scholars Program",
+    "evidence_url": "https://www.hhmi.org/programs/undergraduate-science-scholars",
+    "evidence_quote": "Undergraduate Science Scholars Program"
+  },
+  "institution": {
+    "name": "Howard Hughes Medical Institute (HHMI)",
+    "website": "https://www.hhmi.org",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.hhmi.org/programs/undergraduate-science-scholars",
+  "source_url": "https://www.hhmi.org/programs/undergraduate-science-scholars",
+  "source_list_url": "https://fellowshipsguide.com/category/bs-ms-scholarships/",
+  "location": {
+    "city": null,
+    "country": "United States",
+    "country_code": "US"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Life sciences",
+  "seniority": "Community college students",
+  "qualifications": [
+    "U.S. citizens or permanent residents enrolled at one of the 9 participating community colleges (per HHMI)"
+  ],
+  "skills": [],
+  "description_short": "HHMI's Undergraduate Science Scholars Program supports community college students at nine participating colleges who are pursuing life-science careers; applications are submitted through HHMI's Application and Review Channel (ARC).",
+  "published_at": null,
+  "deadline": {
+    "value": "2027-02-09T17:00:00-05:00",
+    "timezone": "America/New_York",
+    "evidence_url": "https://www.hhmi.org/programs/undergraduate-science-scholars",
+    "evidence_quote": "February 9, 2027"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "HHMI program page (seen in search results) lists applications closing Tuesday, February 9, 2027 (5 PM ET), with the portal opening January 5, 2027",
+    "HHMI FAQ PDF dated 2026-11-17 (file path /2026-11/20261117_USSFAQ.pdf) agrees on the February 9 close",
+    "Deadline 2027-02-09 is after 2026-12-22 (today 2026-12-02)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment, and the portal opens only on January 5, 2027"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "Found by wider web search, not on an approved source list; all approved sources were unreachable from this environment, so source_list_url is the closest approved category",
+    "Evidence quotes are text shown in web-search result excerpts; re-check them word-for-word on the live page before publishing",
+    "Application portal opens January 5, 2027; it is not open today",
+    "Eligibility is limited to students at 9 named U.S. community colleges; make this clear in any post",
+    "Award amounts were shown in excerpts but not quoted verbatim; not recorded",
+    "Employment type not applicable/not quoted, set to unspecified"
+  ],
+  "discovered_at": "2026-12-02T06:00:00.000Z",
+  "last_verified_at": "2026-12-02T03:02:08.496Z",
+  "id": "opp_60092604a5771d1e",
+  "fingerprint": "af6bd6e186bd0ee9",
+  "content_hash": "sha256:b289558794b09fb3f9ff2375be12cb481e0cd8addebcf23d4f52a71be0d9a099"
+}

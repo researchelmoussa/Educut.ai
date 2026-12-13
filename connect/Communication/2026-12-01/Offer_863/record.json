@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "fellowship",
+  "title": {
+    "value": "Dissertation Fellowship",
+    "evidence_url": "https://www.sciencehistory.org/research/fellowships/apply/dissertation/",
+    "evidence_quote": "Dissertation Fellowship Application"
+  },
+  "institution": {
+    "name": "Science History Institute, Beckman Center for the History of Chemistry",
+    "website": "https://www.sciencehistory.org",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.sciencehistory.org/research/fellowships/apply/dissertation/",
+  "source_url": "https://www.sciencehistory.org/research/fellowships/apply/dissertation/",
+  "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+  "location": {
+    "city": null,
+    "country": null,
+    "country_code": null
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "History of science",
+  "seniority": "Doctoral candidates",
+  "qualifications": [
+    "PhD dissertation proposal accepted by the university department by the application deadline",
+    "Applicants may be citizens of any country"
+  ],
+  "skills": [],
+  "description_short": "The Science History Institute's Dissertation Fellowship supports graduate students whose PhD dissertation proposals have been accepted, for full-time research and writing using the Institute's collections; applicants may be citizens of any country.",
+  "published_at": null,
+  "deadline": {
+    "value": "2027-01-15",
+    "timezone": "America/New_York",
+    "evidence_url": "https://www.sciencehistory.org/research/fellowships/apply/dissertation/",
+    "evidence_quote": "Application Deadline: January 15, 2027 Recommendation Letter Deadline: January 31, 2027"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Science History Institute Dissertation Fellowship application page (seen in search results): application deadline January 15, 2027; recommendation letters January 31, 2027",
+    "Institute FAQ: 2027-2028 fellowship applications expected to be available in October 2026",
+    "Deadline 2027-01-15 is after 2026-12-21 (today 2026-12-01)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search and confirmed on the official domain, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are text shown in web-search result excerpts; re-check them word-for-word on the live page before publishing",
+    "Distinct from the Institute's Postdoctoral Fellowship already in the registry (opp_c204ad7f238e3d09); confirm the publication does not merge them",
+    "Compensation/funding not recorded: verify on the official page before quoting any amount",
+    "Employment type not quoted on an official page, set to unspecified",
+    "Location not stated in the evidence seen (the Institute is in Philadelphia, USA); left null - confirm before publishing",
+    "Fellowship duration not stated in the record; check the official page before quoting it"
+  ],
+  "discovered_at": "2026-12-01T06:00:00.000Z",
+  "last_verified_at": "2026-12-01T03:02:17.425Z",
+  "id": "opp_51ea0b73fa42b4a6",
+  "fingerprint": "aa7f9e1f9984b94d",
+  "content_hash": "sha256:283cb4a5f2aefddef22f68745622a9e4770aed455e12bda48f4b7737a6f9f6ff"
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "discovered_at": "2026-12-10T02:57:04.354Z",
+  "last_verified_at": "2026-12-10T02:57:09.044Z",
+  "opportunity_type": "phd",
+  "title": {
+    "value": "Doctoral student in Probabilistic Machine Learning",
+    "evidence_url": "https://www.kth.se/lediga-jobb/993487?l=en",
+    "evidence_quote": "Doctoral student in Probabilistic Machine Learning"
+  },
+  "institution": {
+    "name": "KTH Royal Institute of Technology, School of Electrical Engineering and Computer Science",
+    "website": "https://www.kth.se",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.kth.se/lediga-jobb/993487?l=en",
+  "source_url": "https://www.kth.se/lediga-jobb/993487?l=en",
+  "location": {
+    "city": "Stockholm",
+    "country": "Sweden",
+    "country_code": "SE"
+  },
+  "field": "Computer science / machine learning",
+  "seniority": "Doctoral",
+  "qualifications": [
+    "Second-cycle degree or equivalent knowledge",
+    "English equivalent to English B/6 (mandatory)",
+    "Strong mathematical and programming skills"
+  ],
+  "skills": [
+    "Probabilistic machine learning",
+    "Bayesian methods",
+    "Sequential decision-making"
+  ],
+  "description_short": "Doctoral position in probabilistic machine learning at KTH's School of Electrical Engineering and Computer Science, studying uncertainty in modern machine learning models and how it affects sequential decision-making. Requires a second-cycle degree and English at B/6 level.",
+  "published_at": {
+    "value": "2026-12-03",
+    "evidence_url": "https://www.kth.se/lediga-jobb/993487?l=en",
+    "evidence_quote": "lists the publish date as 3 December 2026, with a last application date of 15 January 2027"
+  },
+  "deadline": {
+    "value": "2027-01-15",
+    "timezone": "Europe/Stockholm",
+    "evidence_url": "https://www.kth.se/lediga-jobb/993487?l=en",
+    "evidence_quote": "The listing gives a last application date of 15 January 2027 and reference number PA-2026-4038."
+  },
+  "status_evidence": [
+    "KTH posting 993487 (ref PA-2026-4038) seen in web-search results: published 3 December 2026, last application date 15 January 2027",
+    "Posted within the 21-day window; deadline after 2026-12-30, year stated",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "The posting states the motivation letter must be written by the applicant; AI-generated applications are desk-rejected"
+  ],
+  "id": "opp_de843efb56bdb4eb",
+  "fingerprint": "bb2d3a6c85d58211",
+  "content_hash": "sha256:9b1a2db29f303b85c17738a04ae9de1b0033949188f576a946a92d09dd74b142"
+}

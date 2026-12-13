@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "skills": [],
+  "compensation": null,
+  "published_at": {
+    "value": "2026-11-06",
+    "evidence_url": "https://jobs.aei.mpg.de/",
+    "evidence_quote": "November 06, 2026"
+  },
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-04T04:00:00.000Z",
+  "last_verified_at": "2026-12-04T02:56:54.677Z",
+  "opportunity_type": "phd",
+  "title": {
+    "value": "PhD positions in Scattering Amplitudes and Quantum Gravity at the Max Planck Institute for Gravitational Physics in Potsdam",
+    "evidence_url": "https://jobs.aei.mpg.de/",
+    "evidence_quote": "PhD positions in Scattering Amplitudes and Quantum Gravity at the Max Planck Institute for Gravitational Physics in Potsdam November 06, 2026 Deadline: 15 January 2027"
+  },
+  "institution": {
+    "name": "Max Planck Institute for Gravitational Physics (Albert Einstein Institute)",
+    "website": "https://www.aei.mpg.de",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.aei.mpg.de/jobs",
+  "source_url": "https://www.aei.mpg.de/jobs",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": "Potsdam",
+    "country": "Germany",
+    "country_code": "DE"
+  },
+  "field": "Theoretical physics: scattering amplitudes and quantum gravity",
+  "seniority": "Doctoral candidate",
+  "qualifications": [],
+  "description_short": "PhD positions in scattering amplitudes and quantum gravity at the Max Planck Institute for Gravitational Physics (Albert Einstein Institute) in Potsdam, Germany.",
+  "deadline": {
+    "value": "2027-01-15",
+    "timezone": "Europe/Berlin",
+    "evidence_url": "https://jobs.aei.mpg.de/",
+    "evidence_quote": "Deadline: 15 January 2027"
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "AEI job board lists the posting dated November 06, 2026 with Deadline: 15 January 2027",
+    "Re-listed on vacancyedu.com on 2026-11-29 (https://vacancyedu.com/2026/11/29/phd-degree-11-fully-funded-at-max-planck-institute-germany-2/)",
+    "Deadline 2027-01-15 is after 2026-12-24",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, confirmed through search results of the official page",
+    "Official posting dated 2026-11-06 (28 days ago, outside a 21-day window); freshness rests on the vacancyedu listing of 2026-11-29",
+    "application_url is the AEI Open Positions page (https://www.aei.mpg.de/jobs); the individual posting URL was not seen",
+    "Requirements and IMPRS affiliation not confirmed; distinct from the already-registered 'PhD Positions in Gravity at the Extreme' call (opp_d7002535f591e68e, deadline 4 January 2027)",
+    "Found via a vacancyedu.com listing; source_list_url set to the closest approved PhD category"
+  ],
+  "id": "opp_e8ea473c894740fc",
+  "fingerprint": "009512f0086c0b14",
+  "content_hash": "sha256:a99308e2d714ec8de7d593d1fddb1d8945b5e4e08feb82b2bc5ff2eab86b41bb"
+}

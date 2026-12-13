@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "fellowship",
+  "title": {
+    "value": "Sector transition: UKRI policy fellowships 2027",
+    "evidence_url": "https://www.ukri.org/opportunity/sector-transition-ukri-policy-fellowships-2027/",
+    "evidence_quote": "Sector transition: UKRI policy fellowships 2027"
+  },
+  "institution": {
+    "name": "UK Research and Innovation (UKRI)",
+    "website": "https://www.ukri.org",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.ukri.org/opportunity/sector-transition-ukri-policy-fellowships-2027/",
+  "source_url": "https://www.ukri.org/opportunity/sector-transition-ukri-policy-fellowships-2027/",
+  "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+  "location": {
+    "city": null,
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Research and public policy",
+  "seniority": "Researchers (see eligibility on the official page)",
+  "qualifications": [],
+  "skills": [],
+  "description_short": "UK Research and Innovation funding opportunity for UKRI policy fellowships 2027 under its sector transition theme, with fellowships starting from October 2027. Eligibility and host details are on the official opportunity page.",
+  "published_at": null,
+  "deadline": {
+    "value": "2027-02-16T16:00:00+00:00",
+    "timezone": "Europe/London",
+    "evidence_url": "https://www.ukri.org/opportunity/sector-transition-ukri-policy-fellowships-2027/",
+    "evidence_quote": "16 February 2027 at 4:00pm UK time"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "UKRI opportunity page (seen in search results): closes 16 February 2027 at 4:00pm UK time; 'you will not be able to apply after this time'",
+    "Search results indicate the opportunity opened on 17 November 2026 (within the 21-day freshness window)",
+    "UKRI lists an applicant webinar on 8 December 2026 for this call",
+    "Deadline 2027-02-16 is after 2026-12-25 (today 2026-12-05)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search and confirmed on the official domain, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are text shown in web-search result excerpts; re-check them word-for-word on the live page before publishing",
+    "Compensation/funding not recorded: verify on the official page before quoting any amount",
+    "Employment type not quoted on an official page, set to unspecified",
+    "Opening date (17 November 2026) from a search-result summary, not quoted verbatim; published_at left null",
+    "Application is through the UKRI Funding Service; the exact apply link should be taken from the opportunity page",
+    "Start date (October 2027) from a search-result summary; confirm on the official page"
+  ],
+  "discovered_at": "2026-12-05T06:00:00.000Z",
+  "last_verified_at": "2026-12-05T02:58:15.447Z",
+  "id": "opp_6c6aac693c0d71c5",
+  "fingerprint": "1ac5650e85529382",
+  "content_hash": "sha256:54e929c5278497bd89ab74f82a65de56f5b2a464d31c3d95c08963d895c37d7d"
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "skills": [],
+  "compensation": null,
+  "published_at": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-04T04:00:00.000Z",
+  "last_verified_at": "2026-12-04T02:56:55.365Z",
+  "opportunity_type": "fellowship",
+  "title": {
+    "value": "UZH Postdoc Grant",
+    "evidence_url": "https://www.research.uzh.ch/en/funding/postdoc/uzhpostdoc.html",
+    "evidence_quote": "UZH Postdoc Grant"
+  },
+  "institution": {
+    "name": "University of Zurich, Research and Grants Office",
+    "website": "https://www.uzh.ch",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.research.uzh.ch/en/funding/postdoc/uzhpostdoc.html",
+  "source_url": "https://www.research.uzh.ch/en/funding/postdoc/uzhpostdoc.html",
+  "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+  "location": {
+    "city": "Zurich",
+    "country": "Switzerland",
+    "country_code": "CH"
+  },
+  "field": "All disciplines (university-wide postdoctoral funding)",
+  "seniority": "Early-career postdoctoral researchers",
+  "qualifications": [
+    "Doctorate/PhD completed no more than three years before the deadline (Faculty of Medicine text refers to five years; per search excerpt of the 2027 guidelines)"
+  ],
+  "description_short": "University of Zurich internal funding call for early-career postdoctoral researchers, submitted with reference letters through the myUZHGrants platform; the 2027 call opened on the platform on 1 December 2026.",
+  "deadline": {
+    "value": "2027-02-01T17:00:00+01:00",
+    "timezone": "Europe/Zurich",
+    "evidence_url": "https://www.research.uzh.ch/en/funding/postdoc/uzhpostdoc.html",
+    "evidence_quote": "1 February 2027, 17:00:00 (CET)"
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "UZH Research and Grants Office: submission deadline 1 February 2027 at 17:00 CET; reference letters due the same time",
+    "2027 guidelines: submission on myUZHGrants open from 1 December 2026 (call opened within the freshness window)",
+    "Deadline 2027-02-01 is after 2026-12-24",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, confirmed through search results of the official page",
+    "The 2027 guidelines PDF is served under a URL labelled 2026 (UZH Postdoc Grant WL_2026_en.pdf) with the title 'UZH Postdoc Grant WL_2027_en'; check the live funding page",
+    "Eligibility window differs by faculty (three vs five years after PhD); confirm with UZH",
+    "Funding duration and amounts not recorded per run instructions",
+    "Not found on a fellowshipsguide.com listing; source_list_url is the closest approved category"
+  ],
+  "id": "opp_1b337d4954e69dd1",
+  "fingerprint": "ff8e0b72c0efcfc1",
+  "content_hash": "sha256:d907526ef0297d3c6d5baa60b7d657f4add1f38f149edfbdc8e773d5afc938c5"
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "discovered_at": "2026-12-09T05:30:00.000Z",
+  "last_verified_at": "2026-12-09T03:05:10.936Z",
+  "opportunity_type": "postdoc",
+  "title": {
+    "value": "Research Associate in Atmospheric Dynamics",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU536/research-associate-in-atmospheric-dynamics",
+    "evidence_quote": "Research Associate in Atmospheric Dynamics at University of Bath"
+  },
+  "institution": {
+    "name": "University of Bath, Department of Electronic & Electrical Engineering",
+    "website": "https://www.bath.ac.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.jobs.ac.uk/job/DTU536/research-associate-in-atmospheric-dynamics",
+  "source_url": "https://www.jobs.ac.uk/job/DTU536/research-associate-in-atmospheric-dynamics",
+  "location": {
+    "city": "Bath",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "field": "Atmospheric dynamics",
+  "seniority": "Research Associate",
+  "qualifications": [],
+  "skills": [
+    "Atmospheric science"
+  ],
+  "description_short": "Research associate post at the University of Bath on the \"Seeing the Unseen\" project, studying atmospheric gravity waves and their links to weather, climate and tropical cyclone intensification.",
+  "published_at": {
+    "value": "2026-12-01",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU536/research-associate-in-atmospheric-dynamics",
+    "evidence_quote": "Placed On: 1st December 2026"
+  },
+  "deadline": {
+    "value": "2027-01-07",
+    "timezone": null,
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU536/research-associate-in-atmospheric-dynamics",
+    "evidence_quote": "closing 7 January 2027"
+  },
+  "status_evidence": [
+    "jobs.ac.uk advert DTU536 (job ref SB14116), seen in web-search results: placed on 1 December 2026, closing 7 January 2027",
+    "Posted within the 21-day window; deadline after 2026-12-29",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official advert page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "The advert is the employer's own posting on jobs.ac.uk; the university's own vacancy page was not located",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Deadline quote is the wording shown in search results; re-check the exact 'Closes' line on the live page",
+    "Qualifications not detailed in the evidence seen",
+    "Closing time not stated in the evidence seen"
+  ],
+  "id": "opp_3702d3dc5a436c02",
+  "fingerprint": "672f79bb4c652c30",
+  "content_hash": "sha256:50448e9a6174a89e4f48b49f81c83d49fc3840f47c2ec8cc1a90f2e5000f6ab5"
+}

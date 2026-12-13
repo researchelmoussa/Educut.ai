@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "discovered_at": "2026-12-09T06:00:00.000Z",
+  "last_verified_at": "2026-12-09T03:07:21.577Z",
+  "opportunity_type": "academic_position",
+  "title": {
+    "value": "Associate Professorship of Philosophy",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTR918/associate-professorship-of-philosophy",
+    "evidence_quote": "Associate Professorship of Philosophy at University of Oxford"
+  },
+  "institution": {
+    "name": "University of Oxford, New College",
+    "website": "https://www.ox.ac.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.jobs.ac.uk/job/DTR918/associate-professorship-of-philosophy",
+  "source_url": "https://www.jobs.ac.uk/job/DTR918/associate-professorship-of-philosophy",
+  "location": {
+    "city": "Oxford",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "field": "Philosophy (post-Kantian European philosophy)",
+  "seniority": "Associate Professor",
+  "qualifications": [
+    "References must be received by the closing date"
+  ],
+  "skills": [
+    "Philosophy research",
+    "Tutorial teaching"
+  ],
+  "description_short": "Associate professorship of philosophy at the University of Oxford, attached to the Russell H. Carpenter Tutorial Fellowship at New College, with work in post-Kantian European philosophy.",
+  "published_at": {
+    "value": "2026-11-18",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTR918/associate-professorship-of-philosophy",
+    "evidence_quote": "Placed On: 18th November 2026"
+  },
+  "deadline": {
+    "value": "2027-01-04T23:59:00+00:00",
+    "timezone": "Europe/London",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTR918/associate-professorship-of-philosophy",
+    "evidence_quote": "11:59pm on 4th January 2027"
+  },
+  "status_evidence": [
+    "jobs.ac.uk advert DTR918, seen in web-search results: placed on 18 November 2026, closes 11:59pm on 4 January 2027",
+    "Posted within the 21-day window; deadline after 2026-12-29",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official advert page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "The advert is the employer's own posting on jobs.ac.uk; the employer's own vacancy page was not located",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Placed date is exactly 21 days before the run date (window boundary)",
+    "Some jobs.ac.uk category pages show other dates for similarly titled Oxford posts; the DTR918 advert is used"
+  ],
+  "id": "opp_d47a9f1a71917671",
+  "fingerprint": "a16f365048470650",
+  "content_hash": "sha256:01cf2ecd6a87debc378acb77ab57039444d97e15266f287ad659576ad1ada3f3"
+}

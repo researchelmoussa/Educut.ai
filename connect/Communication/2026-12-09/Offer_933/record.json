@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "discovered_at": "2026-12-09T04:20:00.000Z",
+  "last_verified_at": "2026-12-09T03:00:57.517Z",
+  "opportunity_type": "academic_position",
+  "title": {
+    "value": "Assistant Professor (Education)",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU914/assistant-professor-education",
+    "evidence_quote": "Assistant Professor (Education) at London School of Economics and Political Science"
+  },
+  "institution": {
+    "name": "London School of Economics and Political Science, Marshall Institute",
+    "website": "https://www.lse.ac.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.jobs.ac.uk/job/DTU914/assistant-professor-education",
+  "source_url": "https://www.jobs.ac.uk/job/DTU914/assistant-professor-education",
+  "location": {
+    "city": "London",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "field": "Public policy: philanthropy, impact investment and social enterprise",
+  "seniority": "Assistant Professor (Education track)",
+  "qualifications": [],
+  "skills": [
+    "Teaching",
+    "Programme convening"
+  ],
+  "description_short": "Education-track assistant professor post at the LSE Marshall Institute, teaching and convening the School of Public Policy's MPA elective on strategic philanthropy, impact investment and social enterprise.",
+  "published_at": {
+    "value": "2026-12-01",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU914/assistant-professor-education",
+    "evidence_quote": "Placed On 1st December 2026"
+  },
+  "deadline": {
+    "value": "2027-01-10",
+    "timezone": null,
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU914/assistant-professor-education",
+    "evidence_quote": "Closes 10th January 2027"
+  },
+  "status_evidence": [
+    "jobs.ac.uk advert DTU914, seen in web-search results: placed on 1 December 2026, closes 10 January 2027; late applications not accepted",
+    "Posted within the 21-day window; deadline after 2026-12-29",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official advert page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "The advert is the employer's own posting on jobs.ac.uk; the university's own vacancy page was not located",
+    "Date quotes are the wording shown in search results of the advert; re-check the exact 'Placed On' / 'Closes' wording on the live page",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Qualifications not detailed in the evidence seen",
+    "Closing time not stated in the evidence seen"
+  ],
+  "id": "opp_28781cbc5568d919",
+  "fingerprint": "1e8e9e9bf762bae2",
+  "content_hash": "sha256:d581938dce5ad781d541b63197013757dbe46aa8c1d39816ae78c144020f6e8f"
+}

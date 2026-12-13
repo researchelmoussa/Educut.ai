@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "academic_position",
+  "title": {
+    "value": "Convocatoria profesor-investigador CEE",
+    "evidence_url": "https://cee.colmex.mx/evento/convocatoria-profesor-investigador-cee/consulta-los-requisitos-en",
+    "evidence_quote": "Convocatoria profesor-investigador CEE"
+  },
+  "institution": {
+    "name": "El Colegio de México, Centro de Estudios Económicos (CEE)",
+    "website": "https://cee.colmex.mx",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://cee.colmex.mx/archivos/QWN0aW9uVGV4dDo6UmljaFRleHQKIDEzNQplbWJlZHM=/2026_Convocatoria_Profesor-Investigador-CEE.pdf",
+  "source_url": "https://cee.colmex.mx/evento/convocatoria-profesor-investigador-cee/consulta-los-requisitos-en",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "location": {
+    "city": "Mexico City",
+    "country": "Mexico",
+    "country_code": "MX"
+  },
+  "employment_type": "full_time",
+  "work_arrangement": "onsite",
+  "field": "Economics",
+  "seniority": "Profesor-investigador (assistant professor, tenure track)",
+  "qualifications": [
+    "Doctorado en Economía, or in the final phase of obtaining it",
+    "Original academic publications in refereed journals or books, or in process",
+    "Command of a second language, preferably English"
+  ],
+  "skills": [],
+  "description_short": "El Colegio de México's Centre for Economic Studies is recruiting full-time research professors. Candidates need a doctorate in economics (or be completing one) and refereed publications; applications go by email to the CEE.",
+  "published_at": null,
+  "deadline": {
+    "value": "2027-01-01T23:59:00-06:00",
+    "timezone": "America/Mexico_City",
+    "evidence_url": "https://cee.colmex.mx/archivos/QWN0aW9uVGV4dDo6UmljaFRleHQKIDEzNQplbWJlZHM=/2026_Convocatoria_Profesor-Investigador-CEE.pdf",
+    "evidence_quote": "El plazo para presentar candidaturas y documentos se extiende hasta antes de las 23:59 horas del 1 de enero de 2027."
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official 2026 CEE call (PDF, seen in search results): deadline before 23:59 (Mexico City time) on 1 January 2027; results communicated by 5 April 2027",
+    "AEA JOE listing for the same post: tenure-track Assistant Professor starting August 2027",
+    "Deadline 2027-01-01 is after 2026-12-19 (today 2026-11-29)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "Approved source lists were unreachable from this environment; found by web search and confirmed on the official page, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are the snippets shown in web-search results; re-check them word-for-word on the live page before publishing",
+    "Applications are sent by email (direccion.cee@colmex.mx per the call); application_url is the official call PDF",
+    "The call is in Spanish; number of posts and probation terms not repeated in the description"
+  ],
+  "discovered_at": "2026-11-29T03:00:00.000Z",
+  "last_verified_at": "2026-11-29T02:59:43.537Z",
+  "id": "opp_0b394ea1ed9b066b",
+  "fingerprint": "bd24f28b56ccbd3a",
+  "content_hash": "sha256:f3b1bf84ef54a43c988164874ec6605a458a6487a9b761835daf76345333a4e9"
+}

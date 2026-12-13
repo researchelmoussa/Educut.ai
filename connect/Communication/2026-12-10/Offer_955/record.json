@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "discovered_at": "2026-12-10T03:03:06.331Z",
+  "last_verified_at": "2026-12-10T03:03:06.461Z",
+  "opportunity_type": "postdoc",
+  "title": {
+    "value": "Postdoctoral Researcher in Sociology with a focus on AI, Power and Politics",
+    "evidence_url": "https://umu.varbi.com/en/what:job/jobID:996307",
+    "evidence_quote": "Postdoctoral Researcher in Sociology with a focus on AI, Power and Politics"
+  },
+  "institution": {
+    "name": "Umeå University, Department of Sociology",
+    "website": "https://www.umu.se",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://umu.varbi.com/en/what:job/jobID:996307",
+  "source_url": "https://umu.varbi.com/en/what:job/jobID:996307",
+  "location": {
+    "city": "Umeå",
+    "country": "Sweden",
+    "country_code": "SE"
+  },
+  "field": "Sociology / computational social science",
+  "seniority": "Postdoctoral",
+  "qualifications": [
+    "Doctoral degree in sociology or equivalent relevant academic expertise, completed no more than three years before the application deadline",
+    "Solid experience working with social media data or similar textual and/or audiovisual materials",
+    "Very good spoken and written English"
+  ],
+  "skills": [
+    "Computational social science",
+    "Discourse analysis",
+    "Social media data analysis"
+  ],
+  "description_short": "Postdoctoral position in the AI, Power and Politics research cluster at Umeå University's Department of Sociology, studying AI's impact on online information environments, including disinformation and AI-generated propaganda, combining computational and interpretive methods.",
+  "published_at": {
+    "value": "2026-12-01",
+    "evidence_url": "https://umu.varbi.com/en/what:job/jobID:996307",
+    "evidence_quote": "The listing is reference number AN 2026/1418 and was published 1 December 2026."
+  },
+  "deadline": {
+    "value": "2027-02-28",
+    "timezone": "Europe/Stockholm",
+    "evidence_url": "https://umu.varbi.com/en/what:job/jobID:996307",
+    "evidence_quote": "The application deadline is 28 February 2027."
+  },
+  "status_evidence": [
+    "Umeå University Varbi posting 996307 (ref AN 2026/1418) seen in web-search results: Published field reads 01 December 2026, application deadline 28 February 2027",
+    "Posted within the 21-day window; deadline after 2026-12-30, year stated",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "City taken from the posting's statement that employees are expected to carry out their work in Umeå"
+  ],
+  "id": "opp_9623afe479969d11",
+  "fingerprint": "fd28245d33630a22",
+  "content_hash": "sha256:f51edf955271e0fca339398f11e2e62ccdc01624458153da8ed21019afe9501e"
+}

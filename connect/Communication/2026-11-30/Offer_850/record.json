@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "fellowship",
+  "title": {
+    "value": "Jacobs CIFAR Research Fellowship",
+    "evidence_url": "https://cifar.ca/next-generation/jacobs-cifar-research-fellowship/",
+    "evidence_quote": "Jacobs CIFAR Research Fellowship"
+  },
+  "institution": {
+    "name": "Jacobs Foundation and CIFAR",
+    "website": "https://cifar.ca",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://cifar.ca/next-generation/jacobs-cifar-research-fellowship/",
+  "source_url": "https://cifar.ca/next-generation/jacobs-cifar-research-fellowship/",
+  "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+  "location": {
+    "city": null,
+    "country": null,
+    "country_code": null
+  },
+  "employment_type": "fellowship",
+  "work_arrangement": "unspecified",
+  "field": "Childhood development and learning",
+  "seniority": "Early-career researchers",
+  "qualifications": [],
+  "skills": [],
+  "description_short": "The Jacobs Foundation and CIFAR invite applications for the Jacobs CIFAR Research Fellowship, which supports next-generation research on childhood development and learning; the 2027 call opened on November 25, 2026.",
+  "published_at": null,
+  "deadline": {
+    "value": "2027-01-13T12:00:00-05:00",
+    "timezone": "America/Toronto",
+    "evidence_url": "https://cifar.ca/next-generation/jacobs-cifar-research-fellowship/",
+    "evidence_quote": "January 13, 2027: Application deadline, 12 PM Eastern Standard Time (UTC -5)"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "CIFAR fellowship page (seen in search results): \"November 25, 2026: Call for applications opens\" and \"January 13, 2027: Application deadline\"",
+    "Jacobs Foundation page \"2027-29 Call for Applications: Jacobs CIFAR Research Fellowship\" exists",
+    "Deadline 2027-01-13 is after 2026-12-20 (today 2026-11-30)",
+    "Status capped at OPEN_LIKELY: the official page could not be loaded from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment; found by web search and confirmed on the official domain, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are text shown in web-search result excerpts; re-check them word-for-word on the live page before publishing",
+    "Jacobs Foundation programme page describes a usual early-February deadline; the CIFAR page gives January 13, 2027 for this call",
+    "Cohort labelling differs (2027 vs 2027-2029)",
+    "Eligibility and location not verified",
+    "Compensation/funding not recorded: verify on the official page before quoting any amount"
+  ],
+  "discovered_at": "2026-11-30T05:00:00.000Z",
+  "last_verified_at": "2026-11-30T03:02:37.485Z",
+  "id": "opp_56e8dfe2ac63d099",
+  "fingerprint": "c8c59d488e5316fb",
+  "content_hash": "sha256:b942023853c73f5802f79d3eafb1330aae35f6c2f0785b9fab8349136caf7b3a"
+}

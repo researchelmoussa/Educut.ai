@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "discovered_at": "2026-12-12T03:05:33.000Z",
+  "last_verified_at": "2026-12-12T03:06:31.720Z",
+  "opportunity_type": "academic_position",
+  "title": {
+    "value": "Assistant Professor in Political Theory",
+    "evidence_url": "https://www.academictransfer.com/en/jobs/366086/assistant-professor-in-political-theory",
+    "evidence_quote": "Assistant Professor in Political Theory"
+  },
+  "institution": {
+    "name": "University of Amsterdam (UvA), Department of Political Science",
+    "website": "https://www.uva.nl",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://werkenbij.uva.nl/en/vacancies/assistant-professor-in-political-theory-netherlands-15697",
+  "source_url": "https://www.academictransfer.com/en/jobs/366086/assistant-professor-in-political-theory",
+  "location": {
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "country_code": "NL"
+  },
+  "field": "Political theory",
+  "seniority": "Faculty (Assistant Professor, tenure track)",
+  "qualifications": [],
+  "skills": [
+    "Political theory",
+    "Teaching"
+  ],
+  "description_short": "Tenure-track Assistant Professor position in Political Theory at the University of Amsterdam's Department of Political Science (vacancy 15697), combining teaching and research.",
+  "published_at": {
+    "value": "2026-12-03",
+    "evidence_url": "https://www.academictransfer.com/en/jobs/366086/assistant-professor-in-political-theory",
+    "evidence_quote": "Search-result summary, not verbatim page text: Published 3 Dec ’26"
+  },
+  "deadline": {
+    "value": "2027-01-04",
+    "timezone": "Europe/Amsterdam",
+    "evidence_url": "https://werkenbij.uva.nl/en/vacancies/assistant-professor-in-political-theory-netherlands-15697",
+    "evidence_quote": "until January 4, 2027"
+  },
+  "status_evidence": [
+    "AcademicTransfer listing 366086 seen in search results: published 3 December 2026, deadline 4 January 2027; UvA vacancy 15697 states applications via the red button until January 4, 2027",
+    "Posted within the 21-day window (on/after 2026-11-21); deadline after 2027-01-01, year stated",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Qualifications not seen in the search results",
+    "City given as Amsterdam from the employer (University of Amsterdam); the building/campus was not seen",
+    "Exact closing time not seen in the search results",
+    "One evidence quote is a search-result summary, not verbatim text from the official page; verify the date on the live posting"
+  ],
+  "id": "opp_efe97d1d3c218f92",
+  "fingerprint": "a03390ae65d4b4be",
+  "content_hash": "sha256:02e96ba94118bccd93ce09f5812f330ff16b62757393bece8cfae43cc629906a"
+}

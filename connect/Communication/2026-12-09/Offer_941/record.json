@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+  "discovered_at": "2026-12-09T05:45:00.000Z",
+  "last_verified_at": "2026-12-09T03:08:16.076Z",
+  "opportunity_type": "fellowship",
+  "title": {
+    "value": "ISRF Early-Career Fellowship",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTT738/isrf-early-career-fellowship",
+    "evidence_quote": "ISRF Early-Career Fellowship at Independent Social Research Foundation"
+  },
+  "institution": {
+    "name": "Independent Social Research Foundation (ISRF)",
+    "website": null,
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.jobs.ac.uk/job/DTT738/isrf-early-career-fellowship",
+  "source_url": "https://www.jobs.ac.uk/job/DTT738/isrf-early-career-fellowship",
+  "location": {
+    "city": null,
+    "country": null,
+    "country_code": null
+  },
+  "field": "Interdisciplinary social science",
+  "seniority": "Early career (up to 10 years post-PhD)",
+  "qualifications": [
+    "Up to 10 years post-PhD",
+    "Full- or part-time salaried position at a higher education or research institution; independent scholars or individuals not in an academic role may also apply",
+    "European affiliation required; nationality not restricted"
+  ],
+  "skills": [
+    "Interdisciplinary social science research"
+  ],
+  "description_short": "Early-career fellowship from the Independent Social Research Foundation for social science researchers with a European affiliation, buying out teaching and administration time for research; independent scholars may also apply.",
+  "published_at": {
+    "value": "2026-11-30",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTT738/isrf-early-career-fellowship",
+    "evidence_quote": "Placed On: 30th November 2026"
+  },
+  "deadline": {
+    "value": "2027-01-29T17:00:00+00:00",
+    "timezone": "Europe/London",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTT738/isrf-early-career-fellowship",
+    "evidence_quote": "closing date for applications is 5pm GMT on 29th January 2027"
+  },
+  "status_evidence": [
+    "jobs.ac.uk advert DTT738, seen in web-search results: placed on 30 November 2026, closes 5pm GMT on 29 January 2027",
+    "Posted within the 21-day window; deadline after 2026-12-29",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official advert page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "The advert is the employer's own posting on jobs.ac.uk; the employer's own page was not located",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Location not tied to a single city: any European affiliation; city and country left null",
+    "Funder's own website URL not confirmed in the evidence seen"
+  ],
+  "id": "opp_92fcb2345fc5db31",
+  "fingerprint": "a463dddf3ac38e60",
+  "content_hash": "sha256:8d6df0979c9e65ef6cf25fef03b1f4d79d536684091d8e7340c15729ddcfaa71"
+}

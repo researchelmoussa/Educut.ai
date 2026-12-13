@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "pipeline_status": "DISCOVERED",
+  "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+  "discovered_at": "2026-12-12T03:00:52.000Z",
+  "last_verified_at": "2026-12-12T03:06:30.967Z",
+  "opportunity_type": "phd",
+  "title": {
+    "value": "Fully Funded PhD Scholarships (Multiple Disciplines)",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTX090/fully-funded-phd-scholarships-multiple-disciplines",
+    "evidence_quote": "Fully Funded PhD Scholarships (Multiple Disciplines)"
+  },
+  "institution": {
+    "name": "Dublin City University",
+    "website": "https://www.dcu.ie",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.jobs.ac.uk/job/DTX090/fully-funded-phd-scholarships-multiple-disciplines",
+  "source_url": "https://www.jobs.ac.uk/job/DTX090/fully-funded-phd-scholarships-multiple-disciplines",
+  "location": {
+    "city": "Dublin",
+    "country": "Ireland",
+    "country_code": "IE"
+  },
+  "field": "Multiple disciplines",
+  "seniority": "Doctoral",
+  "qualifications": [],
+  "skills": [],
+  "description_short": "Dublin City University invites PhD applications across multiple disciplines. Applicants first email a prospective supervisor with a short research outline and CV; once the supervisor agrees, they apply formally through the DCU Empower webpage.",
+  "published_at": {
+    "value": "2026-12-09",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTX090/fully-funded-phd-scholarships-multiple-disciplines",
+    "evidence_quote": "Placed On: 9th December 2026"
+  },
+  "deadline": {
+    "value": "2027-02-04",
+    "timezone": "Europe/Dublin",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTX090/fully-funded-phd-scholarships-multiple-disciplines",
+    "evidence_quote": "Search-result summary, not verbatim page text: Closes: 4th February 2027"
+  },
+  "status_evidence": [
+    "jobs.ac.uk advert (DTX090) seen in search results: placed 9 December 2026, closing date 4 February 2027, Dublin",
+    "Posted within the 21-day window (on/after 2026-11-21); deadline after 2027-01-01, year stated",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy)"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Compensation, funding, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Eligibility criteria not seen in the search results",
+    "Exact closing time not seen in the search results",
+    "Formal applications go through the DCU Empower webpage, whose URL was not seen; application_url is the jobs.ac.uk advert",
+    "One evidence quote is a search-result summary, not verbatim text from the official page; verify the date on the live posting"
+  ],
+  "id": "opp_8700e0b738dfac5c",
+  "fingerprint": "57d97498381dd93c",
+  "content_hash": "sha256:25b9d4cd68062411aa290cf042cd83258e09d079eb2a43c55ac9d2f12dc61987"
+}
