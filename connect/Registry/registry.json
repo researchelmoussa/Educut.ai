@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-13T03:04:23.837Z",
+  "updated_at": "2026-12-14T03:03:11.709Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -23184,7 +23184,7 @@
       "deadline": "2026-12-12",
       "content_hash": "sha256:c82fb919ca3fd1421fe701103012c8e1676ae34a45e7bbe1ae4a2b5cd9d8f0df",
       "last_verified_at": "2026-10-30T03:20:11.918Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-30T03:20:24.931Z",
       "history": [
         {
@@ -23228,6 +23228,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-14T02:51:21.685Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-12 passed"
         }
       ],
       "offer_number": 325
@@ -35764,7 +35771,7 @@
       "deadline": "2026-12-13T23:59:00+01:00",
       "content_hash": "sha256:4e90a3c3bb01a70fb4fd1d39ed67990d60706dac0a3801968473a33feb4c9a6e",
       "last_verified_at": "2026-11-12T02:55:31.396Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-12T02:55:31.505Z",
       "history": [
         {
@@ -35808,6 +35815,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-14T02:51:21.686Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-13T23:59:00+01:00 passed"
         }
       ],
       "offer_number": 511
@@ -67095,6 +67109,597 @@
           "reason": "application_status=OPEN_LIKELY"
         }
       ]
+    },
+    "opp_a7be194a4e76d769": {
+      "id": "opp_a7be194a4e76d769",
+      "fingerprint": "66166d362d9153db",
+      "title": "Research Associate in Distributed Artificial Intelligence for Assistive Robotics",
+      "institution": "Imperial College London, Department of Electrical and Electronic Engineering",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTV748/research-associate-in-distributed-artificial-intelligence-for-assistive-robotics",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTV748/research-associate-in-distributed-artificial-intelligence-for-assistive-robotics",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-20",
+      "content_hash": "sha256:033438e8f55b8cbf77d42c513edc4d0fa7a193b5fc97b45f8aab4aedf24b1384",
+      "last_verified_at": "2026-12-14T02:57:20.191Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-14T02:57:22.661Z",
+      "history": [
+        {
+          "at": "2026-12-14T02:57:22.661Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-14T02:57:22.661Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-14T03:02:51.437Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-14T03:02:51.438Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-14T03:03:11.088Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-14T03:03:11.088Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 991
+    },
+    "opp_07193088f6163f37": {
+      "id": "opp_07193088f6163f37",
+      "fingerprint": "ae60bb6154c33478",
+      "title": "Assistant researcher within Computational Biology with a focus on Precision Medicine",
+      "institution": "Lund University, Faculty of Medicine",
+      "city": "Lund",
+      "country": "Sweden",
+      "source_url": "https://lu.varbi.com/en/what:job/jobID:994895/type:job/where:4/apply:1",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://lu.varbi.com/en/what:job/jobID:994895/type:job/where:4/apply:1",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-07",
+      "content_hash": "sha256:952222e22f139114839036bbf7f6a841327843a416afd73fd185ca0a421883ce",
+      "last_verified_at": "2026-12-14T02:57:20.302Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-14T02:57:22.829Z",
+      "history": [
+        {
+          "at": "2026-12-14T02:57:22.829Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-14T02:57:22.830Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_0c3e1bead71bebf1": {
+      "id": "opp_0c3e1bead71bebf1",
+      "fingerprint": "a4bd2c9846de1547",
+      "title": "Doctoral students in Music education, Malmö Academy of Music, 2 positions",
+      "institution": "Lund University, Malmö Academy of Music",
+      "city": "Malmö",
+      "country": "Sweden",
+      "source_url": "https://lu.varbi.com/en/what:job/jobID:983083/type:job/where:4/apply:1",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://lu.varbi.com/en/what:job/jobID:983083/type:job/where:4/apply:1",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:5b529cfade07a358010743fe805d3ddf7b800951955a8a567c50b1f99299306c",
+      "last_verified_at": "2026-12-14T02:57:20.405Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-14T02:57:22.992Z",
+      "history": [
+        {
+          "at": "2026-12-14T02:57:22.992Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-14T02:57:22.992Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-14T03:02:51.837Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-14T03:02:51.837Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-14T03:03:11.411Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-14T03:03:11.412Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 992
+    },
+    "opp_8075a167098eb20c": {
+      "id": "opp_8075a167098eb20c",
+      "fingerprint": "5ccabf42d5d7a986",
+      "title": "Post-doctoral position in international law in the Middle East",
+      "institution": "Lund University, Faculty of Law and Centre for Advanced Middle Eastern Studies (CMES)",
+      "city": null,
+      "country": "Sweden",
+      "source_url": "https://lu.varbi.com/en/what:job/jobID:997507/type:job/where:4/apply:1",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://lu.varbi.com/en/what:job/jobID:997507/type:job/where:4/apply:1",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-18",
+      "content_hash": "sha256:a0375dfdd07606436a154f5954db51937a26b4b7aa1064ded98fba233243b107",
+      "last_verified_at": "2026-12-14T02:57:20.526Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-14T02:57:23.142Z",
+      "history": [
+        {
+          "at": "2026-12-14T02:57:23.142Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-14T02:57:23.143Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-14T03:02:50.965Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-14T03:02:50.965Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-14T03:03:10.789Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-14T03:03:10.789Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 990
+    },
+    "opp_76773d2f6f0e8e66": {
+      "id": "opp_76773d2f6f0e8e66",
+      "fingerprint": "2d188fd38da81e08",
+      "title": "Researcher: Photonic integrated circuit design",
+      "institution": "Eindhoven University of Technology (TU/e)",
+      "city": "Eindhoven",
+      "country": "Netherlands",
+      "source_url": "https://tue.varbi.com/en/what:job/jobID:998844/type:job/where:51/apply:1",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://tue.varbi.com/en/what:job/jobID:998844/type:job/where:51/apply:1",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-07",
+      "content_hash": "sha256:223b11fd7f1a9cbe96f86528b5c6404cb2e56e5d78194166c57f44a29f643646",
+      "last_verified_at": "2026-12-14T02:57:20.653Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-14T02:57:23.292Z",
+      "history": [
+        {
+          "at": "2026-12-14T02:57:23.292Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-14T02:57:23.292Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-14T03:02:47.597Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-14T03:02:47.597Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-14T03:03:09.860Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-14T03:03:09.860Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 987
+    },
+    "opp_770421d3659397bf": {
+      "id": "opp_770421d3659397bf",
+      "fingerprint": "98cee1354617409c",
+      "title": "Postdoctoral scholarship (2 years) within Discrete Mathematics",
+      "institution": "Umeå University, Department of Mathematics and Mathematical Statistics",
+      "city": null,
+      "country": "Sweden",
+      "source_url": "https://umustipendie.varbi.com/en/what:job/jobID:997889",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://umustipendie.varbi.com/en/what:job/jobID:997889",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-15",
+      "content_hash": "sha256:8673563946214ba8c5206afaf4842c2eacd20f6a82d829e17b54c03f1d3a58c1",
+      "last_verified_at": "2026-12-14T02:57:20.775Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-14T02:57:23.425Z",
+      "history": [
+        {
+          "at": "2026-12-14T02:57:23.425Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-14T02:57:23.425Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-14T03:02:52.218Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-14T03:02:52.219Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-14T03:03:11.709Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-14T03:03:11.709Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 993
+    },
+    "opp_5cbb4ef9521b12d7": {
+      "id": "opp_5cbb4ef9521b12d7",
+      "fingerprint": "1b7add8480898ce5",
+      "title": "Postdoctor in Halide Solid Electrolytes: Ionic Transport and Interfacial Stability",
+      "institution": "Uppsala University, Department of Chemistry – Ångström Laboratory",
+      "city": null,
+      "country": "Sweden",
+      "source_url": "https://uu.varbi.com/en/what:job/jobID:996735",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://uu.varbi.com/en/what:job/jobID:996735",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:04c4ab94f550a5fc0ba5f62450fbb720d9f165bfbd7aab2870113cad9c46ea5e",
+      "last_verified_at": "2026-12-14T02:57:20.898Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-14T02:57:23.571Z",
+      "history": [
+        {
+          "at": "2026-12-14T02:57:23.571Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-14T02:57:23.572Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-14T03:02:48.352Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-14T03:02:48.352Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-14T03:03:10.491Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-14T03:03:10.492Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 989
+    },
+    "opp_983a14ea9ea44739": {
+      "id": "opp_983a14ea9ea44739",
+      "fingerprint": "aa287e70ffc5f443",
+      "title": "Postdoctoral researcher in Molecular Plant Pathology",
+      "institution": "University of Amsterdam, Swammerdam Institute for Life Sciences",
+      "city": null,
+      "country": "Netherlands",
+      "source_url": "https://werkenbij.uva.nl/en/vacancies/postdoctoral-researcher-in-molecular-plant-pathology-netherlands-15695",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://werkenbij.uva.nl/en/vacancies/postdoctoral-researcher-in-molecular-plant-pathology-netherlands-15695",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-08",
+      "content_hash": "sha256:2bf7e8a670fb6af88304e5d3484a830e7acb887aa89b13e6f0908d20f29b84a1",
+      "last_verified_at": "2026-12-14T02:58:54.799Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-14T02:58:54.950Z",
+      "history": [
+        {
+          "at": "2026-12-14T02:58:54.950Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-14T02:58:54.951Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-14T03:02:48.002Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-14T03:02:48.002Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-14T03:03:10.179Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-14T03:03:10.179Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 988
+    },
+    "opp_5e944b84fa833224": {
+      "id": "opp_5e944b84fa833224",
+      "fingerprint": "cf73155ba50139e9",
+      "title": "PhD Research Fellow in Fluid Mechanics of Droplet Flow",
+      "institution": "University of Oslo, Department of Mathematics",
+      "city": null,
+      "country": "Norway",
+      "source_url": "https://www.jobbnorge.no/en/available-jobs/job/313048/phd-research-fellow-in-fluid-mechanics-of-droplet-flow",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.jobbnorge.no/en/available-jobs/job/313048/phd-research-fellow-in-fluid-mechanics-of-droplet-flow",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-04",
+      "content_hash": "sha256:06ff57e370efb81cb853cd047b4e64273dbb124ea18bb750f5b11fc2cd3d0ab0",
+      "last_verified_at": "2026-12-14T02:58:55.122Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-14T02:58:55.255Z",
+      "history": [
+        {
+          "at": "2026-12-14T02:58:55.255Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-14T02:58:55.255Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-14T03:02:46.680Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-14T03:02:46.680Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-14T03:03:09.243Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-14T03:03:09.243Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 985
+    },
+    "opp_3e2adb9ad18c4f41": {
+      "id": "opp_3e2adb9ad18c4f41",
+      "fingerprint": "9badce0c9307b553",
+      "title": "Doctoral (PhD) student position in human tissue immunology",
+      "institution": "Karolinska Institutet, Department of Medicine, Huddinge",
+      "city": null,
+      "country": "Sweden",
+      "source_url": "https://kidoktorand.varbi.com/en/what:job/jobID:998014/type:job/where:4/apply:1",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://kidoktorand.varbi.com/en/what:job/jobID:998014/type:job/where:4/apply:1",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-05",
+      "content_hash": "sha256:d201454f0075904bb4d73358fad06532a46a502ed098473e4c1efc210c8d9a99",
+      "last_verified_at": "2026-12-14T02:58:55.397Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-14T02:58:55.568Z",
+      "history": [
+        {
+          "at": "2026-12-14T02:58:55.568Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-14T02:58:55.568Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-14T03:02:47.130Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-14T03:02:47.130Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-14T03:03:09.571Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-14T03:03:09.572Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 986
     }
   },
   "seen_urls": {
@@ -68439,7 +69044,17 @@
     "https://lu.varbi.com/en/what:job/jobID:994269/type:job/where:4/apply:1": "opp_3c1be301bd892696",
     "https://jobs.ethz.ch/job/view/JOPG_ethz_VPDNOHsIFq1FFuq20r": "opp_b7216935b1cd1c39",
     "https://jobs.ethz.ch/job/view/JOPG_ethz_q8Od9TRfcXasHnztUF": "opp_0aed6044609e9b16",
-    "https://careers.pageuppeople.com/513/cw/en/job/702301/research-fellow-in-clinical-immunopeptidomics": "opp_80b45f6d3c59a085"
+    "https://careers.pageuppeople.com/513/cw/en/job/702301/research-fellow-in-clinical-immunopeptidomics": "opp_80b45f6d3c59a085",
+    "https://jobs.ac.uk/job/DTV748/research-associate-in-distributed-artificial-intelligence-for-assistive-robotics": "opp_a7be194a4e76d769",
+    "https://lu.varbi.com/en/what:job/jobID:994895/type:job/where:4/apply:1": "opp_07193088f6163f37",
+    "https://lu.varbi.com/en/what:job/jobID:983083/type:job/where:4/apply:1": "opp_0c3e1bead71bebf1",
+    "https://lu.varbi.com/en/what:job/jobID:997507/type:job/where:4/apply:1": "opp_8075a167098eb20c",
+    "https://tue.varbi.com/en/what:job/jobID:998844/type:job/where:51/apply:1": "opp_76773d2f6f0e8e66",
+    "https://umustipendie.varbi.com/en/what:job/jobID:997889": "opp_770421d3659397bf",
+    "https://uu.varbi.com/en/what:job/jobID:996735": "opp_5cbb4ef9521b12d7",
+    "https://werkenbij.uva.nl/en/vacancies/postdoctoral-researcher-in-molecular-plant-pathology-netherlands-15695": "opp_983a14ea9ea44739",
+    "https://jobbnorge.no/en/available-jobs/job/313048/phd-research-fellow-in-fluid-mechanics-of-droplet-flow": "opp_5e944b84fa833224",
+    "https://kidoktorand.varbi.com/en/what:job/jobID:998014/type:job/where:4/apply:1": "opp_3e2adb9ad18c4f41"
   },
-  "last_offer_number": 984
+  "last_offer_number": 993
 }
