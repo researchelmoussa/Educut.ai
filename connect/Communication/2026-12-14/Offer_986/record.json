@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "phd",
+  "title": {
+    "value": "Doctoral (PhD) student position in human tissue immunology",
+    "evidence_url": "https://kidoktorand.varbi.com/en/what:job/jobID:998014/type:job/where:4/apply:1",
+    "evidence_quote": "Doctoral (PhD) student position in human tissue immunology"
+  },
+  "institution": {
+    "name": "Karolinska Institutet, Department of Medicine, Huddinge",
+    "website": "https://ki.se",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://kidoktorand.varbi.com/en/what:job/jobID:998014/type:job/where:4/apply:1",
+  "source_url": "https://kidoktorand.varbi.com/en/what:job/jobID:998014/type:job/where:4/apply:1",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": null,
+    "country": "Sweden",
+    "country_code": "SE"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Immunology; tissue-resident lymphocytes",
+  "seniority": "Doctoral (PhD) student",
+  "qualifications": [
+    "Master's degree, or 240 credits including at least 60 at advanced level, or equivalent knowledge",
+    "Documented basic immunology",
+    "Laboratory experience",
+    "Good English"
+  ],
+  "skills": [
+    "Flow cytometry",
+    "Single-cell RNA sequencing",
+    "Multiplex tissue imaging",
+    "Spatial transcriptomics",
+    "R or Python (desirable)"
+  ],
+  "description_short": "PhD student position in Professor Niklas Björkström's group at Karolinska Institutet's Center for Infectious Medicine, studying human tissue-resident lymphocytes and bile duct immunity using flow cytometry, single-cell RNA sequencing, multiplex imaging and spatial transcriptomics.",
+  "published_at": {
+    "value": "2026-12-08",
+    "evidence_url": "https://kidoktorand.varbi.com/en/what:job/jobID:998014/type:job/where:4/apply:1",
+    "evidence_quote": "Search-result summary, not verbatim page text: Doctoral (PhD) student in human tissue immunology (Karolinska Institutet, Sweden): Published: 08.Dec.2026 · Last application date: 05.Jan.2027"
+  },
+  "deadline": {
+    "value": "2027-01-05",
+    "timezone": "Europe/Stockholm",
+    "evidence_url": "https://kidoktorand.varbi.com/en/what:job/jobID:998014/type:job/where:4/apply:1",
+    "evidence_quote": "Search-result summary, not verbatim page text: The top result is an open PhD position in human tissue immunology at Karolinska Institutet, with an application deadline of 5 January 2027."
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Karolinska Institutet Varbi listing (jobID 998014, ref STÖD 2-5165/2026) seen in search results: Published 08.Dec.2026, last application date 05.Jan.2027; the KI vacancy page lists the same deadline",
+    "Posted within the 21-day window (on/after 2026-11-23); deadline after 2027-01-03 with the year stated",
+    "Status capped at OPEN_LIKELY: the official page could not be fetched from this environment (egress proxy refused the host)"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists were unreachable from this environment (egress proxy refused the hosts); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes for the deadline and publication date are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "City not confirmed: results name the Department of Medicine, Huddinge, and one listing gives Flemingsgatan as location; left null"
+  ],
+  "discovered_at": "2026-12-14T00:00:00Z",
+  "last_verified_at": "2026-12-14T02:58:55.397Z",
+  "id": "opp_3e2adb9ad18c4f41",
+  "fingerprint": "9badce0c9307b553",
+  "content_hash": "sha256:d201454f0075904bb4d73358fad06532a46a502ed098473e4c1efc210c8d9a99"
+}
