@@ -11,20 +11,20 @@
   {
     "rank": 2,
     "latin": "à",
-    "wolofal": "ـُ",
-    "codepoints": "U+0640 U+064F",
+    "wolofal": "ـٗ",
+    "codepoints": "U+0640 U+0657",
     "type": "voyelle",
     "certainty": "moyenne",
-    "note": "marque type damma; glyphe à confirmer"
+    "note": "candidat U+0657 (inverted damma, variante lang=wo de Harmattan)"
   },
   {
     "rank": 3,
     "latin": "ã",
-    "wolofal": "ـ̃",
-    "codepoints": "U+0640 U+0303",
+    "wolofal": "ـٓ",
+    "codepoints": "U+0640 U+0653",
     "type": "voyelle",
     "certainty": "moyenne",
-    "note": "tilde; lettre hors wolof standard (hypothèse)"
+    "note": "tatweel + U+0653 (maddah, forme de tilde); rendu Harmattan"
   },
   {
     "rank": 4,
@@ -38,11 +38,11 @@
   {
     "rank": 5,
     "latin": "c",
-    "wolofal": "ث̌",
-    "codepoints": "U+062B U+030C",
+    "wolofal": "ثٚ",
+    "codepoints": "U+062B U+065A",
     "type": "consonne",
-    "certainty": "moyenne",
-    "note": "ث + caron; variante possible ݗ/چ"
+    "certainty": "haute",
+    "note": "ث + U+065A (small v above); rendu Harmattan identique à l'image"
   },
   {
     "rank": 6,
@@ -56,20 +56,20 @@
   {
     "rank": 7,
     "latin": "e",
-    "wolofal": "ـ",
-    "codepoints": "U+0640",
+    "wolofal": "ـٚ",
+    "codepoints": "U+0640 U+065A",
     "type": "voyelle",
     "certainty": "moyenne",
-    "note": "marque exacte à confirmer (zoom)"
+    "note": "candidat U+065A/U+065B ; à confirmer par zoom"
   },
   {
     "rank": 8,
     "latin": "é",
-    "wolofal": "ـ",
-    "codepoints": "U+0640",
+    "wolofal": "ـٛ",
+    "codepoints": "U+0640 U+065B",
     "type": "voyelle",
     "certainty": "moyenne",
-    "note": "marque exacte à confirmer (zoom)"
+    "note": "candidat U+065A/U+065B ; à confirmer par zoom"
   },
   {
     "rank": 9,
@@ -182,20 +182,20 @@
   {
     "rank": 21,
     "latin": "o",
-    "wolofal": "ـ̌",
-    "codepoints": "U+0640 U+030C",
+    "wolofal": "ـٚ",
+    "codepoints": "U+0640 U+065A",
     "type": "voyelle",
     "certainty": "moyenne",
-    "note": "marque ˇ; ordre o/ó déduit de l'alphabet"
+    "note": "tatweel + U+065A (small v) ; o/ó à départager par zoom"
   },
   {
     "rank": 22,
     "latin": "ó",
-    "wolofal": "ـ̌",
-    "codepoints": "U+0640 U+030C",
+    "wolofal": "ـٛ",
+    "codepoints": "U+0640 U+065B",
     "type": "voyelle",
     "certainty": "moyenne",
-    "note": "marque ˇ; ordre o/ó déduit de l'alphabet"
+    "note": "tatweel + U+065B (inverted small v) ; o/ó à départager par zoom"
   },
   {
     "rank": 23,

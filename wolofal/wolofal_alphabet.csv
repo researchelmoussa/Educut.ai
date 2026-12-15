@@ -1,12 +1,12 @@
 ﻿rank,latin,wolofal,codepoints,type,certainty,note
 1,a,ـَ,U+0640 U+064E,voyelle,haute,tiret + fatha
-2,à,ـُ,U+0640 U+064F,voyelle,moyenne,marque type damma; glyphe à confirmer
-3,ã,ـ̃,U+0640 U+0303,voyelle,moyenne,tilde; lettre hors wolof standard (hypothèse)
+2,à,ـٗ,U+0640 U+0657,voyelle,moyenne,"candidat U+0657 (inverted damma, variante lang=wo de Harmattan)"
+3,ã,ـٓ,U+0640 U+0653,voyelle,moyenne,"tatweel + U+0653 (maddah, forme de tilde); rendu Harmattan"
 4,b,ب,U+0628,consonne,haute,
-5,c,ث̌,U+062B U+030C,consonne,moyenne,ث + caron; variante possible ݗ/چ
+5,c,ثٚ,U+062B U+065A,consonne,haute,ث + U+065A (small v above); rendu Harmattan identique à l'image
 6,d,د,U+062F,consonne,haute,
-7,e,ـ,U+0640,voyelle,moyenne,marque exacte à confirmer (zoom)
-8,é,ـ,U+0640,voyelle,moyenne,marque exacte à confirmer (zoom)
+7,e,ـٚ,U+0640 U+065A,voyelle,moyenne,candidat U+065A/U+065B ; à confirmer par zoom
+8,é,ـٛ,U+0640 U+065B,voyelle,moyenne,candidat U+065A/U+065B ; à confirmer par zoom
 9,ë,ـّ,U+0640 U+0651,voyelle,moyenne,marque type shadda; à confirmer
 10,f,ف,U+0641,consonne,haute,
 11,g,گ,U+06AF,consonne,haute,
@@ -19,8 +19,8 @@
 18,n,ن,U+0646,consonne,haute,
 19,ñ,ڽ,U+06BD,consonne,moyenne,variante possible ݧ U+0767
 20,ŋ,ڠ,U+06A0,consonne,moyenne,ع modifié; variante possible ڭ U+06AD
-21,o,ـ̌,U+0640 U+030C,voyelle,moyenne,marque ˇ; ordre o/ó déduit de l'alphabet
-22,ó,ـ̌,U+0640 U+030C,voyelle,moyenne,marque ˇ; ordre o/ó déduit de l'alphabet
+21,o,ـٚ,U+0640 U+065A,voyelle,moyenne,tatweel + U+065A (small v) ; o/ó à départager par zoom
+22,ó,ـٛ,U+0640 U+065B,voyelle,moyenne,tatweel + U+065B (inverted small v) ; o/ó à départager par zoom
 23,p,پ,U+067E,consonne,haute,
 24,q,ق,U+0642,consonne,haute,variante possible ڨ U+06A8
 25,r,ر,U+0631,consonne,haute,
