@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T03:03:11.709Z",
+  "updated_at": "2026-12-15T03:13:56.259Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -3666,7 +3666,7 @@
       "deadline": "2026-12-14T12:00:00+01:00",
       "content_hash": "sha256:adbe4895b182e87973c4fe2b7babc8429926d91c763a215be1d1805504754917",
       "last_verified_at": "2026-10-16T02:01:52.483Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-16T02:01:52.656Z",
       "history": [
         {
@@ -3710,6 +3710,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-15T02:51:05.181Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-14T12:00:00+01:00 passed"
         }
       ],
       "offer_number": 42
@@ -5694,7 +5701,7 @@
       "deadline": "2026-12-13",
       "content_hash": "sha256:1d4c999dd1d84bf9c76c4c9738487a241ef14a7a79a09752bc61dcf915e2b272",
       "last_verified_at": "2026-10-17T01:57:25.373Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-17T01:57:25.555Z",
       "history": [
         {
@@ -5738,6 +5745,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-15T02:51:05.181Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-13 passed"
         }
       ],
       "offer_number": 58
@@ -9618,7 +9632,7 @@
       "deadline": "2026-12-14T23:59:00+00:00",
       "content_hash": "sha256:bad28cfc7e03fad6b47d3469b5eba70d242198fb812d7551433fb41e89ba5797",
       "last_verified_at": "2026-10-21T01:59:19.596Z",
-      "pipeline_status": "NEEDS_REVIEW",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-21T01:59:28.956Z",
       "history": [
         {
@@ -9634,6 +9648,13 @@
           "to": "NEEDS_REVIEW",
           "actor": "opportunity-scout",
           "reason": "application_status=NEEDS_REVIEW"
+        },
+        {
+          "at": "2026-12-15T02:51:05.181Z",
+          "from": "NEEDS_REVIEW",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-14T23:59:00+00:00 passed"
         }
       ]
     },
@@ -37996,7 +38017,7 @@
       "deadline": "2026-12-13",
       "content_hash": "sha256:1a504e549be1cd2aacd6382487967bec65d277a59bfa5b533eba7ebcd0660a01",
       "last_verified_at": "2026-11-13T03:03:03.220Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-13T03:03:10.629Z",
       "history": [
         {
@@ -38040,6 +38061,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-15T02:51:05.182Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-13 passed"
         }
       ],
       "offer_number": 521
@@ -38244,7 +38272,7 @@
       "deadline": "2026-12-13",
       "content_hash": "sha256:2a83106e8a0475f816b29ba5d2a27bb62d57504591a3409e811fa9c0e89f0c4d",
       "last_verified_at": "2026-11-14T02:58:53.427Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-14T02:58:57.755Z",
       "history": [
         {
@@ -38288,6 +38316,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-15T02:51:05.182Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-13 passed"
         }
       ],
       "offer_number": 542
@@ -51224,7 +51259,7 @@
       "deadline": "2026-12-14T23:59:59",
       "content_hash": "sha256:001264229facfe55e27d0b91c38bddebeaabb460cb458ff97ae507eb44a70196",
       "last_verified_at": "2026-11-22T03:02:57.950Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-22T03:02:58.257Z",
       "history": [
         {
@@ -51268,6 +51303,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-15T02:51:05.182Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-14T23:59:59 passed"
         }
       ],
       "offer_number": 734
@@ -67700,6 +67742,750 @@
         }
       ],
       "offer_number": 986
+    },
+    "opp_a7602b7374754889": {
+      "id": "opp_a7602b7374754889",
+      "fingerprint": "23a06f590e799cdc",
+      "title": "PhD Positions in Astronomy and Astrophysics",
+      "institution": "University of Amsterdam (UvA), Anton Pannekoek Institute for Astronomy",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/nl/jobs/366347/phd-positions-in-astronomy-and-astrophysics/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.academictransfer.com/nl/jobs/366347/phd-positions-in-astronomy-and-astrophysics/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-25",
+      "content_hash": "sha256:e89030a962d1b34cf179f113182f52e125b54368f8316546da0733d7eb9a1338",
+      "last_verified_at": "2026-12-15T03:04:21.367Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-15T02:57:59.924Z",
+      "history": [
+        {
+          "at": "2026-12-15T02:57:59.924Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-15T02:57:59.924Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-15T03:12:36.004Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-15T03:12:36.005Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-15T03:13:55.163Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-15T03:13:55.164Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1001
+    },
+    "opp_bbb0da1afca0313e": {
+      "id": "opp_bbb0da1afca0313e",
+      "fingerprint": "4682eb70fb40252a",
+      "title": "Postdoc | Scientist in Radioimmunotherapy",
+      "institution": "Radboud University Medical Center (Radboudumc)",
+      "city": "Nijmegen",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/en/jobs/366300/postdoc-scientist-in-radioimmunotherapy",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366300/postdoc-scientist-in-radioimmunotherapy",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-14",
+      "content_hash": "sha256:36014634127031ae75348c7d7cdddc62b93942d3283b61fe20bad22696b81d2d",
+      "last_verified_at": "2026-12-15T02:57:57.171Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-15T02:58:00.059Z",
+      "history": [
+        {
+          "at": "2026-12-15T02:58:00.059Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-15T02:58:00.060Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-15T03:12:13.446Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-15T03:12:13.446Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-15T03:13:53.150Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-15T03:13:53.151Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 994
+    },
+    "opp_1f860ae97ec1a84c": {
+      "id": "opp_1f860ae97ec1a84c",
+      "fingerprint": "24de99afd96a12ff",
+      "title": "Full-time Faculty Position in Department of History",
+      "institution": "Koç University, Department of History",
+      "city": "Istanbul",
+      "country": "Turkey",
+      "source_url": "https://academicjobsonline.org/ajo/jobs/33626",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://academicjobsonline.org/ajo/jobs/33626",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-22",
+      "content_hash": "sha256:42bd2adcc040ed04e7b201d558b4849ad9e47558d49601df02b03acb7797a7c5",
+      "last_verified_at": "2026-12-15T02:59:02.757Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-15T02:59:02.872Z",
+      "history": [
+        {
+          "at": "2026-12-15T02:59:02.872Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-15T02:59:02.872Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-15T03:12:35.459Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-15T03:12:35.459Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-15T03:13:54.587Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-15T03:13:54.587Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 999
+    },
+    "opp_b6d23b09ca01dc6f": {
+      "id": "opp_b6d23b09ca01dc6f",
+      "fingerprint": "b3fd0296e2575297",
+      "title": "Chair and Professor/Associate Professor",
+      "institution": "University of Victoria, Faculty of Engineering and Computer Science, Department of Electrical and Computer Engineering",
+      "city": "Victoria",
+      "country": "Canada",
+      "source_url": "https://academicjobsonline.org/ajo/jobs/33678",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://academicjobsonline.org/ajo/jobs/33678",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-08",
+      "content_hash": "sha256:28f8a1acfab53a4056c57e6f6efbb3242be5c0b126b57b5dd4f2138d6a185841",
+      "last_verified_at": "2026-12-15T02:59:02.989Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-15T02:59:03.100Z",
+      "history": [
+        {
+          "at": "2026-12-15T02:59:03.100Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-15T02:59:03.100Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-15T03:12:36.561Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-15T03:12:36.561Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-15T03:13:55.704Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-15T03:13:55.704Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1003
+    },
+    "opp_19b754a52609eef0": {
+      "id": "opp_19b754a52609eef0",
+      "fingerprint": "2a4ad59a3f75b1b4",
+      "title": "Doctoral Position in Housing, Urban Politics, and Public Policy",
+      "institution": "ETH Zurich, Spatial Development and Urban Policy (SPUR)",
+      "city": "Zurich",
+      "country": "Switzerland",
+      "source_url": "https://jobs.ethz.ch/job/view/JOPG_ethz_Fon7y2IpiBPwym1FZ4",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://jobs.ethz.ch/job/view/JOPG_ethz_Fon7y2IpiBPwym1FZ4",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-18",
+      "content_hash": "sha256:15b13f8f1c87aef8d9fd1ba31d29c9d7581056ff1756b71a9c95ca4cd112559b",
+      "last_verified_at": "2026-12-15T03:00:02.648Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-15T03:00:02.755Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:00:02.755Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-15T03:00:02.755Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-15T03:12:14.077Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-15T03:12:14.077Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-15T03:13:53.715Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-15T03:13:53.715Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 996
+    },
+    "opp_8fb488ce6dd5cda7": {
+      "id": "opp_8fb488ce6dd5cda7",
+      "fingerprint": "5f1c0651be5c9486",
+      "title": "Two Doctoral Positions in Social Studies of Architecture",
+      "institution": "ETH Zurich, Chair of Society and Design, Institute for Landscape and Urban Studies (LUS), D-ARCH",
+      "city": "Zurich",
+      "country": "Switzerland",
+      "source_url": "https://jobs.ethz.ch/job/view/JOPG_ethz_jPEWR2lrLunMkNijIC",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://jobs.ethz.ch/job/view/JOPG_ethz_jPEWR2lrLunMkNijIC",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-18",
+      "content_hash": "sha256:4d6f0eb32cf7c20b4a7b4fb2302bfbc2fa13e2e074e7532af3a1d1738c5f0078",
+      "last_verified_at": "2026-12-15T03:00:38.442Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-15T03:00:38.548Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:00:38.548Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-15T03:00:38.548Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-15T03:12:14.369Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-15T03:12:14.369Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-15T03:13:54.006Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-15T03:13:54.006Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 997
+    },
+    "opp_909961058ca184b1": {
+      "id": "opp_909961058ca184b1",
+      "fingerprint": "2608e68a17ecd0cf",
+      "title": "Tenure Track Assistant Professor Physics of Nanodevices",
+      "institution": "University of Groningen, Zernike Institute for Advanced Materials",
+      "city": "Groningen",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/en/jobs/366284/tenure-track-assistant-professor-physics-of-nanodevices/",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366284/tenure-track-assistant-professor-physics-of-nanodevices/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-30",
+      "content_hash": "sha256:669a06d653175104ad838826e14a76693c0f3f9177f921256801c43f7a7da418",
+      "last_verified_at": "2026-12-15T03:02:25.402Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-15T03:02:25.504Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:02:25.504Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-15T03:02:25.504Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-15T03:12:36.274Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-15T03:12:36.274Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-15T03:13:55.434Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-15T03:13:55.434Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1002
+    },
+    "opp_98804abb4602f64f": {
+      "id": "opp_98804abb4602f64f",
+      "fingerprint": "2a60b0a49a4fc12e",
+      "title": "PhD on Fungal transformation of oilseed press cakes into consumer foods",
+      "institution": "Wageningen University & Research, Food Microbiology",
+      "city": "Wageningen",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/nl/jobs/366335/phd-on-fungal-transformation-of-oilseed-press-cakes-into-consumer-foods",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.wur.nl/en/vacancy/phd-fungal-transformation-oilseed-press-cakes-consumer-foods",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-18",
+      "content_hash": "sha256:396d919b8c575ddaf69f6156c9aa89912928c2803c6b848f45ce503b8424ec72",
+      "last_verified_at": "2026-12-15T03:02:25.621Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-15T03:02:25.730Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:02:25.730Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-15T03:02:25.730Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-15T03:12:14.651Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-15T03:12:14.651Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-15T03:13:54.291Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-15T03:13:54.291Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 998
+    },
+    "opp_d6028fba2a93028f": {
+      "id": "opp_d6028fba2a93028f",
+      "fingerprint": "dc7d2cc8a80aada9",
+      "title": "Postdoctoral position in low power neural computation integrated circuits",
+      "institution": "University of Oslo, Department of Informatics, Nanoelectronics Group",
+      "city": "Oslo",
+      "country": "Norway",
+      "source_url": "https://www.jobbnorge.no/en/available-jobs/job/313248/postdoctoral-position-in-low-power-neural-computation-integrated-circuits",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://www.jobbnorge.no/en/available-jobs/job/313248/postdoctoral-position-in-low-power-neural-computation-integrated-circuits",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-15",
+      "content_hash": "sha256:b6c7fc12f9fbd699ad4a15e8e38ce8cd8bd08ba5a73a2ff898184d03655798ff",
+      "last_verified_at": "2026-12-15T03:04:21.139Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-15T03:03:53.385Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:03:53.385Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-15T03:03:53.385Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-15T03:13:08.803Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-15T03:13:08.803Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-15T03:13:55.980Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-15T03:13:55.980Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1004
+    },
+    "opp_7f9c7395ab3947a4": {
+      "id": "opp_7f9c7395ab3947a4",
+      "fingerprint": "312dcb77dd2ca883",
+      "title": "Assistant Professor, Marketing",
+      "institution": "Aalto University School of Business, Department of Marketing",
+      "city": "Espoo",
+      "country": "Finland",
+      "source_url": "https://euraxess.ec.europa.eu/jobs/486435",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://euraxess.ec.europa.eu/jobs/486435",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-28",
+      "content_hash": "sha256:dd791a26eac94a81591a04750885440b7805ad4f8d891fad85a37e316aab6d85",
+      "last_verified_at": "2026-12-15T03:05:47.700Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-15T03:05:47.807Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:05:47.807Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-15T03:05:47.807Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-15T03:13:09.054Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-15T03:13:09.054Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-15T03:13:56.258Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-15T03:13:56.259Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1005
+    },
+    "opp_3b103ffa6293eb6e": {
+      "id": "opp_3b103ffa6293eb6e",
+      "fingerprint": "3468405c2eec013c",
+      "title": "Full-time academic position in political actors and behaviours - Faculty of philosophy and social sciences",
+      "institution": "Université libre de Bruxelles (ULB), Faculty of Philosophy and Social Sciences",
+      "city": null,
+      "country": "Belgium",
+      "source_url": "https://euraxess.ec.europa.eu/jobs/483121",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://euraxess.ec.europa.eu/jobs/483121",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-25",
+      "content_hash": "sha256:396486ec0658351fd09c425973ba2f2635637e40a583103bcb22aeb7f3a14ecd",
+      "last_verified_at": "2026-12-15T03:06:32.037Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-15T03:06:32.152Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:06:32.152Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-15T03:06:32.153Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-15T03:12:35.734Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-15T03:12:35.734Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-15T03:13:54.879Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-15T03:13:54.880Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1000
+    },
+    "opp_ec2d9fe433d2194b": {
+      "id": "opp_ec2d9fe433d2194b",
+      "fingerprint": "014460ed973574b1",
+      "title": "Postdoctoral Fellow, Digital Services, Library",
+      "institution": "Carnegie Mellon University in Qatar, Library",
+      "city": "Doha",
+      "country": "Qatar",
+      "source_url": "https://apply.interfolio.com/198124",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://apply.interfolio.com/198124",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-17",
+      "content_hash": "sha256:2b95a0ba820dcee0955e9ceccb553903c61b984b5a099896ca294b6c919cbb65",
+      "last_verified_at": "2026-12-15T03:07:01.223Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-15T03:07:01.336Z",
+      "history": [
+        {
+          "at": "2026-12-15T03:07:01.336Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-15T03:07:01.336Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-15T03:12:13.754Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-15T03:12:13.754Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-15T03:13:53.446Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-15T03:13:53.446Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 995
     }
   },
   "seen_urls": {
@@ -69054,7 +69840,20 @@
     "https://uu.varbi.com/en/what:job/jobID:996735": "opp_5cbb4ef9521b12d7",
     "https://werkenbij.uva.nl/en/vacancies/postdoctoral-researcher-in-molecular-plant-pathology-netherlands-15695": "opp_983a14ea9ea44739",
     "https://jobbnorge.no/en/available-jobs/job/313048/phd-research-fellow-in-fluid-mechanics-of-droplet-flow": "opp_5e944b84fa833224",
-    "https://kidoktorand.varbi.com/en/what:job/jobID:998014/type:job/where:4/apply:1": "opp_3e2adb9ad18c4f41"
+    "https://kidoktorand.varbi.com/en/what:job/jobID:998014/type:job/where:4/apply:1": "opp_3e2adb9ad18c4f41",
+    "https://academictransfer.com/nl/jobs/366347/phd-positions-in-astronomy-and-astrophysics": "opp_a7602b7374754889",
+    "https://academictransfer.com/en/jobs/366300/postdoc-scientist-in-radioimmunotherapy": "opp_bbb0da1afca0313e",
+    "https://academicjobsonline.org/ajo/jobs/33626": "opp_1f860ae97ec1a84c",
+    "https://academicjobsonline.org/ajo/jobs/33678": "opp_b6d23b09ca01dc6f",
+    "https://jobs.ethz.ch/job/view/JOPG_ethz_Fon7y2IpiBPwym1FZ4": "opp_19b754a52609eef0",
+    "https://jobs.ethz.ch/job/view/JOPG_ethz_jPEWR2lrLunMkNijIC": "opp_8fb488ce6dd5cda7",
+    "https://academictransfer.com/en/jobs/366284/tenure-track-assistant-professor-physics-of-nanodevices": "opp_909961058ca184b1",
+    "https://academictransfer.com/nl/jobs/366335/phd-on-fungal-transformation-of-oilseed-press-cakes-into-consumer-foods": "opp_98804abb4602f64f",
+    "https://wur.nl/en/vacancy/phd-fungal-transformation-oilseed-press-cakes-consumer-foods": "opp_98804abb4602f64f",
+    "https://jobbnorge.no/en/available-jobs/job/313248/postdoctoral-position-in-low-power-neural-computation-integrated-circuits": "opp_d6028fba2a93028f",
+    "https://euraxess.ec.europa.eu/jobs/486435": "opp_7f9c7395ab3947a4",
+    "https://euraxess.ec.europa.eu/jobs/483121": "opp_3b103ffa6293eb6e",
+    "https://apply.interfolio.com/198124": "opp_ec2d9fe433d2194b"
   },
-  "last_offer_number": 993
+  "last_offer_number": 1005
 }
