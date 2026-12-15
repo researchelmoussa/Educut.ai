@@ -40,3 +40,11 @@ refaire la photo/le scan.
 - ≥ 300 dpi (un mot ≈ 100 px de haut), page à plat, sans compression forte
 - lumière uniforme, sans ombre ni reflet ; cadrage droit
 - un fichier par page ; au besoin un gros plan par demi‑ligne
+
+## latin_to_wolofal.py — wolof latin → wolofal
+```bash
+python wolofal/pipeline/latin_to_wolofal.py texte.txt          # écrit le wolofal (Unicode) sur la sortie standard
+```
+Applique les règles du PDF « Orthographe Wolofal » (G. Currah, 2015) : lettres DPLN, voyelles, longues,
+géminées (chadda), prénasales (mb mp nc nd ng nj nk nq nt), sukun, voyelles initiales sur alif, emprunts arabes.
+Testé sur ~60 exemples du PDF (baax, caabi, màgg, sant, mbaar, njool, Yàlla…).
