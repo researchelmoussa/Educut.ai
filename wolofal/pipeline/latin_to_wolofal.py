@@ -61,7 +61,7 @@ def convert_word(word):
     if r:
         v, lg, i = r
         if lg and v in 'aà' and key[0] == 'a' and key[1:2] == 'a':
-            out.append(ALIF)                        # « aa » initial = alif seul
+            out.append('\u0622')                   # « aa » initial = alif madda (آ), cf. PDF : aada = آدَ
         else:
             out.append(ALIF + VOW[v]); 
             if lg: out.append(LONG[v])
