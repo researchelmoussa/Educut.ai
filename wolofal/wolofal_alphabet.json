@@ -6,16 +6,16 @@
     "codepoints": "U+0640 U+064E",
     "type": "voyelle",
     "certainty": "haute",
-    "note": "tiret + fatha"
+    "note": "DPLN/Currah 2015: fatha U+064E"
   },
   {
     "rank": 2,
     "latin": "à",
-    "wolofal": "ـٗ",
-    "codepoints": "U+0640 U+0657",
+    "wolofal": "ـٚ",
+    "codepoints": "U+0640 U+065A",
     "type": "voyelle",
-    "certainty": "moyenne",
-    "note": "candidat U+0657 (inverted damma, variante lang=wo de Harmattan)"
+    "certainty": "haute",
+    "note": "DPLN/Currah 2015: small v above U+065A"
   },
   {
     "rank": 3,
@@ -23,8 +23,8 @@
     "wolofal": "ـٓ",
     "codepoints": "U+0640 U+0653",
     "type": "voyelle",
-    "certainty": "moyenne",
-    "note": "tatweel + U+0653 (maddah, forme de tilde); rendu Harmattan"
+    "certainty": "basse",
+    "note": "absente de l'orthographe DPLN (30 lettres) ; case 31 de l'image non identifiée"
   },
   {
     "rank": 4,
@@ -38,11 +38,11 @@
   {
     "rank": 5,
     "latin": "c",
-    "wolofal": "ثٚ",
-    "codepoints": "U+062B U+065A",
+    "wolofal": "ݖ",
+    "codepoints": "U+0756",
     "type": "consonne",
     "certainty": "haute",
-    "note": "ث + U+065A (small v above); rendu Harmattan identique à l'image"
+    "note": "DPLN/Currah 2015: BEH WITH SMALL V (Cheh) U+0756 — corrige ث+U+065A"
   },
   {
     "rank": 6,
@@ -56,29 +56,29 @@
   {
     "rank": 7,
     "latin": "e",
-    "wolofal": "ـٚ",
-    "codepoints": "U+0640 U+065A",
+    "wolofal": "ـٕ",
+    "codepoints": "U+0640 U+0655",
     "type": "voyelle",
-    "certainty": "moyenne",
-    "note": "candidat U+065A/U+065B ; à confirmer par zoom"
+    "certainty": "haute",
+    "note": "DPLN/Currah 2015: hamza below U+0655"
   },
   {
     "rank": 8,
     "latin": "é",
-    "wolofal": "ـٛ",
-    "codepoints": "U+0640 U+065B",
+    "wolofal": "ـٖ",
+    "codepoints": "U+0640 U+0656",
     "type": "voyelle",
-    "certainty": "moyenne",
-    "note": "candidat U+065A/U+065B ; à confirmer par zoom"
+    "certainty": "haute",
+    "note": "DPLN/Currah 2015: subscript alef U+0656"
   },
   {
     "rank": 9,
     "latin": "ë",
-    "wolofal": "ـّ",
-    "codepoints": "U+0640 U+0651",
+    "wolofal": "ـٞ",
+    "codepoints": "U+0640 U+065E",
     "type": "voyelle",
-    "certainty": "moyenne",
-    "note": "marque type shadda; à confirmer"
+    "certainty": "haute",
+    "note": "DPLN/Currah 2015: fatha with two dots U+065E"
   },
   {
     "rank": 10,
@@ -96,16 +96,16 @@
     "codepoints": "U+06AF",
     "type": "consonne",
     "certainty": "haute",
-    "note": ""
+    "note": "DPLN/Currah 2015: gaf U+06AF"
   },
   {
     "rank": 12,
     "latin": "h",
-    "wolofal": "ح",
-    "codepoints": "U+062D",
+    "wolofal": "ھ",
+    "codepoints": "U+06BE",
     "type": "consonne",
-    "certainty": "moyenne",
-    "note": ""
+    "certainty": "haute",
+    "note": "DPLN/Currah 2015: heh doachashmee U+06BE"
   },
   {
     "rank": 13,
@@ -114,7 +114,7 @@
     "codepoints": "U+0640 U+0650",
     "type": "voyelle",
     "certainty": "haute",
-    "note": "tiret + kasra"
+    "note": "DPLN/Currah 2015: kasra U+0650"
   },
   {
     "rank": 14,
@@ -132,7 +132,7 @@
     "codepoints": "U+06A9",
     "type": "consonne",
     "certainty": "haute",
-    "note": "kaf persan"
+    "note": "DPLN/Currah 2015: kaf; le PDF cite U+0643 mais montre le glyphe ک (keheh U+06A9)"
   },
   {
     "rank": 16,
@@ -164,47 +164,47 @@
   {
     "rank": 19,
     "latin": "ñ",
-    "wolofal": "ڽ",
-    "codepoints": "U+06BD",
+    "wolofal": "ݧ",
+    "codepoints": "U+0767",
     "type": "consonne",
-    "certainty": "moyenne",
-    "note": "variante possible ݧ U+0767"
+    "certainty": "haute",
+    "note": "DPLN/Currah 2015: NOON WITH TWO DOTS BELOW U+0767 — corrige U+06BD"
   },
   {
     "rank": 20,
     "latin": "ŋ",
-    "wolofal": "ڠ",
-    "codepoints": "U+06A0",
+    "wolofal": "ݝ",
+    "codepoints": "U+075D",
     "type": "consonne",
-    "certainty": "moyenne",
-    "note": "ع modifié; variante possible ڭ U+06AD"
+    "certainty": "haute",
+    "note": "DPLN/Currah 2015: AIN WITH TWO DOTS ABOVE U+075D — corrige U+06A0"
   },
   {
     "rank": 21,
     "latin": "o",
-    "wolofal": "ـٚ",
-    "codepoints": "U+0640 U+065A",
+    "wolofal": "ـٔ",
+    "codepoints": "U+0640 U+0654",
     "type": "voyelle",
-    "certainty": "moyenne",
-    "note": "tatweel + U+065A (small v) ; o/ó à départager par zoom"
+    "certainty": "haute",
+    "note": "DPLN/Currah 2015: hamza above U+0654"
   },
   {
     "rank": 22,
     "latin": "ó",
-    "wolofal": "ـٛ",
-    "codepoints": "U+0640 U+065B",
+    "wolofal": "ـٗ",
+    "codepoints": "U+0640 U+0657",
     "type": "voyelle",
-    "certainty": "moyenne",
-    "note": "tatweel + U+065B (inverted small v) ; o/ó à départager par zoom"
+    "certainty": "haute",
+    "note": "DPLN/Currah 2015: inverted damma U+0657"
   },
   {
     "rank": 23,
     "latin": "p",
-    "wolofal": "پ",
-    "codepoints": "U+067E",
+    "wolofal": "ݒ",
+    "codepoints": "U+0752",
     "type": "consonne",
     "certainty": "haute",
-    "note": ""
+    "note": "DPLN/Currah 2015: BEH WITH THREE DOTS UPWARDS BELOW U+0752 (پ U+067E accepté)"
   },
   {
     "rank": 24,
@@ -249,7 +249,7 @@
     "codepoints": "U+0640 U+064F",
     "type": "voyelle",
     "certainty": "haute",
-    "note": "tiret + damma"
+    "note": "DPLN/Currah 2015: damma U+064F"
   },
   {
     "rank": 29,
