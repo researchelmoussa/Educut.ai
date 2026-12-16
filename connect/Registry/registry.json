@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-15T03:13:56.259Z",
+  "updated_at": "2026-12-16T03:06:05.401Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -6515,7 +6515,7 @@
       "deadline": "2026-12-15T23:59:00+00:00",
       "content_hash": "sha256:6e87a2a69c89fdf932db42fbf83a65345db9c5ec181c487bdb8c76ec35737d60",
       "last_verified_at": "2026-10-18T01:54:38.683Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-18T01:54:43.504Z",
       "history": [
         {
@@ -6559,6 +6559,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-16T02:50:29.120Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-15T23:59:00+00:00 passed"
         }
       ],
       "offer_number": 70
@@ -7294,7 +7301,7 @@
       "deadline": "2026-12-15T17:00:00+04:00",
       "content_hash": "sha256:9c08a67f8af086330bcbbfe2737f3236b33df34fa0593a9b142c3d7751ada09d",
       "last_verified_at": "2026-10-19T01:59:17.941Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-19T01:59:26.073Z",
       "history": [
         {
@@ -7338,6 +7345,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-16T02:50:29.120Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-15T17:00:00+04:00 passed"
         }
       ],
       "offer_number": 82
@@ -9734,7 +9748,7 @@
       "deadline": "2026-12-15T14:00:00+01:00",
       "content_hash": "sha256:85c17adf7a7c9d18b7ac01f66adc485f85d0259d33f45e2711ae649b862b4afa",
       "last_verified_at": "2026-10-21T01:59:20.108Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-21T01:59:29.402Z",
       "history": [
         {
@@ -9778,6 +9792,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-16T02:50:29.121Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-15T14:00:00+01:00 passed"
         }
       ],
       "offer_number": 118
@@ -10367,7 +10388,7 @@
       "deadline": "2026-12-15T17:00:00+04:00",
       "content_hash": "sha256:943333beacd19f34f98f4f60d8f259bd5086d166b875df6f54ac72f07e5e333c",
       "last_verified_at": "2026-10-21T01:59:22.104Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-21T01:59:31.525Z",
       "history": [
         {
@@ -10411,6 +10432,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-16T02:50:29.121Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-15T17:00:00+04:00 passed"
         }
       ],
       "offer_number": 127
@@ -20868,7 +20896,7 @@
       "deadline": "2026-12-15T17:00:00+04:00",
       "content_hash": "sha256:1c927005c5da3507f5d13458251501b7e9b64272f77c00798ef69cef828cf1df",
       "last_verified_at": "2026-10-28T03:05:59.320Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-28T03:05:59.453Z",
       "history": [
         {
@@ -20912,6 +20940,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-16T02:50:29.121Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-15T17:00:00+04:00 passed"
         }
       ],
       "offer_number": 289
@@ -21971,7 +22006,7 @@
       "deadline": "2026-12-15T17:00:00+04:00",
       "content_hash": "sha256:ef601745657a6a9c2ec65e8f37bfe5c2a318d74b43bdcd344fd103fc99562ab4",
       "last_verified_at": "2026-10-29T03:18:41.359Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-29T03:18:49.336Z",
       "history": [
         {
@@ -22015,6 +22050,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-16T02:50:29.121Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-15T17:00:00+04:00 passed"
         }
       ],
       "offer_number": 306
@@ -22364,7 +22406,7 @@
       "deadline": "2026-12-15T17:00:00+04:00",
       "content_hash": "sha256:8882ab7b7be8f8d3e4549da5078644c0e184727a6fb682331e6a04a920667459",
       "last_verified_at": "2026-10-30T03:20:11.298Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-30T03:20:23.022Z",
       "history": [
         {
@@ -22408,6 +22450,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-16T02:50:29.121Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-15T17:00:00+04:00 passed"
         }
       ],
       "offer_number": 312
@@ -27787,7 +27836,7 @@
       "deadline": "2026-12-15T17:00:00-05:00",
       "content_hash": "sha256:dc0dc1f2efea2a3582c9e4ab1ce43bba7ba5ea3873d8e0f6b200b6c4ad17b023",
       "last_verified_at": "2026-11-02T03:15:42.096Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-02T03:15:56.006Z",
       "history": [
         {
@@ -27831,6 +27880,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-16T02:50:29.121Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-15T17:00:00-05:00 passed"
         }
       ],
       "offer_number": 396
@@ -30150,7 +30206,7 @@
       "deadline": "2026-12-14",
       "content_hash": "sha256:9dd74430105e26e8aa1f8c960efdaeb6abef250fa8ff924cb68651e54865107f",
       "last_verified_at": "2026-11-05T03:04:14.231Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-05T03:04:14.373Z",
       "history": [
         {
@@ -30194,6 +30250,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-16T02:50:29.121Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-14 passed"
         }
       ],
       "offer_number": 432
@@ -32521,7 +32584,7 @@
       "deadline": "2026-12-15T12:00:00+01:00",
       "content_hash": "sha256:cc9217a0efd831972d020bba72bfb8b3ce4871b57b5c410e845ee2b015f5771d",
       "last_verified_at": "2026-11-09T02:53:12.067Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-09T02:53:12.212Z",
       "history": [
         {
@@ -32565,6 +32628,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-16T02:50:29.121Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-15T12:00:00+01:00 passed"
         }
       ],
       "offer_number": 467
@@ -37256,7 +37326,7 @@
       "deadline": "2026-12-15T17:00:00+05:30",
       "content_hash": "sha256:2fe2e86d490717a6058b1fa323ce62f604f404f910a2f13cc995e1f46598e356",
       "last_verified_at": "2026-11-13T03:42:33.316Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-13T03:03:09.199Z",
       "history": [
         {
@@ -37335,6 +37405,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-16T02:50:29.121Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-15T17:00:00+05:30 passed"
         }
       ],
       "offer_number": 524
@@ -68486,6 +68563,421 @@
         }
       ],
       "offer_number": 995
+    },
+    "opp_a67095a4ec5b008c": {
+      "id": "opp_a67095a4ec5b008c",
+      "fingerprint": "0951560106365caa",
+      "title": "Research Assistant/Associate (f/m/d) - Postdoc",
+      "institution": "RWTH Aachen University, Chair of Electrical Machines and Drives and Institute of Electrical Machines",
+      "city": null,
+      "country": "Germany",
+      "source_url": "https://www.rwth-aachen.de/cms/root/die-rwth/Arbeiten-an-der-RWTH/~buym/RWTH-Jobportal/lidx/1/",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": null,
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:cc2b70eebdc97a48fe736fe6feafea7481844df8c62beac5bf1de9f2cb309f1e",
+      "last_verified_at": "2026-12-16T02:56:15.295Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-16T02:56:17.384Z",
+      "history": [
+        {
+          "at": "2026-12-16T02:56:17.384Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-16T02:56:17.385Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_67624c2974afb755": {
+      "id": "opp_67624c2974afb755",
+      "fingerprint": "2c91e638d97fef7e",
+      "title": "Arte, Labour and the Senses: Globally Entangled Histories of Early Modern Making",
+      "institution": "Fondazione 1563 per l'Arte e la Cultura (Turin Humanities Programme)",
+      "city": "Turin",
+      "country": "Italy",
+      "source_url": "https://www.fondazione1563.it/progetti/en-thp-2026/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.fondazione1563.it/progetti/en-thp-2026/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-10T12:00:00+01:00",
+      "content_hash": "sha256:f2d6cf6bbfe8d2ed7a01fd5049bf73ef1a826992b37de28336aec7f213d46d1b",
+      "last_verified_at": "2026-12-16T02:57:39.645Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-16T02:57:39.786Z",
+      "history": [
+        {
+          "at": "2026-12-16T02:57:39.786Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-16T02:57:39.786Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_930eb00219839f53": {
+      "id": "opp_930eb00219839f53",
+      "fingerprint": "f74961ae995e57ea",
+      "title": "Postdoc \"Tropical drivers of oak gall wasp and parasitoid diversity: Integrative taxonomy, evolution, and ecological specialization along the American latitudinal gradient\". P16314122026 IP. G.Peguero",
+      "institution": "Universitat de Barcelona",
+      "city": null,
+      "country": "Spain",
+      "source_url": "https://euraxess.ec.europa.eu/jobs/487247",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": null,
+      "application_status": "NEEDS_REVIEW",
+      "deadline": "2027-01-08",
+      "content_hash": "sha256:9759d13befcadd75799dc54aee70ebe6e12a4b6ebd3d0ae07664affa831e2694",
+      "last_verified_at": "2026-12-16T02:57:39.914Z",
+      "pipeline_status": "NEEDS_REVIEW",
+      "first_seen": "2026-12-16T02:57:40.039Z",
+      "history": [
+        {
+          "at": "2026-12-16T02:57:40.039Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-16T02:57:40.039Z",
+          "from": "DISCOVERED",
+          "to": "NEEDS_REVIEW",
+          "actor": "opportunity-scout",
+          "reason": "application_status=NEEDS_REVIEW"
+        }
+      ]
+    },
+    "opp_e2257273a19c1b89": {
+      "id": "opp_e2257273a19c1b89",
+      "fingerprint": "fa2f562d83321500",
+      "title": "2027 USA Program",
+      "institution": "Eisenhower Fellowships",
+      "city": null,
+      "country": "United States",
+      "source_url": "https://www.efworld.org/apply-now/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.efworld.org/apply-now/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-03-01",
+      "content_hash": "sha256:c75dfe7741efc7a2eacdfeba58b568c96aade999563400f604dd8a3aecdebfa4",
+      "last_verified_at": "2026-12-16T03:05:46.003Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-16T02:59:44.075Z",
+      "history": [
+        {
+          "at": "2026-12-16T02:59:44.075Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-16T02:59:44.075Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-16T03:05:10.296Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-16T03:05:10.297Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-16T03:05:46.127Z",
+          "from": "UNDER_REVIEW",
+          "to": "UNDER_REVIEW",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-16T03:05:46.127Z",
+          "from": "UNDER_REVIEW",
+          "to": "NEEDS_REVIEW",
+          "actor": "opportunity-scout",
+          "reason": "source record changed after content was generated"
+        },
+        {
+          "at": "2026-12-16T03:06:04.970Z",
+          "from": "NEEDS_REVIEW",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "re-verified after removing start-timing wording from description_short"
+        },
+        {
+          "at": "2026-12-16T03:06:05.106Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-16T03:06:05.107Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-16T03:06:05.401Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-16T03:06:05.401Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1009
+    },
+    "opp_cfdef628ba1c726a": {
+      "id": "opp_cfdef628ba1c726a",
+      "fingerprint": "545aab1715923885",
+      "title": "Mickey Leland Energy Fellowship (MLEF)",
+      "institution": "National Energy Technology Laboratory (NETL), U.S. Department of Energy",
+      "city": null,
+      "country": "United States",
+      "source_url": "https://netl.doe.gov/node/15734",
+      "source_list_url": "https://fellowshipsguide.com/category/internships/",
+      "application_url": "https://netl.doe.gov/education/internships/MLEF",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-08T23:59:00-05:00",
+      "content_hash": "sha256:1af356c48794043d79b20f79bc7e49158991b370cdbae132a5e4e6f6c7c5b2f4",
+      "last_verified_at": "2026-12-16T02:59:44.211Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-16T02:59:44.330Z",
+      "history": [
+        {
+          "at": "2026-12-16T02:59:44.330Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-16T02:59:44.330Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-16T03:05:09.427Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-16T03:05:09.427Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-16T03:05:40.411Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-16T03:05:40.411Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1006
+    },
+    "opp_332e943b81d308c3": {
+      "id": "opp_332e943b81d308c3",
+      "fingerprint": "0be2159534058c53",
+      "title": "Summer Internships at the National Air and Space Museum",
+      "institution": "Smithsonian National Air and Space Museum (NASM)",
+      "city": null,
+      "country": "United States",
+      "source_url": "https://airandspace.si.edu/get-involved/internships",
+      "source_list_url": "https://fellowshipsguide.com/category/internships/",
+      "application_url": "https://internships.si.edu/opportunity/summer-internships-national-air-and-space-museum",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31T23:59:00-05:00",
+      "content_hash": "sha256:32cc7351c1c4d19b41875005a66fa164bfe633bd06d7a8901e36a28defc0d21c",
+      "last_verified_at": "2026-12-16T03:00:19.529Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-16T03:00:19.665Z",
+      "history": [
+        {
+          "at": "2026-12-16T03:00:19.665Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-16T03:00:19.665Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-16T03:05:09.999Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-16T03:05:09.999Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-16T03:05:40.981Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-16T03:05:40.981Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1008
+    },
+    "opp_0d0dd274a90464ac": {
+      "id": "opp_0d0dd274a90464ac",
+      "fingerprint": "467c0d201bdb2f61",
+      "title": "Summer internships",
+      "institution": "Max Planck Institute for Astronomy (MPIA)",
+      "city": "Heidelberg",
+      "country": "Germany",
+      "source_url": "https://www.mpia.de/en/careers/internships/summer",
+      "source_list_url": "https://fellowshipsguide.com/category/internships/",
+      "application_url": "https://www.mpia.de/en/careers/internships/summer",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-14T11:59:00+01:00",
+      "content_hash": "sha256:4b8480b49b035655bd04b8ebeb1000e5acd5f32f48190607f05df0a8b6648574",
+      "last_verified_at": "2026-12-16T03:00:49.906Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-16T03:00:50.029Z",
+      "history": [
+        {
+          "at": "2026-12-16T03:00:50.029Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-16T03:00:50.029Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-16T03:05:09.716Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-16T03:05:09.717Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-16T03:05:40.690Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-16T03:05:40.691Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1007
+    },
+    "opp_6c3b327232144b75": {
+      "id": "opp_6c3b327232144b75",
+      "fingerprint": "6f5e4808f9d42454",
+      "title": "研究員の公募（名城大学：人支援ロボットシステムの研究開発）",
+      "institution": "Meijo University (名城大学)",
+      "city": "Nagoya",
+      "country": "Japan",
+      "source_url": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126121170",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126121170",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-28",
+      "content_hash": "sha256:bae0fea5152d9203a7f8d15eac3fc3d3ed8c4aa3ae48259d34ffc09b804a7cd4",
+      "last_verified_at": "2026-12-16T03:02:59.524Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-16T03:02:59.654Z",
+      "history": [
+        {
+          "at": "2026-12-16T03:02:59.654Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-16T03:02:59.655Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
     }
   },
   "seen_urls": {
@@ -69853,7 +70345,17 @@
     "https://jobbnorge.no/en/available-jobs/job/313248/postdoctoral-position-in-low-power-neural-computation-integrated-circuits": "opp_d6028fba2a93028f",
     "https://euraxess.ec.europa.eu/jobs/486435": "opp_7f9c7395ab3947a4",
     "https://euraxess.ec.europa.eu/jobs/483121": "opp_3b103ffa6293eb6e",
-    "https://apply.interfolio.com/198124": "opp_ec2d9fe433d2194b"
+    "https://apply.interfolio.com/198124": "opp_ec2d9fe433d2194b",
+    "https://rwth-aachen.de/cms/root/die-rwth/Arbeiten-an-der-RWTH/~buym/RWTH-Jobportal/lidx/1": "opp_a67095a4ec5b008c",
+    "https://fondazione1563.it/progetti/en-thp-2026": "opp_67624c2974afb755",
+    "https://euraxess.ec.europa.eu/jobs/487247": "opp_930eb00219839f53",
+    "https://efworld.org/apply-now": "opp_e2257273a19c1b89",
+    "https://netl.doe.gov/node/15734": "opp_cfdef628ba1c726a",
+    "https://netl.doe.gov/education/internships/MLEF": "opp_cfdef628ba1c726a",
+    "https://airandspace.si.edu/get-involved/internships": "opp_332e943b81d308c3",
+    "https://internships.si.edu/opportunity/summer-internships-national-air-and-space-museum": "opp_332e943b81d308c3",
+    "https://mpia.de/en/careers/internships/summer": "opp_0d0dd274a90464ac",
+    "https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126121170": "opp_6c3b327232144b75"
   },
-  "last_offer_number": 1005
+  "last_offer_number": 1009
 }
