@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "internship",
+  "title": {
+    "value": "Mickey Leland Energy Fellowship (MLEF)",
+    "evidence_url": "https://netl.doe.gov/education/internships/MLEF",
+    "evidence_quote": "Search-result summary, not verbatim page text: Mickey Leland Energy Fellowship (MLEF) (official NETL program page title); NETL announcement: the MLEF deadline is 11:59 p.m. EST Jan. 8, 2027."
+  },
+  "institution": {
+    "name": "National Energy Technology Laboratory (NETL), U.S. Department of Energy",
+    "website": "https://netl.doe.gov",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://netl.doe.gov/education/internships/MLEF",
+  "source_url": "https://netl.doe.gov/node/15734",
+  "source_list_url": "https://fellowshipsguide.com/category/internships/",
+  "location": {
+    "city": null,
+    "country": "United States",
+    "country_code": "US"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Science, technology, engineering and mathematics (energy research)",
+  "seniority": "Undergraduate and graduate students",
+  "qualifications": [
+    "Undergraduate or graduate student in a STEM major"
+  ],
+  "skills": [],
+  "description_short": "U.S. Department of Energy summer research internship for undergraduate and graduate STEM students at NETL campuses in Albany, Oregon; Morgantown, West Virginia; and Pittsburgh, Pennsylvania, ending with a presentation at the MLEF Technical Forum.",
+  "published_at": {
+    "value": "2026-12-02",
+    "evidence_url": "https://netl.doe.gov/node/15734",
+    "evidence_quote": "Search-result summary, not verbatim page text: NETL Announces Application Period for 2027 Hands-On Summer Internships: The application period was posted December 2, 2026, and the MLEF deadline is 11:59 p.m. EST Jan. 8, 2027."
+  },
+  "deadline": {
+    "value": "2027-01-08T23:59:00-05:00",
+    "timezone": "America/New_York",
+    "evidence_url": "https://netl.doe.gov/node/15734",
+    "evidence_quote": "Search-result summary, not verbatim page text: Application deadline is 11:59 p.m. EST Jan. 8, 2027."
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official NETL announcement (netl.doe.gov/node/15734) seen in search results: posted December 2, 2026; MLEF deadline 11:59 p.m. EST Jan. 8, 2027",
+    "Posted on/after 2026-11-25; deadline after 2027-01-05 with the year stated",
+    "Status capped at OPEN_LIKELY: the official page could not be fetched from this environment (egress proxy refused the host)"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Interns are placed at three NETL campuses; city left null",
+    "A separate NETL program page describes nine weeks of mentoring plus a one-week forum; programme length not recorded",
+    "Eligibility details beyond STEM enrolment (e.g. citizenship) not seen"
+  ],
+  "discovered_at": "2026-12-16T00:00:00Z",
+  "last_verified_at": "2026-12-16T02:59:44.211Z",
+  "id": "opp_cfdef628ba1c726a",
+  "fingerprint": "545aab1715923885",
+  "content_hash": "sha256:1af356c48794043d79b20f79bc7e49158991b370cdbae132a5e4e6f6c7c5b2f4"
+}

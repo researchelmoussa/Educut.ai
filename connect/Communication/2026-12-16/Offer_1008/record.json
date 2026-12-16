@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "internship",
+  "title": {
+    "value": "Summer Internships at the National Air and Space Museum",
+    "evidence_url": "https://internships.si.edu/opportunity/summer-internships-national-air-and-space-museum",
+    "evidence_quote": "Search-result summary, not verbatim page text: Summer Internships at the National Air and Space Museum (Smithsonian internships listing title); applications open December 1 each year and close January 31 of the following year, with 2027 deadlines of January 31, 2027, 11:59PM ET."
+  },
+  "institution": {
+    "name": "Smithsonian National Air and Space Museum (NASM)",
+    "website": "https://airandspace.si.edu",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://internships.si.edu/opportunity/summer-internships-national-air-and-space-museum",
+  "source_url": "https://airandspace.si.edu/get-involved/internships",
+  "source_list_url": "https://fellowshipsguide.com/category/internships/",
+  "location": {
+    "city": null,
+    "country": "United States",
+    "country_code": "US"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Museum work, aerospace history and education",
+  "seniority": "Undergraduate and graduate students, recent graduates",
+  "qualifications": [
+    "Undergraduate or graduate student, or recent graduate (up to 12 months after graduation)",
+    "Open to U.S. and non-U.S. citizens"
+  ],
+  "skills": [],
+  "description_short": "Summer internships at the Smithsonian's National Air and Space Museum, on site in Washington, DC or Chantilly, VA, for undergraduate and graduate students and recent graduates. Applications go through the Smithsonian's SOLAA system.",
+  "published_at": {
+    "value": "2026-12-01",
+    "evidence_url": "https://airandspace.si.edu/get-involved/internships",
+    "evidence_quote": "Search-result summary, not verbatim page text: National Air and Space Museum internship: The page lists the window as opening December 1, 2026, with a Application Deadline: January 31, 2027."
+  },
+  "deadline": {
+    "value": "2027-01-31T23:59:00-05:00",
+    "timezone": "America/New_York",
+    "evidence_url": "https://internships.si.edu/opportunity/summer-internships-national-air-and-space-museum",
+    "evidence_quote": "Search-result summary, not verbatim page text: Applications open December 1 each year and close January 31 of the following year, with 2027 deadlines of January 31, 2027, 11:59PM ET."
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official NASM internships page and Smithsonian internships listing seen in search results: application window opens December 1, 2026; deadline January 31, 2027, 11:59 PM ET",
+    "Window opened on/after 2026-11-25; deadline after 2027-01-05 with the year stated",
+    "Status capped at OPEN_LIKELY: the official page could not be fetched from this environment (egress proxy refused the host)"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "published_at is the application-window opening date stated on the official page, not a separate publication date",
+    "Start date differs between the NASM page (June 1) and the Smithsonian listing (May 31, 2027); not recorded",
+    "Two possible locations (Washington, DC and Chantilly, VA); city left null"
+  ],
+  "discovered_at": "2026-12-16T00:00:00Z",
+  "last_verified_at": "2026-12-16T03:00:19.529Z",
+  "id": "opp_332e943b81d308c3",
+  "fingerprint": "0be2159534058c53",
+  "content_hash": "sha256:32cc7351c1c4d19b41875005a66fa164bfe633bd06d7a8901e36a28defc0d21c"
+}
