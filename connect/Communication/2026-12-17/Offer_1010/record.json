@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "postdoc",
+  "title": {
+    "value": "Postdoctoral Researcher (Chargée/Chargé de recherches - CR) 2027",
+    "evidence_url": "https://www.frs-fnrs.be/en/fundings/postdoctoral-researcher-chargeecharge-de-recherches-cr-2027",
+    "evidence_quote": "Search-result summary, not verbatim page text: Postdoctoral Researcher (Chargée/Chargé de recherches - CR) 2027"
+  },
+  "institution": {
+    "name": "F.R.S.-FNRS (Fund for Scientific Research)",
+    "website": "https://www.frs-fnrs.be",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.frs-fnrs.be/en/fundings/postdoctoral-researcher-chargeecharge-de-recherches-cr-2027",
+  "source_url": "https://www.frs-fnrs.be/en/fundings/postdoctoral-researcher-chargeecharge-de-recherches-cr-2027",
+  "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+  "location": {
+    "city": null,
+    "country": "Belgium",
+    "country_code": "BE"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "All research fields",
+  "seniority": "Postdoctoral researcher",
+  "qualifications": [
+    "Doctorate obtained no more than 5 years before 2 February 2027, or obtained by 1 May 2027",
+    "Promoter holding a permanent academic post or a permanent FNRS fellowship"
+  ],
+  "skills": [],
+  "description_short": "The F.R.S.-FNRS postdoctoral researcher (CR) call for recent doctorate holders. Applicants submit an online form with required annexes on e-space, in French or English, with a promoter holding a permanent academic post or permanent FNRS fellowship.",
+  "published_at": {
+    "value": "2026-12-08",
+    "evidence_url": "https://www.frs-fnrs.be/en/fundings/postdoctoral-researcher-chargeecharge-de-recherches-cr-2027",
+    "evidence_quote": "Search-result summary, not verbatim page text: The official page indique une ouverture le 8 décembre 2026 à 14h, et une clôture le 21 janvier 2027 à 14h pour la validation par le candidat."
+  },
+  "deadline": {
+    "value": "2027-01-21",
+    "timezone": "Europe/Brussels",
+    "evidence_url": "https://www.frs-fnrs.be/en/fundings/postdoctoral-researcher-chargeecharge-de-recherches-cr-2027",
+    "evidence_quote": "Search-result summary, not verbatim page text: Call opening is 8 December 2026, and the call closes with applicant validation on 21 January 2027, promoter validation on 28 January 2027, and institutional validation on 2 February 2027. The homepage lists the closing time as 14:00."
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official F.R.S.-FNRS call page seen in search results: call opening 8 December 2026, applicant validation deadline 21 January 2027 14:00",
+    "Posting date 2026-12-08 (on/after 2026-11-26) and deadline 2027-01-21 (after 2027-01-06, year stated) seen in search results of the posting",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy refused the host)"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "City not stated in the evidence seen; left null",
+    "published_at is the call opening date stated on the official page",
+    "Deadline recorded is the applicant validation deadline; promoter (28 January 2027) and institutional (2 February 2027) validation follow",
+    "Applications are submitted on the FNRS e-space platform; application_url points to the official call page",
+    "Search summaries mention differing doctorate-seniority limits (4 vs 5 years) across FNRS guides; check the CR regulations",
+    "Host institution must be eligible for FNRS funding; city depends on the host and is left null"
+  ],
+  "discovered_at": "2026-12-17T00:00:00Z",
+  "last_verified_at": "2026-12-17T02:55:22.104Z",
+  "id": "opp_d27b2fe29fea7482",
+  "fingerprint": "42389c18458caa48",
+  "content_hash": "sha256:58da1717a079dd10720325c08d095858f283cf13f5a9b7f0a07a3da044b8062b"
+}
