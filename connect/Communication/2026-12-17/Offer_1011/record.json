@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "phd",
+  "title": {
+    "value": "Project Assistant (PhD, Prae-Doc)",
+    "evidence_url": "https://euraxess.ec.europa.eu/jobs/487359",
+    "evidence_quote": "Search-result summary, not verbatim page text: a posting on EURAXESS, dated 14 December 2026, for a Project Assistant (PhD, Prae-Doc) in Biomedical Electronics."
+  },
+  "institution": {
+    "name": "TU Wien, Institute of Biomedical Electronics",
+    "website": "https://www.tuwien.at",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://euraxess.ec.europa.eu/jobs/487359",
+  "source_url": "https://euraxess.ec.europa.eu/jobs/487359",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": null,
+    "country": "Austria",
+    "country_code": "AT"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Biomedical electronics; retinal ganglion cell modelling",
+  "seniority": "Doctoral candidate (Prae-Doc)",
+  "qualifications": [
+    "Master's degree or equivalent",
+    "Excellent English"
+  ],
+  "skills": [],
+  "description_short": "TU Wien's Institute of Biomedical Electronics seeks a doctoral project assistant on a project developing optimized retinal ganglion cell models. Applicants need a Master's degree or equivalent and excellent English.",
+  "published_at": {
+    "value": "2026-12-14",
+    "evidence_url": "https://euraxess.ec.europa.eu/jobs/487359",
+    "evidence_quote": "Search-result summary, not verbatim page text: The listing shows Posted on: 14 December 2026. The post is for a PhD, Prae-Doc role on an FWF-funded project."
+  },
+  "deadline": {
+    "value": "2027-01-31",
+    "timezone": "Europe/Vienna",
+    "evidence_url": "https://euraxess.ec.europa.eu/jobs/487359",
+    "evidence_quote": "Search-result summary, not verbatim page text: Application Deadline: 31 Jan 2027 - 12:00 (Europe/Vienna)."
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "EURAXESS posting seen in search results: Application Deadline 31 Jan 2027 - 12:00 (Europe/Vienna)",
+    "Posting date 2026-12-14 (on/after 2026-11-26) and deadline 2027-01-31 (after 2027-01-06, year stated) seen in search results of the posting",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy refused the host)"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "City not stated in the evidence seen; left null",
+    "Applications are sent by e-mail per the posting; application_url points to the EURAXESS posting, not an employer ATS form",
+    "Start date stated inconsistently on the posting (1 January vs 1 February 2027); not recorded",
+    "Deadline time 12:00 Europe/Vienna; value recorded as date only"
+  ],
+  "discovered_at": "2026-12-17T00:00:00Z",
+  "last_verified_at": "2026-12-17T03:02:47.069Z",
+  "id": "opp_c041484b04f4cdc2",
+  "fingerprint": "f63beddd890cd2bb",
+  "content_hash": "sha256:5772f2025bb8fc625c0423cd1e04c9d51d556b03ead8e4d22c2b40a7ee9ef3fc"
+}

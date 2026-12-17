@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "phd",
+  "title": {
+    "value": "PhD Fellowship fundamental research",
+    "evidence_url": "https://www.fwo.be/en/support-programmes/all-calls/phd/phd-fellowship-fundamental-research/",
+    "evidence_quote": "Search-result summary, not verbatim page text: PhD Fellowship fundamental research - FWO"
+  },
+  "institution": {
+    "name": "Research Foundation – Flanders (FWO)",
+    "website": "https://www.fwo.be",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.fwo.be/en/support-programmes/all-calls/phd/phd-fellowship-fundamental-research/",
+  "source_url": "https://www.fwo.be/en/support-programmes/all-calls/phd/phd-fellowship-fundamental-research/",
+  "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+  "location": {
+    "city": null,
+    "country": "Belgium",
+    "country_code": "BE"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Fundamental research (all fields)",
+  "seniority": "Doctoral candidate",
+  "qualifications": [
+    "Master's degree obtained no more than two years before 1 March 2027",
+    "At most two applications for a PhD fellowship"
+  ],
+  "skills": [],
+  "description_short": "FWO's PhD Fellowship fundamental research call is open to recent master's graduates whose degree falls within two years before 1 March 2027. Candidates may apply for a PhD fellowship at most twice; preselection includes online meetings.",
+  "published_at": {
+    "value": "2026-12-03",
+    "evidence_url": "https://www.fwo.be/en/support-programmes/all-calls/phd/phd-fellowship-fundamental-research/",
+    "evidence_quote": "Search-result summary, not verbatim page text: 03 December 2026: opening call · 01 March 2027 at 5pm CET: closing call (last application date)"
+  },
+  "deadline": {
+    "value": "2027-03-01",
+    "timezone": "Europe/Brussels",
+    "evidence_url": "https://www.fwo.be/en/support-programmes/all-calls/phd/phd-fellowship-fundamental-research/",
+    "evidence_quote": "Search-result summary, not verbatim page text: 03 December 2026: opening call · 01 March 2027 at 5pm CET: closing call (last application date)"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official FWO call page seen in search results: 03 December 2026 opening call; 01 March 2027 at 5pm CET closing call (last application date)",
+    "Posting date 2026-12-03 (on/after 2026-11-26) and deadline 2027-03-01 (after 2027-01-06, year stated) seen in search results of the posting",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy refused the host)"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "City not stated in the evidence seen; left null",
+    "published_at is the call opening date stated on the official page",
+    "One search summary noted the FWO page metadata looked older than the stated 2026-12-03 opening; verify dates on the live page",
+    "Submission platform not seen in the evidence; application_url points to the official call page",
+    "Host institution (Flemish university) and city depend on the applicant; city left null",
+    "Institution name written in its English form; the page title gives only 'FWO'"
+  ],
+  "discovered_at": "2026-12-17T00:00:00Z",
+  "last_verified_at": "2026-12-17T02:56:27.411Z",
+  "id": "opp_cd01e81fa0c3b82d",
+  "fingerprint": "0d97ac1b21923871",
+  "content_hash": "sha256:210144690aa7a5d0aa7e2392e56169e610bec35dd2003ec4c15c8add20c00dc2"
+}
