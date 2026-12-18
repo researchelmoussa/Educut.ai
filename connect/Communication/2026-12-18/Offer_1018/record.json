@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-18T09:00:00Z",
+  "last_verified_at": "2026-12-18T03:04:57.691Z",
+  "skills": [
+    "Machine learning (preferred, not required)",
+    "Galaxy evolution (preferred, not required)"
+  ],
+  "qualifications": [],
+  "application_status": "OPEN_LIKELY",
+  "opportunity_type": "postdoc",
+  "title": {
+    "value": "Postdoctoral Position in Extragalactic Astrophysics and Machine Learning (Roman)",
+    "evidence_url": "https://aas.org/jobregister/ad/bfeedaf2",
+    "evidence_quote": "Search-result summary, not verbatim page text: Postdoctoral Position in Extragalactic Astrophysics and Machine Learning (Roman) ... The posting is from the University of Colorado Boulder, in the Department of Astrophysical and Planetary Sciences."
+  },
+  "institution": {
+    "name": "University of Colorado Boulder, Department of Astrophysical and Planetary Sciences",
+    "website": "https://www.colorado.edu",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://jobs.colorado.edu/jobs/JobDetail/?jobId=76404",
+  "source_url": "https://aas.org/jobregister/ad/bfeedaf2",
+  "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+  "location": {
+    "city": "Boulder",
+    "country": "United States",
+    "country_code": "US"
+  },
+  "work_arrangement": "unspecified",
+  "field": "Extragalactic astrophysics; machine learning",
+  "seniority": "Postdoctoral",
+  "description_short": "Postdoctoral position with Prof. Julie Comerford on observational and/or machine learning projects to identify and study galaxy mergers with the Nancy Grace Roman Space Telescope, using machine learning trained on cosmological simulations.",
+  "published_at": {
+    "value": "2026-12-01",
+    "evidence_url": "https://aas.org/jobregister/ad/bfeedaf2",
+    "evidence_quote": "Search-result summary, not verbatim page text: The AAS Job Register also lists this same ad with the same institution and deadline (Posted: 2026/12/01; Deadline: 2027/01/15)."
+  },
+  "deadline": {
+    "value": "2027-01-15",
+    "timezone": null,
+    "evidence_url": "https://aas.org/jobregister/ad/bfeedaf2",
+    "evidence_quote": "Search-result summary, not verbatim page text: The applicant's portion of the application is due January 15, 2027, and the letters are due January 22, 2027."
+  },
+  "status_evidence": [
+    "AAS Job Register ad (seen in search results): posted 2026/12/01, applicant deadline January 15, 2027 (letters due January 22, 2027)",
+    "The ad points to the CU Boulder Jobs posting jobId=76404 as the application route",
+    "Status capped at OPEN_LIKELY: neither the ad nor the CU Boulder application page could be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "application_url (jobs.colorado.edu jobId=76404) was taken from the AAS ad as shown in search results; the CU Boulder page itself was not seen",
+    "City taken from the institution name (University of Colorado Boulder); the ad's location field was not seen verbatim",
+    "Deadline time and time zone not stated"
+  ],
+  "id": "opp_3d1c4e142c285631",
+  "fingerprint": "640b0b1527b6a7f1",
+  "content_hash": "sha256:595e312060aa9a4ee24e65c70e083707c4b7b7b00608de82ae2b3c442b282e8d"
+}

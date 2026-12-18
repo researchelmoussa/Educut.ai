@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T03:05:22.789Z",
+  "updated_at": "2026-12-18T03:07:20.710Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -47569,7 +47569,7 @@
       "deadline": "2026-12-17T10:00:00+00:00",
       "content_hash": "sha256:a5d03f9027f3b50eb2d75bc91d1ea7785dab764fee817630c858af1f54226356",
       "last_verified_at": "2026-11-19T03:06:43.585Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-19T03:06:43.780Z",
       "history": [
         {
@@ -47613,6 +47613,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-18T02:49:36.764Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-17T10:00:00+00:00 passed"
         }
       ],
       "offer_number": 667
@@ -49920,7 +49927,7 @@
       "deadline": "2026-12-16",
       "content_hash": "sha256:8fc3a021743615333693ea21dff1dd9ebbb3730baa6d89a6276edd516c0c23fc",
       "last_verified_at": "2026-11-21T03:00:58.068Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-21T03:01:13.811Z",
       "history": [
         {
@@ -49964,6 +49971,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-18T02:49:36.764Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-16 passed"
         }
       ],
       "offer_number": 716
@@ -69694,6 +69708,287 @@
           "reason": "application_status=OPEN_LIKELY"
         }
       ]
+    },
+    "opp_5775663cebcd7276": {
+      "id": "opp_5775663cebcd7276",
+      "fingerprint": "eddada50ca98e179",
+      "title": "External competitions for researchers (M/F)",
+      "institution": "CNRS (Centre national de la recherche scientifique)",
+      "city": null,
+      "country": "France",
+      "source_url": "https://www.cnrs.fr/fr/actualite/le-cnrs-recrute-ses-chercheurs-et-chercheuses",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://concourschercheurs2027.dsi.cnrs.fr/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-14T13:00:00+01:00",
+      "content_hash": "sha256:5cec6338a460bc33c5eedd48db204675fe15de3b706d93c60ff0944e571339cb",
+      "last_verified_at": "2026-12-18T03:04:57.551Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-18T03:05:08.833Z",
+      "history": [
+        {
+          "at": "2026-12-18T03:05:08.833Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-18T03:05:08.833Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-18T03:06:54.254Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-18T03:06:54.254Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-18T03:07:20.152Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-18T03:07:20.153Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1017
+    },
+    "opp_3d1c4e142c285631": {
+      "id": "opp_3d1c4e142c285631",
+      "fingerprint": "640b0b1527b6a7f1",
+      "title": "Postdoctoral Position in Extragalactic Astrophysics and Machine Learning (Roman)",
+      "institution": "University of Colorado Boulder, Department of Astrophysical and Planetary Sciences",
+      "city": "Boulder",
+      "country": "United States",
+      "source_url": "https://aas.org/jobregister/ad/bfeedaf2",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://jobs.colorado.edu/jobs/JobDetail/?jobId=76404",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:595e312060aa9a4ee24e65c70e083707c4b7b7b00608de82ae2b3c442b282e8d",
+      "last_verified_at": "2026-12-18T03:04:57.691Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-18T03:05:08.979Z",
+      "history": [
+        {
+          "at": "2026-12-18T03:05:08.979Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-18T03:05:08.979Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-18T03:06:54.415Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-18T03:06:54.415Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-18T03:07:20.426Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-18T03:07:20.427Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1018
+    },
+    "opp_894b31aac6a6ed45": {
+      "id": "opp_894b31aac6a6ed45",
+      "fingerprint": "eb32277b62bee57e",
+      "title": "CHET–FKNE Summer School 2027",
+      "institution": "Federation of European Neuroscience Societies (FENS)",
+      "city": "Braga",
+      "country": "Portugal",
+      "source_url": "https://www.fens.org/news-activities/news/becoming-a-research-leader-apply-now-for-the-chet-fkne-summer-school-2027",
+      "source_list_url": "https://fellowshipsguide.com/category/summer-schools/",
+      "application_url": "https://www.fens.org/news-activities/fens-and-societies-calendar/training-event/chet-fkne-summer-school-2027-becoming-a-research-leader-building-and-leading-a-successful-neuroscience-lab",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-30",
+      "content_hash": "sha256:7749fff7dea1a3352286e25954c0b0edf40b35563c22625ac46c2fa78c0d7b77",
+      "last_verified_at": "2026-12-18T03:04:57.821Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-18T03:05:09.123Z",
+      "history": [
+        {
+          "at": "2026-12-18T03:05:09.123Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-18T03:05:09.124Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_1fb519db58f62bfd": {
+      "id": "opp_1fb519db58f62bfd",
+      "fingerprint": "d0e98a75634737f9",
+      "title": "25th International Conference on Onomastics",
+      "institution": "Institute of Polish Language of the Polish Academy of Sciences",
+      "city": "Kraków",
+      "country": "Poland",
+      "source_url": "https://linguistlist.org/issues/37/4112/",
+      "source_list_url": "https://fellowshipsguide.com/category/conferences/",
+      "application_url": "https://25mioko.ijppan.pl/en/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-03-31",
+      "content_hash": "sha256:16dee5bd7d10ab8271712b362e4b8ebf174cd3863048fb42957baba1e0d574fa",
+      "last_verified_at": "2026-12-18T03:05:04.724Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-18T03:05:09.260Z",
+      "history": [
+        {
+          "at": "2026-12-18T03:05:09.260Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-18T03:05:09.260Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-18T03:06:54.557Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-18T03:06:54.557Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-18T03:07:20.710Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-18T03:07:20.710Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1019
+    },
+    "opp_e9f79b54a89d563b": {
+      "id": "opp_e9f79b54a89d563b",
+      "fingerprint": "459b237f8b3cbde0",
+      "title": "International Summer Program (ISP)",
+      "institution": "The University of Osaka, School of Science",
+      "city": null,
+      "country": "Japan",
+      "source_url": "https://www.sci.osaka-u.ac.jp/en/international-summer-program-isp/",
+      "source_list_url": "https://fellowshipsguide.com/category/summer-schools/",
+      "application_url": "https://www.sci.osaka-u.ac.jp/en/international-summer-program-isp/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-08T17:00:00+09:00",
+      "content_hash": "sha256:72138e0c9b4aba92acfc18c4da4b231c7b3e3e44f2c89a0613d5ba771123c64e",
+      "last_verified_at": "2026-12-18T03:04:58.074Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-18T03:05:09.407Z",
+      "history": [
+        {
+          "at": "2026-12-18T03:05:09.407Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-18T03:05:09.407Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-18T03:06:54.103Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-18T03:06:54.103Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-18T03:07:19.819Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-18T03:07:19.819Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1016
     }
   },
   "seen_urls": {
@@ -71080,7 +71375,16 @@
     "https://novonordiskfonden.dk/en/grant/631156": "opp_ff45bafb0588bc71",
     "https://researchdegrees.uwa.edu.au/scholarships/1x8831/two-fully-funded-phd-scholarships-in-skeletal-metabolism-nanoscale-imaging-domestic-applicants-available-now": "opp_1a1c5a8916e77f7f",
     "https://jobs.utoronto.ca/job/Toronto-Assistant-Professor-Environmental,-Climate,-and-Energy-Economics-(Canada-Impact+-Emerging-Leader)-ON/608799817": "opp_5ab4773c5e66408a",
-    "https://maynoothuniversity.ie/theoretical-physics/vacancies": "opp_5facf354ccef01fb"
+    "https://maynoothuniversity.ie/theoretical-physics/vacancies": "opp_5facf354ccef01fb",
+    "https://cnrs.fr/fr/actualite/le-cnrs-recrute-ses-chercheurs-et-chercheuses": "opp_5775663cebcd7276",
+    "https://concourschercheurs2027.dsi.cnrs.fr/": "opp_5775663cebcd7276",
+    "https://aas.org/jobregister/ad/bfeedaf2": "opp_3d1c4e142c285631",
+    "https://jobs.colorado.edu/jobs/JobDetail?jobId=76404": "opp_3d1c4e142c285631",
+    "https://fens.org/news-activities/news/becoming-a-research-leader-apply-now-for-the-chet-fkne-summer-school-2027": "opp_894b31aac6a6ed45",
+    "https://fens.org/news-activities/fens-and-societies-calendar/training-event/chet-fkne-summer-school-2027-becoming-a-research-leader-building-and-leading-a-successful-neuroscience-lab": "opp_894b31aac6a6ed45",
+    "https://linguistlist.org/issues/37/4112": "opp_1fb519db58f62bfd",
+    "https://25mioko.ijppan.pl/en": "opp_1fb519db58f62bfd",
+    "https://sci.osaka-u.ac.jp/en/international-summer-program-isp": "opp_e9f79b54a89d563b"
   },
-  "last_offer_number": 1015
+  "last_offer_number": 1019
 }
