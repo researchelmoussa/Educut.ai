@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-18T09:00:00Z",
+  "last_verified_at": "2026-12-18T03:04:57.551Z",
+  "skills": [],
+  "qualifications": [
+    "Doctorate or equivalent degree",
+    "No age or nationality conditions"
+  ],
+  "application_status": "OPEN_LIKELY",
+  "opportunity_type": "academic_position",
+  "title": {
+    "value": "External competitions for researchers (M/F)",
+    "evidence_url": "https://carrieres.cnrs.fr/en/external-competitions-for-researchers-m-f/",
+    "evidence_quote": "Search-result summary, not verbatim page text: External competitions for researchers (M/F) - CNRS Careers"
+  },
+  "institution": {
+    "name": "CNRS (Centre national de la recherche scientifique)",
+    "website": "https://www.cnrs.fr",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://concourschercheurs2027.dsi.cnrs.fr/",
+  "source_url": "https://www.cnrs.fr/fr/actualite/le-cnrs-recrute-ses-chercheurs-et-chercheuses",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "location": {
+    "city": null,
+    "country": "France",
+    "country_code": "FR"
+  },
+  "work_arrangement": "unspecified",
+  "field": "All research fields",
+  "seniority": "Researcher (doctorate required)",
+  "description_short": "The CNRS external competitive examinations for recruiting researchers (2027 campaign). Applications are made online in three steps; a doctorate or equivalent is required, with no age or nationality conditions.",
+  "published_at": {
+    "value": "2026-12-14",
+    "evidence_url": "https://www.cnrs.fr/fr/actualite/le-cnrs-recrute-ses-chercheurs-et-chercheuses",
+    "evidence_quote": "Search-result summary, not verbatim page text: Pour les concours externes : postulez du 14 décembre 2026 au 14 janvier 2027 – 220 postes sont ouverts."
+  },
+  "deadline": {
+    "value": "2027-01-14T13:00:00+01:00",
+    "timezone": "Europe/Paris",
+    "evidence_url": "https://carrieres.cnrs.fr/en/external-competitions-for-researchers-m-f/",
+    "evidence_quote": "Search-result summary, not verbatim page text: les inscriptions aux concours externes de chercheurs CNRS 2027 ouvrent le 14 décembre 2026 à 13h et ferment le 14 janvier 2027 à 13 heures."
+  },
+  "status_evidence": [
+    "CNRS news and CNRS Careers pages (seen in search results): applications 14 December 2026 to 14 January 2027, 13:00 Paris time",
+    "Candidate guide on carrieres.cnrs.fr is in the 2026/12 upload folder and marked updated 13/12/2026",
+    "Status capped at OPEN_LIKELY: the application portal could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Posting date taken as the opening of the application window (2026-12-14); the news page's own publication date was not seen",
+    "A Comité national page warned the opening could shift by a few days; the most recent pages confirm 14 December",
+    "Positions span many disciplines and locations; city left null",
+    "application_url is the CNRS 2027 competition portal home page"
+  ],
+  "id": "opp_5775663cebcd7276",
+  "fingerprint": "eddada50ca98e179",
+  "content_hash": "sha256:5cec6338a460bc33c5eedd48db204675fe15de3b706d93c60ff0944e571339cb"
+}
