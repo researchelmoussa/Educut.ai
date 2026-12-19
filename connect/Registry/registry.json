@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-18T03:07:20.710Z",
+  "updated_at": "2026-12-19T03:12:31.712Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -44308,7 +44308,7 @@
       "deadline": "2026-12-17",
       "content_hash": "sha256:80b69909484f214ad098e60ca21a2969222ac9a96aaa0cbd79408e46b839aa0b",
       "last_verified_at": "2026-11-17T03:01:33.710Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-17T03:01:33.845Z",
       "history": [
         {
@@ -44352,6 +44352,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-19T02:49:30.588Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-17 passed"
         }
       ],
       "offer_number": 617
@@ -69989,6 +69996,1203 @@
         }
       ],
       "offer_number": 1016
+    },
+    "opp_ad41110cf92402ef": {
+      "id": "opp_ad41110cf92402ef",
+      "fingerprint": "7de0a8913c33cc6e",
+      "title": "PhD Studentship: King's Doctoral School for Arts & Humanities PhD Studentships 2027/28",
+      "institution": "King's College London",
+      "city": null,
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTU443/phd-studentship-kings-doctoral-school-for-arts-and-humanities-phd-studentships-2027-28",
+      "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+      "application_url": "https://www.kcl.ac.uk/artshums/doctoral-school/arts-humanities-studentships",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-29T17:00:00+00:00",
+      "content_hash": "sha256:2294f3460a3744a6445c41a38caec544d222ee555c00211fcdb2f0eecb98cf1f",
+      "last_verified_at": "2026-12-19T03:08:02.384Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-19T02:56:03.237Z",
+      "history": [
+        {
+          "at": "2026-12-19T02:56:03.237Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T02:56:03.238Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-19T03:08:02.489Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-19T03:11:02.838Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-19T03:11:02.838Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-19T03:12:29.946Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-19T03:12:29.946Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1027
+    },
+    "opp_e3a24d0215c709ff": {
+      "id": "opp_e3a24d0215c709ff",
+      "fingerprint": "e2777642c0e917b6",
+      "title": "Fully Funded PhD Studentships 2027",
+      "institution": "Queen's University Belfast",
+      "city": null,
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTZ536/fully-funded-phd-studentships-2027",
+      "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+      "application_url": "https://www.qub.ac.uk/Study/postgraduate/research-degrees/dfe-funded-studentships/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-14",
+      "content_hash": "sha256:fad30afe58da555a78373959715c15979e9ed302725aab36173860fa5ff5b3e6",
+      "last_verified_at": "2026-12-19T02:55:57.141Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-19T02:56:03.346Z",
+      "history": [
+        {
+          "at": "2026-12-19T02:56:03.346Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T02:56:03.346Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_bd5e232f99ebd8c1": {
+      "id": "opp_bd5e232f99ebd8c1",
+      "fingerprint": "ddb82e4507e6af01",
+      "title": "PhD Internship Programme",
+      "institution": "Bank of England",
+      "city": null,
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTP620/phd-internship-programme",
+      "source_list_url": "https://fellowshipsguide.com/category/internships/",
+      "application_url": "https://www.bankofengland.co.uk/careers/future-talent/phds",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-11T12:00:00+00:00",
+      "content_hash": "sha256:2feaff8e64181e8b039ad6854db3305b1a2b8b3a1d58a74d4361ce62fdc66839",
+      "last_verified_at": "2026-12-19T02:55:57.218Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-19T02:56:03.451Z",
+      "history": [
+        {
+          "at": "2026-12-19T02:56:03.451Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T02:56:03.451Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-19T03:10:40.041Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-19T03:10:40.041Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-19T03:12:28.625Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-19T03:12:28.625Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1021
+    },
+    "opp_6f33524dc30be533": {
+      "id": "opp_6f33524dc30be533",
+      "fingerprint": "249959934a9f3c1d",
+      "title": "Associate Professor of Engineering (Mechanical Engineering)",
+      "institution": "University of Oxford, Department of Engineering Science",
+      "city": null,
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTY746/associate-professor-of-engineering-mechanical-engineering",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://eng.ox.ac.uk/jobs",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-08T12:00:00+00:00",
+      "content_hash": "sha256:bda0d43b3545e6814465f0d6b30772d300f4e42f79e30da92db2421f85cef5dd",
+      "last_verified_at": "2026-12-19T02:55:57.301Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-19T02:56:03.558Z",
+      "history": [
+        {
+          "at": "2026-12-19T02:56:03.558Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T02:56:03.558Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-19T03:11:15.346Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-19T03:11:15.346Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-19T03:12:31.049Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-19T03:12:31.049Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1032
+    },
+    "opp_42b1a2cefc9ed9a3": {
+      "id": "opp_42b1a2cefc9ed9a3",
+      "fingerprint": "b31102d08378e123",
+      "title": "Postdoctoral Research Associate",
+      "institution": "University of Exeter, Faculty of Humanities, Arts and Social Sciences",
+      "city": "Exeter",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTZ490/postdoctoral-research-associate",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTZ490/postdoctoral-research-associate",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:7ea75732749da2d27d98d5b3f6f9d8ee7130b1e523567caa8584decc4b4608a8",
+      "last_verified_at": "2026-12-19T02:55:57.383Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-19T02:56:03.664Z",
+      "history": [
+        {
+          "at": "2026-12-19T02:56:03.664Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T02:56:03.664Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-19T03:11:03.276Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-19T03:11:03.276Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-19T03:12:30.386Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-19T03:12:30.386Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1029
+    },
+    "opp_97767dc23223605d": {
+      "id": "opp_97767dc23223605d",
+      "fingerprint": "c7c9ac0d32715e9f",
+      "title": "PhD student in Political Science",
+      "institution": "Stockholm University, Department of Political Science",
+      "city": null,
+      "country": "Sweden",
+      "source_url": "https://su.varbi.com/en/what:job/jobID:998848",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://su.varbi.com/en/what:job/jobID:998848",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-06",
+      "content_hash": "sha256:f00070bf03edfe98bed214276809b8ea1c0e6a9a14c8695ed42df86be95b287d",
+      "last_verified_at": "2026-12-19T02:55:57.462Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-19T02:56:03.770Z",
+      "history": [
+        {
+          "at": "2026-12-19T02:56:03.770Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T02:56:03.770Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-19T03:11:15.126Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-19T03:11:15.126Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-19T03:12:30.833Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-19T03:12:30.834Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1031
+    },
+    "opp_9c87b9caca5820be": {
+      "id": "opp_9c87b9caca5820be",
+      "fingerprint": "1290ad2ee1d88f81",
+      "title": "PhD student in Scientific Computing focusing on Mixed-Precision and Energy-Efficient Algorithms",
+      "institution": "Uppsala University, Department of Information Technology",
+      "city": "Uppsala",
+      "country": "Sweden",
+      "source_url": "https://uu.varbi.com/en/what:job/jobID:1000589/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://uu.varbi.com/en/what:job/jobID:1000589/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:5682de63f30a0deb5eacabc7eb53291c34fd9bca1046e6cbdcc435e4ec44f904",
+      "last_verified_at": "2026-12-19T02:55:57.543Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-19T02:56:03.878Z",
+      "history": [
+        {
+          "at": "2026-12-19T02:56:03.878Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T02:56:03.878Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-19T03:10:40.700Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-19T03:10:40.700Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-19T03:12:29.298Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-19T03:12:29.298Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1024
+    },
+    "opp_2c959746b334f361": {
+      "id": "opp_2c959746b334f361",
+      "fingerprint": "ca3a48a7d4c3d2b3",
+      "title": "Doctoral students in Economics",
+      "institution": "Lund University School of Economics and Management (LUSEM), Department of Economics",
+      "city": "Lund",
+      "country": "Sweden",
+      "source_url": "https://lu.varbi.com/en/what:job/jobID:989787/type:job/where:4/apply:1",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://lu.varbi.com/en/what:job/jobID:989787/type:job/where:4/apply:1",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15",
+      "content_hash": "sha256:8f1bab382d612b6ee7d5677d9495f2f78aa4d2508f6fef029c12289a0a7b4836",
+      "last_verified_at": "2026-12-19T02:55:57.621Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-19T02:56:03.985Z",
+      "history": [
+        {
+          "at": "2026-12-19T02:56:03.985Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T02:56:03.985Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-19T03:10:40.483Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-19T03:10:40.483Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-19T03:12:29.056Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-19T03:12:29.056Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1023
+    },
+    "opp_81d38a4a91a2fffc": {
+      "id": "opp_81d38a4a91a2fffc",
+      "fingerprint": "ac549cf6fde3fbbe",
+      "title": "Senior Laboratory Research Scientist - Screening and Automated Science STP",
+      "institution": "The Francis Crick Institute",
+      "city": "London",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTX397/senior-laboratory-research-scientist-screening-and-automated-science-stp",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.crick.ac.uk/careers-study/vacancies/2026-12-08-senior-laboratory-research-scientist-screening-and-automated-science-stp",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-11T23:59:00+00:00",
+      "content_hash": "sha256:06c23fcb5835fdecae7e5b7a36ab51c0a9fb949688ddcf6592557d1a4660f87c",
+      "last_verified_at": "2026-12-19T02:55:57.699Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-19T02:56:04.089Z",
+      "history": [
+        {
+          "at": "2026-12-19T02:56:04.089Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T02:56:04.089Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-19T03:10:40.261Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-19T03:10:40.262Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-19T03:12:28.841Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-19T03:12:28.841Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1022
+    },
+    "opp_f142534fc5a16056": {
+      "id": "opp_f142534fc5a16056",
+      "fingerprint": "129ef2d018c1aed4",
+      "title": "Doctoral position in English",
+      "institution": "Uppsala University, Department of English",
+      "city": "Uppsala",
+      "country": "Sweden",
+      "source_url": "https://uu.varbi.com/en/what:job/jobID:1000266/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://uu.varbi.com/en/what:job/jobID:1000266/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-15",
+      "content_hash": "sha256:f6260a7fdca7bc6e6fc6fed6fef10a162d97178feb6ec94d3ecf711f70c25048",
+      "last_verified_at": "2026-12-19T02:58:40.295Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-19T02:58:44.876Z",
+      "history": [
+        {
+          "at": "2026-12-19T02:58:44.876Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T02:58:44.876Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-19T03:11:15.581Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-19T03:11:15.581Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-19T03:12:31.268Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-19T03:12:31.268Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1033
+    },
+    "opp_74618cdb9a2bd615": {
+      "id": "opp_74618cdb9a2bd615",
+      "fingerprint": "1abfe405068fd711",
+      "title": "Systems and E-Resource Access Librarian (Librarian II; Permanent Status Stream)",
+      "institution": "University of Toronto Libraries",
+      "city": "Toronto",
+      "country": "Canada",
+      "source_url": "https://ischool.utoronto.ca/jobsite/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://jobs.utoronto.ca/go/Librarian-Opportunities/2678017/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10",
+      "content_hash": "sha256:a00d18a8644baa5a6c8831e5a50ddfa71cac00e8b2bab7d13624eeb232fc4ebe",
+      "last_verified_at": "2026-12-19T02:58:40.380Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-19T02:58:44.993Z",
+      "history": [
+        {
+          "at": "2026-12-19T02:58:44.993Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T02:58:44.993Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_44bfd7fd459e3348": {
+      "id": "opp_44bfd7fd459e3348",
+      "fingerprint": "cca7fe9148a105ca",
+      "title": "Visiting Assistant Professor in International History",
+      "institution": "New York University, Program in International Relations (Arts & Science)",
+      "city": null,
+      "country": "United States",
+      "source_url": "https://apply.interfolio.com/198597",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://apply.interfolio.com/198597",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:89e01e3db9be4e5bbd8db7234d0f98f400ca46eb48d33d5c156adc5286ce286b",
+      "last_verified_at": "2026-12-19T03:01:11.318Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-19T03:01:19.895Z",
+      "history": [
+        {
+          "at": "2026-12-19T03:01:19.895Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T03:01:19.896Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-19T03:11:14.898Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-19T03:11:14.899Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-19T03:12:30.616Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-19T03:12:30.616Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1030
+    },
+    "opp_9cddc5882246faf7": {
+      "id": "opp_9cddc5882246faf7",
+      "fingerprint": "7901a919d20c32c4",
+      "title": "Lecturer",
+      "institution": "Stanford University, Department of Mathematics",
+      "city": null,
+      "country": "United States",
+      "source_url": "https://www.mathjobs.org/jobs/list/29755",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.mathjobs.org/jobs/list/29755",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-19",
+      "content_hash": "sha256:70f1ae29e8a981897974a0ad2f8c8620bb640c3352052ce32dd1a0dd49f73dda",
+      "last_verified_at": "2026-12-19T03:01:11.408Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-19T03:01:20.001Z",
+      "history": [
+        {
+          "at": "2026-12-19T03:01:20.001Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T03:01:20.001Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_84f1beb6374effff": {
+      "id": "opp_84f1beb6374effff",
+      "fingerprint": "3ab910dd517de01f",
+      "title": "Summer Pre-Doctoral Researcher, Center for Computational Mathematics",
+      "institution": "Flatiron Institute, Simons Foundation",
+      "city": null,
+      "country": "United States",
+      "source_url": "https://apply.interfolio.com/197028",
+      "source_list_url": "https://fellowshipsguide.com/category/summer-schools/",
+      "application_url": "https://apply.interfolio.com/197028",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-15T23:59:00-05:00",
+      "content_hash": "sha256:a5cb170f3534b02ffd83a54c781b2a98090accc6bdc68b23a50614f27c76a9e4",
+      "last_verified_at": "2026-12-19T03:01:11.493Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-19T03:01:20.104Z",
+      "history": [
+        {
+          "at": "2026-12-19T03:01:20.104Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T03:01:20.104Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-19T03:11:02.394Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-19T03:11:02.394Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-19T03:12:29.512Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-19T03:12:29.512Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1025
+    },
+    "opp_132b856468ea796b": {
+      "id": "opp_132b856468ea796b",
+      "fingerprint": "17e6c32b15b9bf1a",
+      "title": "2027-28 Robert David Lion Gardiner Foundation / Mellon Foundation Fellowship",
+      "institution": "New-York Historical Society",
+      "city": null,
+      "country": "United States",
+      "source_url": "https://apply.interfolio.com/198516",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://apply.interfolio.com/198516",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-03-07T23:59:00-05:00",
+      "content_hash": "sha256:24eb333a053485f7cf8b91bfb3e5202d9e1a210b2691b6de6e483132a21fe6d4",
+      "last_verified_at": "2026-12-19T03:01:11.579Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-19T03:01:20.207Z",
+      "history": [
+        {
+          "at": "2026-12-19T03:01:20.207Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T03:01:20.207Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-19T03:11:40.362Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-19T03:11:40.363Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-19T03:12:31.711Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-19T03:12:31.712Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1035
+    },
+    "opp_f145ccf18d9b3f0a": {
+      "id": "opp_f145ccf18d9b3f0a",
+      "fingerprint": "9ce6d355cc1ddad3",
+      "title": "Assistant Professor of English",
+      "institution": "University of Michigan-Flint, College of Arts, Sciences and Education",
+      "city": null,
+      "country": "United States",
+      "source_url": "https://apply.interfolio.com/198652",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://apply.interfolio.com/198652",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-28T23:59:00-05:00",
+      "content_hash": "sha256:5df1c8773e394c60428d43f09bc7049361f394dc1bd0930d3955fa028189dfeb",
+      "last_verified_at": "2026-12-19T03:01:11.661Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-19T03:01:20.316Z",
+      "history": [
+        {
+          "at": "2026-12-19T03:01:20.316Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T03:01:20.316Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-19T03:11:15.816Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-19T03:11:15.816Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-19T03:12:31.491Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-19T03:12:31.491Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1034
+    },
+    "opp_0b0fe10a4e638d37": {
+      "id": "opp_0b0fe10a4e638d37",
+      "fingerprint": "38dd154caa46219f",
+      "title": "Senior Lecturer in Design Thinking",
+      "institution": "University of Bristol, Centre for Innovation and Entrepreneurship",
+      "city": "Bristol",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTY352/senior-lecturer-in-design-thinking",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DTY352/senior-lecturer-in-design-thinking",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-10T23:59:00+00:00",
+      "content_hash": "sha256:ea3251e462025047c4978334f13fe2560245cd51c1b3633f51e22077d3e7afdd",
+      "last_verified_at": "2026-12-19T03:03:32.108Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-19T03:03:39.228Z",
+      "history": [
+        {
+          "at": "2026-12-19T03:03:39.228Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T03:03:39.229Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-19T03:10:39.824Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-19T03:10:39.824Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-19T03:12:28.406Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-19T03:12:28.406Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1020
+    },
+    "opp_68e8d1f71544de73": {
+      "id": "opp_68e8d1f71544de73",
+      "fingerprint": "ac41dc61d07c4933",
+      "title": "Future Leaders Fellowship",
+      "institution": "University of Warwick, School of Law",
+      "city": "Coventry",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTX934/future-leaders-fellowship",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.jobs.ac.uk/job/DTX934/future-leaders-fellowship",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-11T12:00:00+00:00",
+      "content_hash": "sha256:410e6da5bda1da675be7e30abac42344b5f251d1f56d70618f1b7a1562b7dc10",
+      "last_verified_at": "2026-12-19T03:03:39.119Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-19T03:03:39.356Z",
+      "history": [
+        {
+          "at": "2026-12-19T03:03:39.356Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T03:03:39.356Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_2a68f2ab5f44263b": {
+      "id": "opp_2a68f2ab5f44263b",
+      "fingerprint": "067846532f113167",
+      "title": "Postdoc in Algebraic Statistics or Combinatorial Algebraic Geometry",
+      "institution": "KTH Royal Institute of Technology, School of Engineering Sciences",
+      "city": null,
+      "country": "Sweden",
+      "source_url": "https://kth.varbi.com/en/what:job/jobID:998915/type:job/where:51/apply:1",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://kth.varbi.com/en/what:job/jobID:998915/type:job/where:51/apply:1",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-29T23:59:00+01:00",
+      "content_hash": "sha256:3c29cb75476f20279debb6db23986cf261079ef209bddddf1884f9b4f807113a",
+      "last_verified_at": "2026-12-19T03:05:22.536Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-19T03:05:28.664Z",
+      "history": [
+        {
+          "at": "2026-12-19T03:05:28.664Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T03:05:28.664Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-19T03:11:03.054Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-19T03:11:03.054Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-19T03:12:30.167Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-19T03:12:30.167Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1028
+    },
+    "opp_8360c47ce00125b8": {
+      "id": "opp_8360c47ce00125b8",
+      "fingerprint": "12eac56ce50c776a",
+      "title": "Postdoctoral studies in RNA Biology and Genomics (scholarship)",
+      "institution": "Karolinska Institutet",
+      "city": "Solna",
+      "country": "Sweden",
+      "source_url": "https://ki.varbi.com/en/what:job/jobID:1001763/",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://ki.varbi.com/en/what:job/jobID:1001763/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-17",
+      "content_hash": "sha256:0c79d017951275acfd1f56b1290848c3062ac583709e551c440a63e36a7a367a",
+      "last_verified_at": "2026-12-19T03:05:28.563Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-19T03:05:28.786Z",
+      "history": [
+        {
+          "at": "2026-12-19T03:05:28.786Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T03:05:28.786Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-19T03:11:02.617Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-19T03:11:02.617Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-19T03:12:29.730Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-19T03:12:29.730Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1026
+    },
+    "opp_1f64143824e7b873": {
+      "id": "opp_1f64143824e7b873",
+      "fingerprint": "6634616671cb64b6",
+      "title": "3rd call 42nd Cycle",
+      "institution": "Politecnico di Milano",
+      "city": null,
+      "country": "Italy",
+      "source_url": "https://www.polimi.it/en/phd/prospective-phd-candidates/admission/calls-and-open-positions",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.polimi.it/en/phd/prospective-phd-candidates/admission/calls-and-open-positions",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-14",
+      "content_hash": "sha256:53dcb9c5af870d5b6d85bb4a41af6caa554b12590cd8bdabb3b8e4fb291d796d",
+      "last_verified_at": "2026-12-19T03:06:06.932Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-19T03:06:07.031Z",
+      "history": [
+        {
+          "at": "2026-12-19T03:06:07.031Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T03:06:07.031Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_63d8f210ab03ce70": {
+      "id": "opp_63d8f210ab03ce70",
+      "fingerprint": "0c35defbca8f9768",
+      "title": "Professor",
+      "institution": "Hokkaido University, Faculty of Fisheries Sciences",
+      "city": null,
+      "country": "Japan",
+      "source_url": "https://www.global.hokudai.ac.jp/jobs/",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.global.hokudai.ac.jp/jobs/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-09T17:00:00+09:00",
+      "content_hash": "sha256:ff108436ab0500d7ceaea0716bba6cefd5b83471263f639884ede0b389d67a1c",
+      "last_verified_at": "2026-12-19T03:06:52.090Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-19T03:06:52.189Z",
+      "history": [
+        {
+          "at": "2026-12-19T03:06:52.189Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-19T03:06:52.190Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
     }
   },
   "seen_urls": {
@@ -71384,7 +72588,35 @@
     "https://fens.org/news-activities/fens-and-societies-calendar/training-event/chet-fkne-summer-school-2027-becoming-a-research-leader-building-and-leading-a-successful-neuroscience-lab": "opp_894b31aac6a6ed45",
     "https://linguistlist.org/issues/37/4112": "opp_1fb519db58f62bfd",
     "https://25mioko.ijppan.pl/en": "opp_1fb519db58f62bfd",
-    "https://sci.osaka-u.ac.jp/en/international-summer-program-isp": "opp_e9f79b54a89d563b"
+    "https://sci.osaka-u.ac.jp/en/international-summer-program-isp": "opp_e9f79b54a89d563b",
+    "https://jobs.ac.uk/job/DTU443/phd-studentship-kings-doctoral-school-for-arts-and-humanities-phd-studentships-2027-28": "opp_ad41110cf92402ef",
+    "https://kcl.ac.uk/artshums/doctoral-school/arts-humanities-studentships": "opp_ad41110cf92402ef",
+    "https://jobs.ac.uk/job/DTZ536/fully-funded-phd-studentships-2027": "opp_e3a24d0215c709ff",
+    "https://qub.ac.uk/Study/postgraduate/research-degrees/dfe-funded-studentships": "opp_e3a24d0215c709ff",
+    "https://jobs.ac.uk/job/DTP620/phd-internship-programme": "opp_bd5e232f99ebd8c1",
+    "https://bankofengland.co.uk/careers/future-talent/phds": "opp_bd5e232f99ebd8c1",
+    "https://jobs.ac.uk/job/DTY746/associate-professor-of-engineering-mechanical-engineering": "opp_6f33524dc30be533",
+    "https://eng.ox.ac.uk/jobs": "opp_6f33524dc30be533",
+    "https://jobs.ac.uk/job/DTZ490/postdoctoral-research-associate": "opp_42b1a2cefc9ed9a3",
+    "https://su.varbi.com/en/what:job/jobID:998848": "opp_97767dc23223605d",
+    "https://uu.varbi.com/en/what:job/jobID:1000589": "opp_9c87b9caca5820be",
+    "https://lu.varbi.com/en/what:job/jobID:989787/type:job/where:4/apply:1": "opp_2c959746b334f361",
+    "https://jobs.ac.uk/job/DTX397/senior-laboratory-research-scientist-screening-and-automated-science-stp": "opp_81d38a4a91a2fffc",
+    "https://crick.ac.uk/careers-study/vacancies/2026-12-08-senior-laboratory-research-scientist-screening-and-automated-science-stp": "opp_81d38a4a91a2fffc",
+    "https://uu.varbi.com/en/what:job/jobID:1000266": "opp_f142534fc5a16056",
+    "https://ischool.utoronto.ca/jobsite": "opp_74618cdb9a2bd615",
+    "https://jobs.utoronto.ca/go/Librarian-Opportunities/2678017": "opp_74618cdb9a2bd615",
+    "https://apply.interfolio.com/198597": "opp_44bfd7fd459e3348",
+    "https://mathjobs.org/jobs/list/29755": "opp_9cddc5882246faf7",
+    "https://apply.interfolio.com/197028": "opp_84f1beb6374effff",
+    "https://apply.interfolio.com/198516": "opp_132b856468ea796b",
+    "https://apply.interfolio.com/198652": "opp_f145ccf18d9b3f0a",
+    "https://jobs.ac.uk/job/DTY352/senior-lecturer-in-design-thinking": "opp_0b0fe10a4e638d37",
+    "https://jobs.ac.uk/job/DTX934/future-leaders-fellowship": "opp_68e8d1f71544de73",
+    "https://kth.varbi.com/en/what:job/jobID:998915/type:job/where:51/apply:1": "opp_2a68f2ab5f44263b",
+    "https://ki.varbi.com/en/what:job/jobID:1001763": "opp_8360c47ce00125b8",
+    "https://polimi.it/en/phd/prospective-phd-candidates/admission/calls-and-open-positions": "opp_1f64143824e7b873",
+    "https://global.hokudai.ac.jp/jobs": "opp_63d8f210ab03ce70"
   },
-  "last_offer_number": 1019
+  "last_offer_number": 1035
 }

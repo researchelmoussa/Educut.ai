@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "internship",
+  "title": {
+    "value": "PhD Internship Programme",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTP620/phd-internship-programme",
+    "evidence_quote": "Search-result summary, not verbatim page text: PhD Internship Programme at Bank of England"
+  },
+  "institution": {
+    "name": "Bank of England",
+    "website": "https://www.bankofengland.co.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.bankofengland.co.uk/careers/future-talent/phds",
+  "source_url": "https://www.jobs.ac.uk/job/DTP620/phd-internship-programme",
+  "source_list_url": "https://fellowshipsguide.com/category/internships/",
+  "location": {
+    "city": null,
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Economics and policy research",
+  "seniority": "PhD students",
+  "qualifications": [
+    "PhD student",
+    "Must be based in the UK during the internship"
+  ],
+  "skills": [],
+  "description_short": "The Bank of England's PhD Internship Programme is aimed at PhD students who want to do policy-relevant research and see what working in a policy institution is like. Interns must be based in the UK.",
+  "published_at": {
+    "value": "2026-12-14",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTP620/phd-internship-programme",
+    "evidence_quote": "Search-result summary, not verbatim page text: PhD Internship Programme, Bank of England: PhD-level, based in London, Leeds or hybrid, closes 11th January 2027. [jobs.ac.uk listing] placed on 14 December 2026."
+  },
+  "deadline": {
+    "value": "2027-01-11T12:00:00+00:00",
+    "timezone": "Europe/London",
+    "evidence_url": "https://www.bankofengland.co.uk/careers/future-talent/phds",
+    "evidence_quote": "Search-result summary, not verbatim page text: The Bank of England's official careers page says applications for 2027 opportunities close at 12pm (midday) GMT on Monday 11 January 2027."
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official Bank of England PhDs page (seen in search results): applications for 2027 opportunities close 12pm GMT on 11 January 2027",
+    "jobs.ac.uk listing placed 2026-12-14, closes 2027-01-11",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the page and application form could not be fetched from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "jobs.ac.uk says the role is open to UK students; eligibility for non-UK students not confirmed",
+    "City not fixed: the listing mentions London, Leeds or hybrid; left null",
+    "City not stated in the evidence seen; left null"
+  ],
+  "discovered_at": "2026-12-19T09:00:00Z",
+  "last_verified_at": "2026-12-19T02:55:57.218Z",
+  "id": "opp_bd5e232f99ebd8c1",
+  "fingerprint": "ddb82e4507e6af01",
+  "content_hash": "sha256:2feaff8e64181e8b039ad6854db3305b1a2b8b3a1d58a74d4361ce62fdc66839"
+}

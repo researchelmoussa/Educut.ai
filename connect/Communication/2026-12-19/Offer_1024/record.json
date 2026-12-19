@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "phd",
+  "title": {
+    "value": "PhD student in Scientific Computing focusing on Mixed-Precision and Energy-Efficient Algorithms",
+    "evidence_url": "https://uu.varbi.com/en/what:job/jobID:1000589/",
+    "evidence_quote": "Search-result summary, not verbatim page text: PhD student in Scientific Computing focusing on Mixed-Precision and Energy-Efficient Algorithms"
+  },
+  "institution": {
+    "name": "Uppsala University, Department of Information Technology",
+    "website": "https://www.uu.se",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://uu.varbi.com/en/what:job/jobID:1000589/",
+  "source_url": "https://uu.varbi.com/en/what:job/jobID:1000589/",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": "Uppsala",
+    "country": "Sweden",
+    "country_code": "SE"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Scientific Computing",
+  "seniority": "Doctoral student",
+  "qualifications": [
+    "Master's degree in applied mathematics, engineering physics, high-performance computing or similar, or equivalent knowledge",
+    "Experience in scientific programming",
+    "Good English"
+  ],
+  "skills": [
+    "Numerical linear algebra",
+    "Numerical analysis",
+    "High-performance computing"
+  ],
+  "description_short": "Doctoral position in Uppsala University's Division of Scientific Computing within the SPARC project, which develops energy-aware sparse iterative solvers that treat numerical precision as adjustable. Requires a relevant Master's degree, scientific programming experience and good English.",
+  "published_at": {
+    "value": "2026-12-10",
+    "evidence_url": "https://uu.varbi.com/en/what:job/jobID:1000589/",
+    "evidence_quote": "Search-result summary, not verbatim page text: Uppsala University (scientific computing): Published: 10.Dec.2026 · Last application date: 15.Jan.2027"
+  },
+  "deadline": {
+    "value": "2027-01-15",
+    "timezone": "Europe/Stockholm",
+    "evidence_url": "https://uu.varbi.com/en/what:job/jobID:1000589/",
+    "evidence_quote": "Search-result summary, not verbatim page text: It is a 100% temporary position in Uppsala. The posting lists a last application date of 15 January 2027 and reference number UFV-PA 2026/3995."
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official Varbi posting (seen in search results): published 2026-12-10, last application date 2027-01-15",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the page and application form could not be fetched from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified"
+  ],
+  "discovered_at": "2026-12-19T09:00:00Z",
+  "last_verified_at": "2026-12-19T02:55:57.543Z",
+  "id": "opp_9c87b9caca5820be",
+  "fingerprint": "1290ad2ee1d88f81",
+  "content_hash": "sha256:5682de63f30a0deb5eacabc7eb53291c34fd9bca1046e6cbdcc435e4ec44f904"
+}
