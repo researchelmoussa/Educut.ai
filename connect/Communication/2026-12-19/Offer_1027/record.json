@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "phd",
+  "title": {
+    "value": "PhD Studentship: King's Doctoral School for Arts & Humanities PhD Studentships 2027/28",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU443/phd-studentship-kings-doctoral-school-for-arts-and-humanities-phd-studentships-2027-28",
+    "evidence_quote": "Search-result summary, not verbatim page text: PhD Studentship: King's Doctoral School for Arts & Humanities PhD Studentships 2027/28 at King's College London"
+  },
+  "institution": {
+    "name": "King's College London",
+    "website": "https://www.kcl.ac.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.kcl.ac.uk/artshums/doctoral-school/arts-humanities-studentships",
+  "source_url": "https://www.jobs.ac.uk/job/DTU443/phd-studentship-kings-doctoral-school-for-arts-and-humanities-phd-studentships-2027-28",
+  "source_list_url": "https://fellowshipsguide.com/category/scholarships/",
+  "location": {
+    "city": null,
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Arts and Humanities",
+  "seniority": "Doctoral applicants",
+  "qualifications": [
+    "Supervisor's agreement secured before applying",
+    "Apply through King's Apply using code AHOPEN27, plus the studentship application form"
+  ],
+  "skills": [],
+  "description_short": "King's College London's Doctoral School for Arts & Humanities runs a studentship competition covering PhD programmes across the Faculty of Arts and Humanities. Applicants apply through King's Apply using code AHOPEN27 after securing a supervisor's agreement.",
+  "published_at": {
+    "value": "2026-12-01",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTU443/phd-studentship-kings-doctoral-school-for-arts-and-humanities-phd-studentships-2027-28",
+    "evidence_quote": "Search-result summary, not verbatim page text: jobs.ac.uk listing DTU443 for the King's Doctoral School for Arts & Humanities PhD Studentships 2027/28 gives a placed date of 1 December 2026 and a closing date of 29 January 2027."
+  },
+  "deadline": {
+    "value": "2027-01-29T17:00:00+00:00",
+    "timezone": "Europe/London",
+    "evidence_url": "https://www.kcl.ac.uk/artshums/doctoral-school/arts-humanities-studentships",
+    "evidence_quote": "Search-result summary, not verbatim page text: The King's page gives the deadline as 5pm GMT on that date [29 January 2027] and says outcomes are expected in mid-April 2027. Application deadline: 29 January 2027, 5pm (GMT)."
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "jobs.ac.uk listing placed 2026-12-01, closes 2027-01-29",
+    "King's Arts & Humanities Studentships page (seen in search results) gives 5pm GMT on 29 January 2027",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the page and application form could not be fetched from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "The funding-code route (AHOPEN27) was reported from the King's page via search summary; confirm on the live page",
+    "City not confirmed in the listing summary",
+    "City not stated in the evidence seen; left null"
+  ],
+  "discovered_at": "2026-12-19T09:00:00Z",
+  "last_verified_at": "2026-12-19T03:08:02.384Z",
+  "id": "opp_ad41110cf92402ef",
+  "fingerprint": "7de0a8913c33cc6e",
+  "content_hash": "sha256:2294f3460a3744a6445c41a38caec544d222ee555c00211fcdb2f0eecb98cf1f"
+}
