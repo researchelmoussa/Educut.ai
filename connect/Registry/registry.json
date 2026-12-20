@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-19T03:12:31.712Z",
+  "updated_at": "2026-12-20T03:05:59.214Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -15989,7 +15989,7 @@
       "deadline": "2026-12-18",
       "content_hash": "sha256:67c0f559100de96c2837168e3fb1c8476ce3824d4f470fbcc1eef134234330aa",
       "last_verified_at": "2026-10-25T03:02:56.196Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-25T03:03:06.025Z",
       "history": [
         {
@@ -16033,6 +16033,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-20T02:51:01.454Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-18 passed"
         }
       ],
       "offer_number": 207
@@ -32159,7 +32166,7 @@
       "deadline": "2026-12-18",
       "content_hash": "sha256:0e0bf75fcd4e735d2337e6bf878d2db10040dc0832d0da3b40eb7255debafcc3",
       "last_verified_at": "2026-11-08T03:04:38.556Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-08T03:04:38.725Z",
       "history": [
         {
@@ -32203,6 +32210,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-20T02:51:01.455Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-18 passed"
         }
       ],
       "offer_number": 458
@@ -42515,7 +42529,7 @@
       "deadline": "2026-12-18",
       "content_hash": "sha256:fded3dc2222ad1e9110e2dfbfa5125d60b18fa139141069b6968af9c13f4366d",
       "last_verified_at": "2026-11-16T03:03:20.692Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-16T03:03:20.814Z",
       "history": [
         {
@@ -42559,6 +42573,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-20T02:51:01.455Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-18 passed"
         }
       ],
       "offer_number": 593
@@ -44880,7 +44901,7 @@
       "deadline": "2026-12-18",
       "content_hash": "sha256:8daf0e699dd6b4577065390a38a207f890c3cc850f656586f5589126020affd9",
       "last_verified_at": "2026-11-18T02:53:44.756Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-18T02:53:44.904Z",
       "history": [
         {
@@ -44924,6 +44945,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-20T02:51:01.455Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-18 passed"
         }
       ],
       "offer_number": 642
@@ -49486,7 +49514,7 @@
       "deadline": "2026-12-18",
       "content_hash": "sha256:60d326cc28c3e8a19339baa9db84b8eb211293108caf737f4bc1cee0adeca8e8",
       "last_verified_at": "2026-11-20T03:07:06.425Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-20T03:07:06.605Z",
       "history": [
         {
@@ -49530,6 +49558,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-20T02:51:01.455Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-18 passed"
         }
       ],
       "offer_number": 692
@@ -52215,7 +52250,7 @@
       "deadline": "2026-12-18",
       "content_hash": "sha256:ab1b76c6399cd31d02d7b1dd9fd686ec7652935ca8e7fc72d424085b951024e9",
       "last_verified_at": "2026-11-22T03:11:38.963Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-22T03:09:04.805Z",
       "history": [
         {
@@ -52266,6 +52301,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-20T02:51:01.455Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-18 passed"
         }
       ],
       "offer_number": 736
@@ -52284,7 +52326,7 @@
       "deadline": "2026-12-18",
       "content_hash": "sha256:a6fb163c1e6766e3656b7217a05103aefe57fc0965d6240115424c18d445cd80",
       "last_verified_at": "2026-11-22T03:11:38.498Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-22T03:09:05.372Z",
       "history": [
         {
@@ -52335,6 +52377,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-20T02:51:01.455Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-18 passed"
         }
       ],
       "offer_number": 735
@@ -71193,6 +71242,289 @@
           "reason": "application_status=OPEN_LIKELY"
         }
       ]
+    },
+    "opp_4186a4d2cd4e01c9": {
+      "id": "opp_4186a4d2cd4e01c9",
+      "fingerprint": "0ac361211413845b",
+      "title": "PhD Position Digital Twin Classic/Quantum Networks",
+      "institution": "University of Amsterdam (UvA)",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/nl/jobs/366394/phd-position-digital-twin-classicquantum-networks",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.academictransfer.com/nl/jobs/366394/phd-position-digital-twin-classicquantum-networks",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:2e670872b23e0d46d1d14328c171f1e712ac3afcb44235ccc39e59cbcdb13bb2",
+      "last_verified_at": "2026-12-20T02:59:13.394Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-20T02:59:17.093Z",
+      "history": [
+        {
+          "at": "2026-12-20T02:59:17.093Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-20T02:59:17.093Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-20T03:05:20.701Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-20T03:05:20.701Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-20T03:05:58.500Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-20T03:05:58.500Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1037
+    },
+    "opp_4aa2faa44e14c024": {
+      "id": "opp_4aa2faa44e14c024",
+      "fingerprint": "53a0783bf638677a",
+      "title": "Computational Postdoctoral Position (m/f/d)",
+      "institution": "Max Planck Institute of Immunobiology and Epigenetics",
+      "city": "Freiburg",
+      "country": "Germany",
+      "source_url": "https://mpg.de/27150435/computational-postdoctoral-position-858",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://mpg.de/27150435/computational-postdoctoral-position-858",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:9fed5d1612979009bec5c75e42010e2a9a54dd658b62885723597200df9b8eac",
+      "last_verified_at": "2026-12-20T02:59:13.483Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-20T02:59:17.201Z",
+      "history": [
+        {
+          "at": "2026-12-20T02:59:17.201Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-20T02:59:17.202Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-20T03:05:20.819Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-20T03:05:20.819Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-20T03:05:58.843Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-20T03:05:58.843Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1038
+    },
+    "opp_79b48231ef70f5c0": {
+      "id": "opp_79b48231ef70f5c0",
+      "fingerprint": "ec38bf4b203f3b0a",
+      "title": "Data Analysis Expert (Ref. CF/26/07)",
+      "institution": "Institute for Research in Biomedicine (IRB Barcelona)",
+      "city": "Barcelona",
+      "country": "Spain",
+      "source_url": "https://recruitment.irbbarcelona.org/jobs/8849137-data-analysis-expert-ref-cf-26-07",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://recruitment.irbbarcelona.org/jobs/8849137-data-analysis-expert-ref-cf-26-07",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-25",
+      "content_hash": "sha256:e810d1c32b6b0e303b662170455011363426b01bcd53ab48eb5b30a8f7317b88",
+      "last_verified_at": "2026-12-20T02:59:13.563Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-20T02:59:17.314Z",
+      "history": [
+        {
+          "at": "2026-12-20T02:59:17.314Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-20T02:59:17.314Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-20T03:05:20.579Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-20T03:05:20.579Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-20T03:05:58.174Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-20T03:05:58.174Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1036
+    },
+    "opp_4e9645d7fc7f0ff6": {
+      "id": "opp_4e9645d7fc7f0ff6",
+      "fingerprint": "abb76a1b04d79ee0",
+      "title": "National Library of Australia Fellowships",
+      "institution": "National Library of Australia (NLA)",
+      "city": null,
+      "country": "Australia",
+      "source_url": "https://www.library.gov.au/news-media/fellowships-2028-supporting-research-and-inquiry",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.library.gov.au/research/fellowships-and-scholarships/national-library-australia-fellowships",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-08T17:00:00+11:00",
+      "content_hash": "sha256:32f5ceb4fe49b6ffc76f160192dcb5e6518986d581c9d2531844ca7776f819a3",
+      "last_verified_at": "2026-12-20T03:05:47.505Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-20T03:02:38.033Z",
+      "history": [
+        {
+          "at": "2026-12-20T03:02:38.034Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-20T03:02:38.034Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-20T03:05:20.935Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-20T03:05:20.935Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-20T03:05:47.605Z",
+          "from": "UNDER_REVIEW",
+          "to": "UNDER_REVIEW",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-20T03:05:47.605Z",
+          "from": "UNDER_REVIEW",
+          "to": "NEEDS_REVIEW",
+          "actor": "opportunity-scout",
+          "reason": "source record changed after content was generated"
+        },
+        {
+          "at": "2026-12-20T03:05:47.700Z",
+          "from": "NEEDS_REVIEW",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "re-verified after removing round-year wording from description_short"
+        },
+        {
+          "at": "2026-12-20T03:05:58.983Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-20T03:05:58.983Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-20T03:05:59.214Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-20T03:05:59.214Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1039
     }
   },
   "seen_urls": {
@@ -72616,7 +72948,12 @@
     "https://kth.varbi.com/en/what:job/jobID:998915/type:job/where:51/apply:1": "opp_2a68f2ab5f44263b",
     "https://ki.varbi.com/en/what:job/jobID:1001763": "opp_8360c47ce00125b8",
     "https://polimi.it/en/phd/prospective-phd-candidates/admission/calls-and-open-positions": "opp_1f64143824e7b873",
-    "https://global.hokudai.ac.jp/jobs": "opp_63d8f210ab03ce70"
+    "https://global.hokudai.ac.jp/jobs": "opp_63d8f210ab03ce70",
+    "https://academictransfer.com/nl/jobs/366394/phd-position-digital-twin-classicquantum-networks": "opp_4186a4d2cd4e01c9",
+    "https://mpg.de/27150435/computational-postdoctoral-position-858": "opp_4aa2faa44e14c024",
+    "https://recruitment.irbbarcelona.org/jobs/8849137-data-analysis-expert-ref-cf-26-07": "opp_79b48231ef70f5c0",
+    "https://library.gov.au/news-media/fellowships-2028-supporting-research-and-inquiry": "opp_4e9645d7fc7f0ff6",
+    "https://library.gov.au/research/fellowships-and-scholarships/national-library-australia-fellowships": "opp_4e9645d7fc7f0ff6"
   },
-  "last_offer_number": 1035
+  "last_offer_number": 1039
 }
