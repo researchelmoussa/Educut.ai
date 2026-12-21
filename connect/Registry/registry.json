@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-20T03:05:59.214Z",
+  "updated_at": "2026-12-21T03:07:03.898Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -28135,7 +28135,7 @@
       "deadline": "2026-12-20T23:59:00+01:00",
       "content_hash": "sha256:c657b6ac6ba1756c6159334bac2bbaee8d47477dfda4ee06781f262ee5c73282",
       "last_verified_at": "2026-11-04T05:50:30.937Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-04T05:50:31.070Z",
       "history": [
         {
@@ -28179,6 +28179,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-21T02:50:16.036Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-20T23:59:00+01:00 passed"
         }
       ],
       "offer_number": 398
@@ -71525,6 +71532,258 @@
         }
       ],
       "offer_number": 1039
+    },
+    "opp_21ce7a7099320db1": {
+      "id": "opp_21ce7a7099320db1",
+      "fingerprint": "ae2a8876bae247eb",
+      "title": "Doctoral Research Fellowship in Asian Studies",
+      "institution": "University of Oslo, Department of Culture, Religion, Asian and Middle Eastern Studies",
+      "city": null,
+      "country": "Norway",
+      "source_url": "https://www.jobbnorge.no/en/available-jobs/job/312525/doctoral-research-fellowship-in-asian-studies",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.jobbnorge.no/en/available-jobs/job/312525/doctoral-research-fellowship-in-asian-studies",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-14",
+      "content_hash": "sha256:543c79bf4719f817a904fd664964595e1c6f417f5f06488bce3f849a6c544068",
+      "last_verified_at": "2026-12-21T02:57:27.827Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-21T02:57:29.780Z",
+      "history": [
+        {
+          "at": "2026-12-21T02:57:29.780Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-21T02:57:29.781Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-21T03:06:44.615Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-21T03:06:44.615Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-21T03:07:03.620Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-21T03:07:03.620Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1041
+    },
+    "opp_ff71f17ce4f34668": {
+      "id": "opp_ff71f17ce4f34668",
+      "fingerprint": "62599df811a19993",
+      "title": "Govern For America Fellowship",
+      "institution": "Govern For America",
+      "city": null,
+      "country": "United States",
+      "source_url": "https://www.govforamerica.org/faqs-fellows",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.govforamerica.org/how-to-apply-fellows",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-05",
+      "content_hash": "sha256:ea46ec9906a095c4bcf848cb6e011757a56adcf737628b2fc706bfb6d4f4675a",
+      "last_verified_at": "2026-12-21T02:57:39.570Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-21T02:57:39.694Z",
+      "history": [
+        {
+          "at": "2026-12-21T02:57:39.694Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-21T02:57:39.694Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-21T03:06:44.374Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-21T03:06:44.374Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-21T03:07:03.344Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-21T03:07:03.345Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1040
+    },
+    "opp_a46c2d62ed70aeda": {
+      "id": "opp_a46c2d62ed70aeda",
+      "fingerprint": "74c45060b2336a66",
+      "title": "PhD Position F/M AI Agents and Privacy — Planning and Decision-Making with a Minimum of Personal Data",
+      "institution": "Inria (Centre Inria de Saclay, PETSCRAFT team)",
+      "city": "Palaiseau",
+      "country": "France",
+      "source_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10766",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://jobs.inria.fr/public/classic/en/offres/2026-10766",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-28",
+      "content_hash": "sha256:bbcb6216ced92f4850f34863098135d1d803baaca24f599d425bfa833cde3a2f",
+      "last_verified_at": "2026-12-21T02:59:19.328Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-21T02:59:19.445Z",
+      "history": [
+        {
+          "at": "2026-12-21T02:59:19.445Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-21T02:59:19.445Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_eea4691649999af7": {
+      "id": "opp_eea4691649999af7",
+      "fingerprint": "e386d512850ac778",
+      "title": "Research Fellowship in Science 2027",
+      "institution": "Girton College, University of Cambridge",
+      "city": null,
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DTX466/research-fellowship-in-science-2027",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.jobs.ac.uk/job/DTX466/research-fellowship-in-science-2027",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-11",
+      "content_hash": "sha256:fe9b030fd718c193f200347069154ba955e159f8f7f5bc81e655ed5b0f6b14cc",
+      "last_verified_at": "2026-12-21T03:01:13.501Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-21T03:01:13.632Z",
+      "history": [
+        {
+          "at": "2026-12-21T03:01:13.632Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-21T03:01:13.632Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_7885f58fb92067b1": {
+      "id": "opp_7885f58fb92067b1",
+      "fingerprint": "845a96848a169d24",
+      "title": "Doctoral Researcher (AI-Driven Design of Energy-Efficient RF Circuits)",
+      "institution": "Tampere University, TIMES group",
+      "city": null,
+      "country": "Finland",
+      "source_url": "https://tuni.rekrytointi.com/paikat/?jgid=3&jid=3237&o=A_RJ",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://tuni.rekrytointi.com/paikat/?jgid=3&jid=3237&o=A_RJ",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-15",
+      "content_hash": "sha256:716752ea06f965c514e9081f40d7c1b1ad9c26b9ca24e3665ecd9b774567b33f",
+      "last_verified_at": "2026-12-21T03:02:28.711Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-21T03:02:28.840Z",
+      "history": [
+        {
+          "at": "2026-12-21T03:02:28.840Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-21T03:02:28.840Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-21T03:06:44.869Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-21T03:06:44.869Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-21T03:07:03.898Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-21T03:07:03.898Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1042
     }
   },
   "seen_urls": {
@@ -72953,7 +73212,13 @@
     "https://mpg.de/27150435/computational-postdoctoral-position-858": "opp_4aa2faa44e14c024",
     "https://recruitment.irbbarcelona.org/jobs/8849137-data-analysis-expert-ref-cf-26-07": "opp_79b48231ef70f5c0",
     "https://library.gov.au/news-media/fellowships-2028-supporting-research-and-inquiry": "opp_4e9645d7fc7f0ff6",
-    "https://library.gov.au/research/fellowships-and-scholarships/national-library-australia-fellowships": "opp_4e9645d7fc7f0ff6"
+    "https://library.gov.au/research/fellowships-and-scholarships/national-library-australia-fellowships": "opp_4e9645d7fc7f0ff6",
+    "https://jobbnorge.no/en/available-jobs/job/312525/doctoral-research-fellowship-in-asian-studies": "opp_21ce7a7099320db1",
+    "https://govforamerica.org/faqs-fellows": "opp_ff71f17ce4f34668",
+    "https://govforamerica.org/how-to-apply-fellows": "opp_ff71f17ce4f34668",
+    "https://jobs.inria.fr/public/classic/en/offres/2026-10766": "opp_a46c2d62ed70aeda",
+    "https://jobs.ac.uk/job/DTX466/research-fellowship-in-science-2027": "opp_eea4691649999af7",
+    "https://tuni.rekrytointi.com/paikat?jgid=3&jid=3237&o=A_RJ": "opp_7885f58fb92067b1"
   },
-  "last_offer_number": 1039
+  "last_offer_number": 1042
 }
