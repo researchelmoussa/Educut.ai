@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "phd",
+  "title": {
+    "value": "1 PhD position in MSCA Doctoral Network - AI-based state of health and state of charge prediction with techno-economic optimization",
+    "evidence_url": "https://euraxess.ec.europa.eu/jobs/488185",
+    "evidence_quote": "Search-result summary, not verbatim page text: 1 PhD position in MSCA Doctoral Network - AI-based state of health and state of charge prediction with techno-economic optimization (EURAXESS listing title, Politecnico di Torino)."
+  },
+  "institution": {
+    "name": "Politecnico di Torino",
+    "website": "https://www.polito.it",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://euraxess.ec.europa.eu/jobs/488185",
+  "source_url": "https://euraxess.ec.europa.eu/jobs/488185",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": null,
+    "country": "Italy",
+    "country_code": "IT"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Battery modelling; artificial intelligence; techno-economic optimisation",
+  "seniority": "Doctoral candidate",
+  "qualifications": [
+    "Applicants must not already possess a doctoral degree at the date of recruitment"
+  ],
+  "skills": [],
+  "description_short": "Doctoral position in the TRAIN-FAST Marie Skłodowska-Curie Doctoral Network at Politecnico di Torino's Department of Control and Computer Engineering, developing hybrid AI models that predict battery state of health and state of charge under ultra-fast charging, integrated with techno-economic models.",
+  "published_at": {
+    "value": "2026-12-16",
+    "evidence_url": "https://euraxess.ec.europa.eu/jobs/488185",
+    "evidence_quote": "Search-result summary, not verbatim page text: Politecnico di Torino (posted 16 December 2026): a PhD position in an MSCA Doctoral Network on AI-based state of health and state of charge prediction."
+  },
+  "deadline": {
+    "value": "2027-02-05",
+    "timezone": "Europe/Rome",
+    "evidence_url": "https://euraxess.ec.europa.eu/jobs/488185",
+    "evidence_quote": "Search-result summary, not verbatim page text: The application deadline is 5 Feb 2027 at 23:59 (Europe/Rome)."
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "EURAXESS listing 488185 seen in search results: posted 16 December 2026, application deadline 5 Feb 2027 23:59 (Europe/Rome)",
+    "PhDFinder listing dated 2026-12-17 gives the same deadline (5 February 2027, 23:59 Europe/Rome)",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the page and application form could not be fetched from this environment (egress proxy refused the host)"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) and the official host were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "City not stated in the evidence seen; left null",
+    "MSCA Doctoral Network mobility eligibility rules likely apply; not confirmed from the page",
+    "Deadline 23:59 Europe/Rome; value recorded as date only",
+    "Run in collaboration with Cardiff University per search summary; details not verified"
+  ],
+  "discovered_at": "2026-12-23T02:57:18Z",
+  "last_verified_at": "2026-12-23T02:57:23.940Z",
+  "id": "opp_3503a91832a8fe10",
+  "fingerprint": "d2b5f4009ffe1b62",
+  "content_hash": "sha256:db8cb23cd6daa6f0b68ebd9119df7d467e7ae9dac1ad1d57bc5c108f1f54b870"
+}
