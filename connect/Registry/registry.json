@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21T03:07:03.898Z",
+  "updated_at": "2026-12-23T03:02:43.707Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -10340,7 +10340,7 @@
       "deadline": "2026-12-21",
       "content_hash": "sha256:3be6fafa513fe66df5d3a99b5fe968a637a92e9026fd92845a44826c5886ea0f",
       "last_verified_at": "2026-10-21T01:59:21.909Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-21T01:59:31.312Z",
       "history": [
         {
@@ -10384,6 +10384,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-23T02:49:46.285Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-21 passed"
         }
       ],
       "offer_number": 126
@@ -27266,7 +27273,7 @@
       "deadline": "2026-12-20",
       "content_hash": "sha256:4efcd9a5637c8161d4efd0393b60208eaf98321ad6b49b6bb371601b045711f7",
       "last_verified_at": "2026-11-02T03:15:41.473Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-02T03:15:54.003Z",
       "history": [
         {
@@ -27310,6 +27317,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-22T02:49:40.401Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-20 passed"
         }
       ],
       "offer_number": 385
@@ -40916,7 +40930,7 @@
       "deadline": "2026-12-20",
       "content_hash": "sha256:c0a559108fbc0da85c39b19d7b3584bb506cb33ea65dbcd394ae16823e2e69b5",
       "last_verified_at": "2026-11-15T03:05:15.874Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-15T03:05:20.678Z",
       "history": [
         {
@@ -40960,6 +40974,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-22T02:49:40.401Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-20 passed"
         }
       ],
       "offer_number": 569
@@ -51361,7 +51382,7 @@
       "deadline": "2026-12-20",
       "content_hash": "sha256:5d8e5459297aa259684f78dbe9560a5c63cc8ed349f618c77ff0215cf1774b1b",
       "last_verified_at": "2026-11-22T03:01:21.969Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-22T03:01:22.320Z",
       "history": [
         {
@@ -51405,6 +51426,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-22T02:49:40.402Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-20 passed"
         }
       ],
       "offer_number": 737
@@ -71784,6 +71812,163 @@
         }
       ],
       "offer_number": 1042
+    },
+    "opp_3503a91832a8fe10": {
+      "id": "opp_3503a91832a8fe10",
+      "fingerprint": "d2b5f4009ffe1b62",
+      "title": "1 PhD position in MSCA Doctoral Network - AI-based state of health and state of charge prediction with techno-economic optimization",
+      "institution": "Politecnico di Torino",
+      "city": null,
+      "country": "Italy",
+      "source_url": "https://euraxess.ec.europa.eu/jobs/488185",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://euraxess.ec.europa.eu/jobs/488185",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-05",
+      "content_hash": "sha256:db8cb23cd6daa6f0b68ebd9119df7d467e7ae9dac1ad1d57bc5c108f1f54b870",
+      "last_verified_at": "2026-12-23T02:57:23.940Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-23T02:57:27.847Z",
+      "history": [
+        {
+          "at": "2026-12-23T02:57:27.847Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-23T02:57:27.848Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-23T03:02:39.515Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-23T03:02:39.515Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-23T03:02:43.707Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-23T03:02:43.707Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1044
+    },
+    "opp_b14cb710d1bac303": {
+      "id": "opp_b14cb710d1bac303",
+      "fingerprint": "2869cb1df06c500a",
+      "title": "New methods to non-invasively monitor organisms and the presence of marine litter and its fate",
+      "institution": "CNR-ISMAR (Institute of Marine Sciences, National Research Council of Italy)",
+      "city": "Venice",
+      "country": "Italy",
+      "source_url": "https://euraxess.ec.europa.eu/jobs/486481",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://euraxess.ec.europa.eu/jobs/486481",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-15",
+      "content_hash": "sha256:06697ef45ab261abce4c9df682323201f0d1dac6f586a185cee4efcfb0ec57a3",
+      "last_verified_at": "2026-12-23T02:57:24.038Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-23T02:57:28.020Z",
+      "history": [
+        {
+          "at": "2026-12-23T02:57:28.020Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-23T02:57:28.020Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_96710cfbfeced1ec": {
+      "id": "opp_96710cfbfeced1ec",
+      "fingerprint": "b176e8087b3b3a29",
+      "title": "Postdoc in Multiphase CFD and Physics-Integrated Data-Driven Modelling for CO₂-to-Protein Bioreactors",
+      "institution": "Aarhus University, Department of Mechanical and Production Engineering",
+      "city": "Aarhus",
+      "country": "Denmark",
+      "source_url": "https://www.jobs.ac.uk/job/DUA456/postdoc-in-multiphase-cfd-and-physics-integrated-data-driven-modelling-for-co-to-protein-bioreactors",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://www.au.dk/om/stillinger/job/postdoc-in-multiphase-cfd-and-physics-integrated-data-driven-modelling-for-co2-to-protein-bioreactors",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:696e9e50af9c0d3a2b1c095e4b88ce0dba4f75391ed548b87f1a6681b54987a9",
+      "last_verified_at": "2026-12-23T02:57:24.134Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-23T02:57:28.188Z",
+      "history": [
+        {
+          "at": "2026-12-23T02:57:28.188Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-23T02:57:28.188Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-23T03:02:39.386Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-23T03:02:39.386Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-23T03:02:43.560Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-23T03:02:43.560Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1043
     }
   },
   "seen_urls": {
@@ -73218,7 +73403,11 @@
     "https://govforamerica.org/how-to-apply-fellows": "opp_ff71f17ce4f34668",
     "https://jobs.inria.fr/public/classic/en/offres/2026-10766": "opp_a46c2d62ed70aeda",
     "https://jobs.ac.uk/job/DTX466/research-fellowship-in-science-2027": "opp_eea4691649999af7",
-    "https://tuni.rekrytointi.com/paikat?jgid=3&jid=3237&o=A_RJ": "opp_7885f58fb92067b1"
+    "https://tuni.rekrytointi.com/paikat?jgid=3&jid=3237&o=A_RJ": "opp_7885f58fb92067b1",
+    "https://euraxess.ec.europa.eu/jobs/488185": "opp_3503a91832a8fe10",
+    "https://euraxess.ec.europa.eu/jobs/486481": "opp_b14cb710d1bac303",
+    "https://jobs.ac.uk/job/DUA456/postdoc-in-multiphase-cfd-and-physics-integrated-data-driven-modelling-for-co-to-protein-bioreactors": "opp_96710cfbfeced1ec",
+    "https://au.dk/om/stillinger/job/postdoc-in-multiphase-cfd-and-physics-integrated-data-driven-modelling-for-co2-to-protein-bioreactors": "opp_96710cfbfeced1ec"
   },
-  "last_offer_number": 1042
+  "last_offer_number": 1044
 }
