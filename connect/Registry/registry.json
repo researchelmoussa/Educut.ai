@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-23T03:02:43.707Z",
+  "updated_at": "2026-12-25T03:01:57.069Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -24564,7 +24564,7 @@
       "deadline": "2026-12-23T12:00:00-03:00",
       "content_hash": "sha256:dedb32f099d52a3c52b514afe1e64aaccebf12694bb335511a69315193146a56",
       "last_verified_at": "2026-10-31T03:16:53.167Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-31T03:17:04.661Z",
       "history": [
         {
@@ -24608,6 +24608,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-24T02:49:33.388Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-23T12:00:00-03:00 passed"
         }
       ],
       "offer_number": 343
@@ -58425,7 +58432,7 @@
       "deadline": "2026-12-22",
       "content_hash": "sha256:aef5a07a8bba2d6a1bc5bcad9b08f2ba1560cdeaa47f7573827fcba9c9d6134b",
       "last_verified_at": "2026-11-30T03:02:37.262Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-30T03:02:52.805Z",
       "history": [
         {
@@ -58469,6 +58476,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-24T02:49:33.388Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-22 passed"
         }
       ],
       "offer_number": 844
@@ -71969,6 +71983,108 @@
         }
       ],
       "offer_number": 1043
+    },
+    "opp_687b0bad11a710f4": {
+      "id": "opp_687b0bad11a710f4",
+      "fingerprint": "b5ad3766dadb9670",
+      "title": "Up to 35 fully funded Marie S. Curie PhD positions at the University of Copenhagen (UCPH), the Technical University of Denmark (DTU) and the Danish Cancer Institute (DCI)",
+      "institution": "University of Copenhagen",
+      "city": "Copenhagen",
+      "country": "Denmark",
+      "source_url": "https://www.nature.com/naturecareers/job/12867766/up-to-35-fully-funded-marie-s-curie-phd-positions-at-ucph-dtu-and-the-danish-cancer-institute-/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://interact-msca.ku.dk/call/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-24T23:59:00+01:00",
+      "content_hash": "sha256:b4dc5c3ce0a6192e0707682d489529fdd0103a607a77f93c17163de68bae7fa5",
+      "last_verified_at": "2026-12-24T02:59:44.614Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-24T02:59:49.290Z",
+      "history": [
+        {
+          "at": "2026-12-24T02:59:49.290Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-24T02:59:49.291Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_7ffd4ffddbc53c98": {
+      "id": "opp_7ffd4ffddbc53c98",
+      "fingerprint": "89cb42675658a3ae",
+      "title": "PhD in Department of Strategy and Innovation 2027",
+      "institution": "Copenhagen Business School (CBS)",
+      "city": null,
+      "country": "Denmark",
+      "source_url": "https://phdfinder.com/2026/12/21/denmark-phd-position-in-strategy-and-innovation-at-cbs/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-department-strategy-and-innovation-2027",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-10",
+      "content_hash": "sha256:18b9ced8a0ca7fc3f93aa59be26c89f2ff95ae224909ffefb9997e3cae5a4aca",
+      "last_verified_at": "2026-12-25T03:01:12.558Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-25T03:00:37.895Z",
+      "history": [
+        {
+          "at": "2026-12-25T03:00:37.895Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-25T03:00:37.895Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-25T03:01:12.659Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-25T03:01:51.808Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-25T03:01:51.809Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-25T03:01:57.069Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-25T03:01:57.069Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1045
     }
   },
   "seen_urls": {
@@ -73407,7 +73523,11 @@
     "https://euraxess.ec.europa.eu/jobs/488185": "opp_3503a91832a8fe10",
     "https://euraxess.ec.europa.eu/jobs/486481": "opp_b14cb710d1bac303",
     "https://jobs.ac.uk/job/DUA456/postdoc-in-multiphase-cfd-and-physics-integrated-data-driven-modelling-for-co-to-protein-bioreactors": "opp_96710cfbfeced1ec",
-    "https://au.dk/om/stillinger/job/postdoc-in-multiphase-cfd-and-physics-integrated-data-driven-modelling-for-co2-to-protein-bioreactors": "opp_96710cfbfeced1ec"
+    "https://au.dk/om/stillinger/job/postdoc-in-multiphase-cfd-and-physics-integrated-data-driven-modelling-for-co2-to-protein-bioreactors": "opp_96710cfbfeced1ec",
+    "https://nature.com/naturecareers/job/12867766/up-to-35-fully-funded-marie-s-curie-phd-positions-at-ucph-dtu-and-the-danish-cancer-institute-": "opp_687b0bad11a710f4",
+    "https://interact-msca.ku.dk/call": "opp_687b0bad11a710f4",
+    "https://phdfinder.com/2026/12/21/denmark-phd-position-in-strategy-and-innovation-at-cbs": "opp_7ffd4ffddbc53c98",
+    "https://cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-department-strategy-and-innovation-2027": "opp_7ffd4ffddbc53c98"
   },
-  "last_offer_number": 1044
+  "last_offer_number": 1045
 }
