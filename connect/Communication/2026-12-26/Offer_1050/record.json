@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-26T06:00:00Z",
+  "last_verified_at": "2026-12-26T02:58:26.762Z",
+  "institution": {
+    "name": "University of Gothenburg, School of Global Studies",
+    "website": "https://www.gu.se",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "opportunity_type": "phd",
+  "title": {
+    "value": "Doctoral student in Peace and Development Research with a focus on human rights in responses to transnational organized crime",
+    "evidence_url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42296",
+    "evidence_quote": "Search-result summary, not verbatim page text: University of Gothenburg vacancy (ReachMee job portal) titled \"Doctoral student in Peace and Development Research with a focus on human rights in responses to transnational organized crime\", School of Global Studies, reference number PAR 2026/986."
+  },
+  "application_url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42296",
+  "source_url": "https://phdfinder.com/2026/12/25/sweden-phd-position-in-human-rights-and-drug-trafficking-at-gothenburg/",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": "Gothenburg",
+    "country": "Sweden",
+    "country_code": "SE"
+  },
+  "field": "Peace and Development Research; human rights; transnational organised crime",
+  "seniority": "PhD candidate",
+  "description_short": "Doctoral position at the University of Gothenburg's School of Global Studies in Peace and Development Research. The project examines human rights as discourse or critical practice in responses to drug trafficking as a transnational crime.",
+  "published_at": {
+    "value": "2026-12-25",
+    "evidence_url": "https://phdfinder.com/2026/12/25/sweden-phd-position-in-human-rights-and-drug-trafficking-at-gothenburg/",
+    "evidence_quote": "Search-result summary, not verbatim page text: PhDFinder aggregator post dated 25 December 2026 (URL path /2026/12/25/) for a PhD position in human rights and drug trafficking at the University of Gothenburg, application deadline 17 February 2027."
+  },
+  "deadline": {
+    "value": "2027-02-17",
+    "timezone": "Europe/Stockholm",
+    "evidence_url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42296",
+    "evidence_quote": "Search-result summary, not verbatim page text: The vacancy listing gives reference number PAR 2026/986 and an application deadline of 2027-02-17."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official University of Gothenburg vacancy (seen in search results) gives an application deadline of 2027-02-17, a future date",
+    "PhDFinder listing dated 25 December 2026 gives the same deadline",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the vacancy page and application form could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Posting date taken from the PhDFinder listing date (25 December 2026); the publication date on the vacancy page itself was not seen",
+    "Full eligibility criteria not seen",
+    "Deadline time of day not seen; timezone assumed from the institution's location"
+  ],
+  "id": "opp_815a8f432c14f8da",
+  "fingerprint": "a1abd770034662ad",
+  "content_hash": "sha256:8ed388f8985d952f44115ebffe70a88fd4ec136bceaf8a9bcca2363a5fce32e8"
+}

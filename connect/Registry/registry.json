@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25T03:01:57.069Z",
+  "updated_at": "2026-12-26T03:04:26.576Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -72085,6 +72085,418 @@
         }
       ],
       "offer_number": 1045
+    },
+    "opp_f641ef7860f8b713": {
+      "id": "opp_f641ef7860f8b713",
+      "fingerprint": "393aa80f81a915a6",
+      "title": "III Call for Applications to 2 PhD Programmes, XLII cycle, A.Y 2026/2027",
+      "institution": "University of Brescia (Università degli Studi di Brescia)",
+      "city": "Brescia",
+      "country": "Italy",
+      "source_url": "https://phdfinder.com/2026/12/26/italy-phd-position-in-biomaterial-engineering-at-university-of-brescia/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.unibs.it/en/university/work-us/calls-and-notices/iii-call-applications-2-phd-programmes-xlii-cycle-ay-20262027",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-21T14:00:00+01:00",
+      "content_hash": "sha256:72727c4d6b2145069862abb4d7228dd92a70a1fd84fac7542eb06681bad979f5",
+      "last_verified_at": "2026-12-26T02:56:08.314Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-26T02:56:08.413Z",
+      "history": [
+        {
+          "at": "2026-12-26T02:56:08.413Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-26T02:56:08.413Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-26T03:04:20.019Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-26T03:04:20.019Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-26T03:04:26.166Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-26T03:04:26.166Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1047
+    },
+    "opp_cde9d52308a58cbb": {
+      "id": "opp_cde9d52308a58cbb",
+      "fingerprint": "988b83ad89cb1be0",
+      "title": "PhD Studentship: Hydrogen Permeation and Degradation in Structural Materials for Energy Applications",
+      "institution": "University of Birmingham",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DUB809/phd-studentship-hydrogen-permeation-and-degradation-in-structural-materials-for-energy-applications",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DUB809/phd-studentship-hydrogen-permeation-and-degradation-in-structural-materials-for-energy-applications",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-26",
+      "content_hash": "sha256:5cd1735029b45fb4e58e151ec775b2fe869ea4c5bcc5f97082b9d9d7ae24743b",
+      "last_verified_at": "2026-12-26T03:02:41.090Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-26T02:56:08.615Z",
+      "history": [
+        {
+          "at": "2026-12-26T02:56:08.615Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-26T02:56:08.615Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-26T03:02:41.179Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-26T03:04:20.464Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-26T03:04:20.464Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-26T03:04:26.576Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-26T03:04:26.576Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1051
+    },
+    "opp_a86ed4fefe009bbd": {
+      "id": "opp_a86ed4fefe009bbd",
+      "fingerprint": "6b5c97745d51eaf2",
+      "title": "PhD Studentship: Synthetic Chemistry of Functional Polymers for Regulating Electrochemical Interfaces in Energy Devices",
+      "institution": "University of Birmingham, School of Chemistry",
+      "city": "Birmingham",
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DUB806/phd-studentship-synthetic-chemistry-of-functional-polymers-for-regulating-electrochemical-interfaces-in-energy-devices",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.jobs.ac.uk/job/DUB806/phd-studentship-synthetic-chemistry-of-functional-polymers-for-regulating-electrochemical-interfaces-in-energy-devices",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-03-20",
+      "content_hash": "sha256:6af9528e6dbcf29f29a1058c4e71f4583c0649ac4118ed3813d20627d715e2e4",
+      "last_verified_at": "2026-12-26T02:56:08.710Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-26T02:56:08.831Z",
+      "history": [
+        {
+          "at": "2026-12-26T02:56:08.831Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-26T02:56:08.831Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_695e2fea7a3bee38": {
+      "id": "opp_695e2fea7a3bee38",
+      "fingerprint": "7f57b99dfe1b1de9",
+      "title": "PhD Position: Phenomenology of Art Experiences in Times of Climate Change: Interactions of Eco-emotions, Imagination and Behaviour",
+      "institution": "Radboud University, Faculty of Philosophy, Theology and Religious Studies",
+      "city": null,
+      "country": "Netherlands",
+      "source_url": "https://phdfinder.com/2026/12/25/netherlands-phd-position-in-art-phenomenology-at-radboud-university/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.ru.nl/en/working-at/job-opportunities/phd-position-phenomenology-of-art-experiences-in-times-of-climate-change-interactions-of-eco-emotions-imagination-and-behaviour",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-29",
+      "content_hash": "sha256:359e0bbde1c63bfe369edbf03b007a0a041be644a033d96ee2ca694dd6534330",
+      "last_verified_at": "2026-12-26T02:57:18.462Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-26T02:57:18.554Z",
+      "history": [
+        {
+          "at": "2026-12-26T02:57:18.554Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-26T02:57:18.555Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-26T03:04:20.126Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-26T03:04:20.126Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-26T03:04:26.270Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-26T03:04:26.270Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1048
+    },
+    "opp_6b8fb97f0b0a90cb": {
+      "id": "opp_6b8fb97f0b0a90cb",
+      "fingerprint": "8c969c6b0b83fd94",
+      "title": "PhD Position in Phenomenology of the Dynamics between Eco-emotions, Imagination and Climate Agency",
+      "institution": "Radboud University, Faculty of Philosophy, Theology and Religious Studies",
+      "city": null,
+      "country": "Netherlands",
+      "source_url": "https://phdfinder.com/2026/12/25/netherlands-phd-position-in-eco-emotion-phenomenology-at-radboud-university/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.ru.nl/en/working-at/job-opportunities/phd-position-in-phenomenology-of-the-dynamics-between-eco-emotions-imagination-and-climate-agency",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-29",
+      "content_hash": "sha256:e1df7afe5743887a7cbc83da5a882693e7f72b0518630c600ab4202bcbc2f01d",
+      "last_verified_at": "2026-12-26T02:57:18.650Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-26T02:57:18.739Z",
+      "history": [
+        {
+          "at": "2026-12-26T02:57:18.739Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-26T02:57:18.739Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-26T03:04:20.236Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-26T03:04:20.236Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-26T03:04:26.372Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-26T03:04:26.372Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1049
+    },
+    "opp_815a8f432c14f8da": {
+      "id": "opp_815a8f432c14f8da",
+      "fingerprint": "a1abd770034662ad",
+      "title": "Doctoral student in Peace and Development Research with a focus on human rights in responses to transnational organized crime",
+      "institution": "University of Gothenburg, School of Global Studies",
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "source_url": "https://phdfinder.com/2026/12/25/sweden-phd-position-in-human-rights-and-drug-trafficking-at-gothenburg/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42296",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-17",
+      "content_hash": "sha256:8ed388f8985d952f44115ebffe70a88fd4ec136bceaf8a9bcca2363a5fce32e8",
+      "last_verified_at": "2026-12-26T02:58:26.762Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-26T02:58:26.852Z",
+      "history": [
+        {
+          "at": "2026-12-26T02:58:26.852Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-26T02:58:26.852Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-26T03:04:20.352Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-26T03:04:20.352Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-26T03:04:26.474Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-26T03:04:26.474Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1050
+    },
+    "opp_aa5f6946d7e7184d": {
+      "id": "opp_aa5f6946d7e7184d",
+      "fingerprint": "e10fd738372671eb",
+      "title": "Postdoctoral Researcher in High-Resolution Mass Spectrometry & Environmental Biogeochemistry",
+      "institution": "ETH Zurich",
+      "city": null,
+      "country": "Switzerland",
+      "source_url": "https://phdfinder.com/2026/12/09/switzerland-postdoc-position-in-mass-spectrometry-at-eth-zurich/",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://jobs.ethz.ch/job/view/JOPG_ethz_X2ctRh0G9TiYKrmm2y",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-20",
+      "content_hash": "sha256:6528109e4019ea30006bd3f53deee399e8cb4951a2d9d1dbe8e76aa0c48c7348",
+      "last_verified_at": "2026-12-26T02:58:50.931Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-26T02:58:51.024Z",
+      "history": [
+        {
+          "at": "2026-12-26T02:58:51.024Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-26T02:58:51.024Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-26T03:04:19.907Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-26T03:04:19.907Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-26T03:04:26.059Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-26T03:04:26.060Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1046
     }
   },
   "seen_urls": {
@@ -73527,7 +73939,19 @@
     "https://nature.com/naturecareers/job/12867766/up-to-35-fully-funded-marie-s-curie-phd-positions-at-ucph-dtu-and-the-danish-cancer-institute-": "opp_687b0bad11a710f4",
     "https://interact-msca.ku.dk/call": "opp_687b0bad11a710f4",
     "https://phdfinder.com/2026/12/21/denmark-phd-position-in-strategy-and-innovation-at-cbs": "opp_7ffd4ffddbc53c98",
-    "https://cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-department-strategy-and-innovation-2027": "opp_7ffd4ffddbc53c98"
+    "https://cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-department-strategy-and-innovation-2027": "opp_7ffd4ffddbc53c98",
+    "https://phdfinder.com/2026/12/26/italy-phd-position-in-biomaterial-engineering-at-university-of-brescia": "opp_f641ef7860f8b713",
+    "https://unibs.it/en/university/work-us/calls-and-notices/iii-call-applications-2-phd-programmes-xlii-cycle-ay-20262027": "opp_f641ef7860f8b713",
+    "https://jobs.ac.uk/job/DUB809/phd-studentship-hydrogen-permeation-and-degradation-in-structural-materials-for-energy-applications": "opp_cde9d52308a58cbb",
+    "https://jobs.ac.uk/job/DUB806/phd-studentship-synthetic-chemistry-of-functional-polymers-for-regulating-electrochemical-interfaces-in-energy-devices": "opp_a86ed4fefe009bbd",
+    "https://phdfinder.com/2026/12/25/netherlands-phd-position-in-art-phenomenology-at-radboud-university": "opp_695e2fea7a3bee38",
+    "https://ru.nl/en/working-at/job-opportunities/phd-position-phenomenology-of-art-experiences-in-times-of-climate-change-interactions-of-eco-emotions-imagination-and-behaviour": "opp_695e2fea7a3bee38",
+    "https://phdfinder.com/2026/12/25/netherlands-phd-position-in-eco-emotion-phenomenology-at-radboud-university": "opp_6b8fb97f0b0a90cb",
+    "https://ru.nl/en/working-at/job-opportunities/phd-position-in-phenomenology-of-the-dynamics-between-eco-emotions-imagination-and-climate-agency": "opp_6b8fb97f0b0a90cb",
+    "https://phdfinder.com/2026/12/25/sweden-phd-position-in-human-rights-and-drug-trafficking-at-gothenburg": "opp_815a8f432c14f8da",
+    "https://web103.reachmee.com/ext/I005/1035/job?job_id=42296&lang=UK&site=7&validator=9b89bead79bb7258ad55c8d75228e5b7": "opp_815a8f432c14f8da",
+    "https://phdfinder.com/2026/12/09/switzerland-postdoc-position-in-mass-spectrometry-at-eth-zurich": "opp_aa5f6946d7e7184d",
+    "https://jobs.ethz.ch/job/view/JOPG_ethz_X2ctRh0G9TiYKrmm2y": "opp_aa5f6946d7e7184d"
   },
-  "last_offer_number": 1045
+  "last_offer_number": 1051
 }

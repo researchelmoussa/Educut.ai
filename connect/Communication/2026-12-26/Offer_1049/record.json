@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-26T06:00:00Z",
+  "last_verified_at": "2026-12-26T02:57:18.650Z",
+  "institution": {
+    "name": "Radboud University, Faculty of Philosophy, Theology and Religious Studies",
+    "website": "https://www.ru.nl",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "opportunity_type": "phd",
+  "title": {
+    "value": "PhD Position in Phenomenology of the Dynamics between Eco-emotions, Imagination and Climate Agency",
+    "evidence_url": "https://www.ru.nl/en/working-at/job-opportunities/phd-position-in-phenomenology-of-the-dynamics-between-eco-emotions-imagination-and-climate-agency",
+    "evidence_quote": "Search-result summary, not verbatim page text: Radboud University job opportunity page titled \"PhD Position in Phenomenology of the Dynamics between Eco-emotions, Imagination and Climate Agency\"."
+  },
+  "application_url": "https://www.ru.nl/en/working-at/job-opportunities/phd-position-in-phenomenology-of-the-dynamics-between-eco-emotions-imagination-and-climate-agency",
+  "source_url": "https://phdfinder.com/2026/12/25/netherlands-phd-position-in-eco-emotion-phenomenology-at-radboud-university/",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": null,
+    "country": "Netherlands",
+    "country_code": "NL"
+  },
+  "field": "Philosophy; phenomenology; climate agency",
+  "seniority": "PhD candidate",
+  "description_short": "PhD position at Radboud University's Faculty of Philosophy, Theology and Religious Studies on the phenomenology of the dynamics between eco-emotions, imagination and climate agency. Requires a master's or research master's in philosophy.",
+  "published_at": {
+    "value": "2026-12-25",
+    "evidence_url": "https://phdfinder.com/2026/12/25/netherlands-phd-position-in-eco-emotion-phenomenology-at-radboud-university/",
+    "evidence_quote": "Search-result summary, not verbatim page text: PhDFinder aggregator post dated 25 December 2026 (URL path /2026/12/25/) for a PhD position in eco-emotion phenomenology at Radboud University."
+  },
+  "deadline": {
+    "value": "2027-01-29",
+    "timezone": "Europe/Amsterdam",
+    "evidence_url": "https://www.ru.nl/en/working-at/job-opportunities/phd-position-in-phenomenology-of-the-dynamics-between-eco-emotions-imagination-and-climate-agency",
+    "evidence_quote": "Search-result summary, not verbatim page text: Radboud University PhD post on the phenomenology of eco-emotions, imagination, and climate agency, and its application deadline is 29 January 2027."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official Radboud job page (seen in search results) gives an application deadline of 29 January 2027, a future date",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the Radboud page and its application form could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Posting date taken from the PhDFinder listing date (25 December 2026); the publication date on the Radboud page itself was not seen",
+    "The PhDFinder post's own deadline was not seen in the search results; the deadline comes from the Radboud page summary only",
+    "City not stated in the evidence seen; left null",
+    "Deadline time of day not seen; timezone assumed from the institution's location"
+  ],
+  "id": "opp_6b8fb97f0b0a90cb",
+  "fingerprint": "8c969c6b0b83fd94",
+  "content_hash": "sha256:e1df7afe5743887a7cbc83da5a882693e7f72b0518630c600ab4202bcbc2f01d"
+}
