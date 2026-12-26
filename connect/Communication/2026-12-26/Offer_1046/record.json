@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-26T06:00:00Z",
+  "last_verified_at": "2026-12-26T02:58:50.931Z",
+  "institution": {
+    "name": "ETH Zurich",
+    "website": "https://ethz.ch",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "opportunity_type": "postdoc",
+  "title": {
+    "value": "Postdoctoral Researcher in High-Resolution Mass Spectrometry & Environmental Biogeochemistry",
+    "evidence_url": "https://jobs.ethz.ch/job/view/JOPG_ethz_X2ctRh0G9TiYKrmm2y",
+    "evidence_quote": "Search-result summary, not verbatim page text: ETH Zurich job portal posting titled \"Postdoctoral Researcher in High-Resolution Mass Spectrometry & Environmental Biogeochemistry\", an ETH Zurich / Eawag postdoc."
+  },
+  "application_url": "https://jobs.ethz.ch/job/view/JOPG_ethz_X2ctRh0G9TiYKrmm2y",
+  "source_url": "https://phdfinder.com/2026/12/09/switzerland-postdoc-position-in-mass-spectrometry-at-eth-zurich/",
+  "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+  "location": {
+    "city": null,
+    "country": "Switzerland",
+    "country_code": "CH"
+  },
+  "field": "Environmental biogeochemistry; high-resolution mass spectrometry",
+  "seniority": "Postdoctoral researcher",
+  "description_short": "Postdoctoral researcher post at ETH Zurich, with Eawag, on natural organic matter and trace-element speciation in environmental samples using Orbitrap and LC-MS/MS methods. The role includes looking after the group's high-resolution mass spectrometry equipment.",
+  "published_at": {
+    "value": "2026-12-09",
+    "evidence_url": "https://phdfinder.com/2026/12/09/switzerland-postdoc-position-in-mass-spectrometry-at-eth-zurich/",
+    "evidence_quote": "Search-result summary, not verbatim page text: PhDFinder aggregator post dated 9 December 2026 (URL path /2026/12/09/) for a postdoc in mass spectrometry at ETH Zurich and Eawag, in Zurich/Dübendorf, with a January 20, 2027 deadline."
+  },
+  "deadline": {
+    "value": "2027-01-20",
+    "timezone": "Europe/Zurich",
+    "evidence_url": "https://jobs.ethz.ch/job/view/JOPG_ethz_X2ctRh0G9TiYKrmm2y",
+    "evidence_quote": "Search-result summary, not verbatim page text: ETH Zurich / Eawag postdoc in high-resolution mass spectrometry and environmental biogeochemistry. Its application deadline is January 20, 2027."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official ETH Zurich job posting (seen in search results) gives an application deadline of 20 January 2027, a future date",
+    "PhDFinder listing dated 9 December 2026 gives the same deadline",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the posting and application form could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Posting date taken from the PhDFinder listing date (9 December 2026); the publication date on the ETH page itself was not seen",
+    "Work location given as Zurich/Dübendorf (two sites), so city left null",
+    "Deadline time of day not seen; timezone assumed from the institution's location"
+  ],
+  "id": "opp_aa5f6946d7e7184d",
+  "fingerprint": "e10fd738372671eb",
+  "content_hash": "sha256:6528109e4019ea30006bd3f53deee399e8cb4951a2d9d1dbe8e76aa0c48c7348"
+}
