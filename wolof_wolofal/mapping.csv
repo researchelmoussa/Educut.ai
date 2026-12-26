@@ -1,0 +1,59 @@
+﻿type,latin,wolofal,ipa,name,unicode,alternatives,note
+consonant,b,ب,b,beh,U+0628,,
+consonant,p,ݒ,p,peh,U+0752,پ ݑ,U+0752; not in Arabic
+consonant,t,ت,t,teh,U+062A,,
+consonant,c,ݖ,c,ceh,U+0756,چ جۛ,not in Arabic
+consonant,j,ج,ɟ,jeem,U+062C,,
+consonant,x,خ,x,xah,U+062E,,
+consonant,d,د,d,dal,U+062F,,non-joining to the left
+consonant,r,ر,r,reh,U+0631,,non-joining to the left
+consonant,s,س,s,seen,U+0633,,
+consonant,ŋ,ݝ,ŋ,ŋoon,U+075D,ݤ ڭ,not the same as the digraph ng
+consonant,f,ف,ɸ,feh,U+0641,,
+consonant,q,ق,q,qaf,U+0642,,
+consonant,k,ک,k,kaf,U+06A9,ك,Persian kaf U+06A9
+consonant,g,گ,ɡ,geh,U+06AF,ڭ,gaf U+06AF
+consonant,l,ل,l,lam,U+0644,,
+consonant,m,م,m,meem,U+0645,,
+consonant,n,ن,n,noon,U+0646,,
+consonant,ñ,ݧ,ɲ,ñoon,U+0767,,not in Arabic
+consonant,w,و,w,waw,U+0648,,also long o/u carrier
+consonant,h,ه,h,heh,U+0647,,
+consonant,y,ي,j,yeh,U+064A,ی,also long e/i carrier
+short vowel (diacritic on preceding consonant; ا carrier word-initially),a,◌َ,a,,U+064E,,fatha
+short vowel (diacritic on preceding consonant; ا carrier word-initially),à,◌ࣵ,a,,U+08F5,,only before a long (geminate/prenasalized) consonant
+short vowel (diacritic on preceding consonant; ا carrier word-initially),ë,◌ࣴ,ə,,U+08F4,,
+short vowel (diacritic on preceding consonant; ا carrier word-initially),e,◌ࣹ,ɛ,,U+08F9,,obsolete alt: U+065C
+short vowel (diacritic on preceding consonant; ا carrier word-initially),é,◌ࣺ,e,,U+08FA,,obsolete alt: U+065C
+short vowel (diacritic on preceding consonant; ا carrier word-initially),i,◌ِ,i,,U+0650,,kasra
+short vowel (diacritic on preceding consonant; ا carrier word-initially),o,◌ࣷ,ɔ,,U+08F7,,obsolete alt: U+065D
+short vowel (diacritic on preceding consonant; ا carrier word-initially),ó,◌ࣸ,o,,U+08F8,,obsolete alt: U+064F
+short vowel (diacritic on preceding consonant; ا carrier word-initially),u,◌ُ,u,,U+064F,,damma
+long vowel,aa,◌َا,aː,,U+064E +ا,,word-initial aa = آ
+long vowel,ëe,◌ࣴعࣴ,əː,,U+08F4 +ع,,word-initial: ا carrier
+long vowel,ee,◌ࣹي,ɛː,,U+08F9 +ي,,word-initial: ا carrier
+long vowel,ée,◌ࣺي,eː,,U+08FA +ي,,word-initial: ا carrier
+long vowel,ii,◌ِي,iː,,U+0650 +ي,,word-initial: ا carrier
+long vowel,oo,◌ࣷو,ɔː,,U+08F7 +و,,word-initial: ا carrier
+long vowel,óo,◌ࣸو,oː,,U+08F8 +و,,word-initial: ا carrier
+long vowel,uu,◌ُو,uː,,U+064F +و,,word-initial: ا carrier
+"prenasalized (2 letters, no vowel/sukun between)",mb,مب,ᵐb,,,,shadda on stop after a vowel for mp/nc/nq/nk
+"prenasalized (2 letters, no vowel/sukun between)",mp,مݒ,ᵐp,,,,shadda on stop after a vowel for mp/nc/nq/nk
+"prenasalized (2 letters, no vowel/sukun between)",nc,نݖ,ⁿc,,,,shadda on stop after a vowel for mp/nc/nq/nk
+"prenasalized (2 letters, no vowel/sukun between)",nd,ند,ⁿd,,,,shadda on stop after a vowel for mp/nc/nq/nk
+"prenasalized (2 letters, no vowel/sukun between)",nj,نج,ᶮɟ,,,,shadda on stop after a vowel for mp/nc/nq/nk
+"prenasalized (2 letters, no vowel/sukun between)",nq,نق,ⁿq,,,,shadda on stop after a vowel for mp/nc/nq/nk
+"prenasalized (2 letters, no vowel/sukun between)",nk,نک,ɴk,,,,shadda on stop after a vowel for mp/nc/nq/nk
+"prenasalized (2 letters, no vowel/sukun between)",ng,نگ,ᵑɡ,,,,shadda on stop after a vowel for mp/nc/nq/nk
+marker,(doubled letter e.g. pp),◌ّ,Cː,shadda,U+0651,,long/geminate consonant; carries the following vowel (juddu = جُدُّ)
+marker,(consonant with no vowel),◌ْ,,sukun,U+0652,,mandatory per standard (not always written in the source tables)
+Arabic-loan only (not Wolof phonemes),s/t,ث,,,U+062B,,outside the 23 native letters; Latin value approximate/unverified
+Arabic-loan only (not Wolof phonemes),h,ح,,,U+062D,,outside the 23 native letters; Latin value approximate/unverified
+Arabic-loan only (not Wolof phonemes),d/z,ذ,,,U+0630,,outside the 23 native letters; Latin value approximate/unverified
+Arabic-loan only (not Wolof phonemes),z,ز,,,U+0632,,outside the 23 native letters; Latin value approximate/unverified
+Arabic-loan only (not Wolof phonemes),s/c,ش,,,U+0634,,outside the 23 native letters; Latin value approximate/unverified
+Arabic-loan only (not Wolof phonemes),s,ص,,,U+0635,,outside the 23 native letters; Latin value approximate/unverified
+Arabic-loan only (not Wolof phonemes),d,ض,,,U+0636,,outside the 23 native letters; Latin value approximate/unverified
+Arabic-loan only (not Wolof phonemes),t,ط,,,U+0637,,outside the 23 native letters; Latin value approximate/unverified
+Arabic-loan only (not Wolof phonemes),z,ظ,,,U+0638,,outside the 23 native letters; Latin value approximate/unverified
+Arabic-loan only (not Wolof phonemes),x/g,غ,,,U+063A,,outside the 23 native letters; Latin value approximate/unverified
