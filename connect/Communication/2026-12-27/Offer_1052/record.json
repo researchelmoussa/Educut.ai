@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-27T02:58:07Z",
+  "last_verified_at": "2026-12-27T02:58:16.640Z",
+  "opportunity_type": "fellowship",
+  "institution": {
+    "name": "Cambridge Digital Minds",
+    "website": "https://digitalminds.cam",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "Cambridge Digital Minds Fellowship 2027",
+    "evidence_url": "https://digitalminds.cam/fellowship/",
+    "evidence_quote": "Search-result summary, not verbatim page text: Official page titled \"Cambridge Digital Minds Fellowship 2027\" (digitalminds.cam/fellowship/)."
+  },
+  "application_url": "https://digitalminds.cam/fellowship/",
+  "source_url": "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027/",
+  "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+  "location": {
+    "city": "Cambridge",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "field": "Digital minds research",
+  "seniority": null,
+  "description_short": "In-person research fellowship in Cambridge run by Cambridge Digital Minds. Applicants choose a research track and apply through an online form; shortlisted applicants have a short call, and some also an interview or work test.",
+  "published_at": {
+    "value": "2026-12-07",
+    "evidence_url": "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027/",
+    "evidence_quote": "Search-result summary, not verbatim page text: Opportunity Desk post dated 7 December 2026 (URL path /2026/12/07/) titled \"Cambridge Digital Minds Fellowship 2027\", deadline January 31, 2027."
+  },
+  "deadline": {
+    "value": "2027-01-31",
+    "timezone": "Europe/London",
+    "evidence_url": "https://digitalminds.cam/fellowship/",
+    "evidence_quote": "Search-result summary, not verbatim page text: The official fellowship page says to apply by 31 January 2027, with decisions by 15 March 2027."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official fellowship page (seen in search results) gives an application deadline of 31 January 2027, a future date",
+    "Opportunity Desk listing dated 7 December 2026 gives the same deadline",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the page and application form could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Posting date taken from the Opportunity Desk listing date (7 December 2026); the publication date on the official page was not seen",
+    "Exact closing time on 31 January 2027 not seen; timezone assumed from location",
+    "Host organisation legal name and its relation to the University of Cambridge not confirmed",
+    "Full eligibility criteria not seen on the official page"
+  ],
+  "id": "opp_670dfe75bee69eef",
+  "fingerprint": "56d74b102a085414",
+  "content_hash": "sha256:17cfcceb4757ef835cc022bb0f2e3b055a4b1043c91329b14fe182c5b8c90f2c"
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-26T03:04:26.576Z",
+  "updated_at": "2026-12-27T03:00:09.270Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -24116,7 +24116,7 @@
       "deadline": "2026-12-25",
       "content_hash": "sha256:a65eb844077edccb9712b72856076392b0e248ce0247c4b8e03d864d936bfcee",
       "last_verified_at": "2026-10-31T03:16:53.957Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-31T03:17:03.501Z",
       "history": [
         {
@@ -24160,6 +24160,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-27T02:49:31.675Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-25 passed"
         }
       ],
       "offer_number": 336
@@ -30540,7 +30547,7 @@
       "deadline": "2026-12-25",
       "content_hash": "sha256:6c2f0785664bb63b11bd800f17ae721962c6245b943b5a2b77ba321c1ef897e9",
       "last_verified_at": "2026-11-05T03:06:13.647Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-05T03:06:13.815Z",
       "history": [
         {
@@ -30584,6 +30591,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-27T02:49:31.675Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-25 passed"
         }
       ],
       "offer_number": 434
@@ -72497,6 +72511,258 @@
         }
       ],
       "offer_number": 1046
+    },
+    "opp_992e4df2345eeece": {
+      "id": "opp_992e4df2345eeece",
+      "fingerprint": "0d0e082e6d47efe1",
+      "title": "African STARS Advanced and Translational Training (ATT) Fellowship 2027",
+      "institution": "African STARS",
+      "city": null,
+      "country": null,
+      "source_url": "https://opportunitydesk.org/2026/12/17/african-stars-fellowship-2027/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.starsfellows.africa/call-for-applications-african-stars-advanced-and-translational-training-att-fellowship-2027/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-15",
+      "content_hash": "sha256:62d7d8a5e3e13551c8d9ecac209f7cdd01b36da44c6bf1d1edc0bf6e65111930",
+      "last_verified_at": "2026-12-27T02:58:16.442Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-27T02:58:23.549Z",
+      "history": [
+        {
+          "at": "2026-12-27T02:58:23.550Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-27T02:58:23.550Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_f8cac960375779bc": {
+      "id": "opp_f8cac960375779bc",
+      "fingerprint": "1710531613d42372",
+      "title": "Cambridge Amgen Scholars Programme 2027",
+      "institution": "University of Cambridge",
+      "city": "Cambridge",
+      "country": "United Kingdom",
+      "source_url": "https://opportunitydesk.org/2026/12/17/cambridge-amgen-scholars-programme-2027/",
+      "source_list_url": "https://fellowshipsguide.com/category/summer-schools/",
+      "application_url": "https://amgenscholars.bio.cam.ac.uk/cambridge-programme/guide-applying",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-01",
+      "content_hash": "sha256:16845bdccd56d3fba6b66f991c57eb48aa58212b8beb76182f01169a83aa3c21",
+      "last_verified_at": "2026-12-27T02:58:16.543Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-27T02:58:23.698Z",
+      "history": [
+        {
+          "at": "2026-12-27T02:58:23.698Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-27T02:58:23.698Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-27T03:00:03.406Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-27T03:00:03.406Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-27T03:00:09.124Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-27T03:00:09.124Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1053
+    },
+    "opp_670dfe75bee69eef": {
+      "id": "opp_670dfe75bee69eef",
+      "fingerprint": "56d74b102a085414",
+      "title": "Cambridge Digital Minds Fellowship 2027",
+      "institution": "Cambridge Digital Minds",
+      "city": "Cambridge",
+      "country": "United Kingdom",
+      "source_url": "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://digitalminds.cam/fellowship/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:17cfcceb4757ef835cc022bb0f2e3b055a4b1043c91329b14fe182c5b8c90f2c",
+      "last_verified_at": "2026-12-27T02:58:16.640Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-27T02:58:23.837Z",
+      "history": [
+        {
+          "at": "2026-12-27T02:58:23.837Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-27T02:58:23.838Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-27T03:00:03.084Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-27T03:00:03.084Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-27T03:00:08.978Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-27T03:00:08.978Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1052
+    },
+    "opp_d9d95693c5195cb3": {
+      "id": "opp_d9d95693c5195cb3",
+      "fingerprint": "3cb14cae7f855dd3",
+      "title": "Doctoral Researcher (MSCA) in Microbiology / Molecular biology",
+      "institution": "University of Helsinki",
+      "city": "Helsinki",
+      "country": "Finland",
+      "source_url": "https://euraxess.ec.europa.eu/jobs/487920",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://euraxess.ec.europa.eu/jobs/487920",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-01",
+      "content_hash": "sha256:348294356f7b1610adf8b926036e2c1c405b5e4d4ca7994e409f17c773a9fa37",
+      "last_verified_at": "2026-12-27T02:58:16.735Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-27T02:58:23.986Z",
+      "history": [
+        {
+          "at": "2026-12-27T02:58:23.986Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-27T02:58:23.986Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-27T03:00:03.696Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-27T03:00:03.696Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-27T03:00:09.270Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-27T03:00:09.270Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1054
+    },
+    "opp_7ab7b0a58eea87d6": {
+      "id": "opp_7ab7b0a58eea87d6",
+      "fingerprint": "20e56704cb2bbed0",
+      "title": "MSCA PhD Vacancy at Universidade de Santiago de Compostela (USC) for INTELLASE Doctoral Network Project “DC3: Nanosecond Laser-Based Manufacturing for Microfluidic and Related Applications”",
+      "institution": "Universidade de Santiago de Compostela (USC)",
+      "city": null,
+      "country": "Spain",
+      "source_url": "https://euraxess.ec.europa.eu/jobs/487280",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://euraxess.ec.europa.eu/jobs/487280",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:c2ac117f041dace4b6348eb7cffd56d21ff4a6967d6dba8badc3a81b9b354da4",
+      "last_verified_at": "2026-12-27T02:58:16.840Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-27T02:58:24.119Z",
+      "history": [
+        {
+          "at": "2026-12-27T02:58:24.119Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-27T02:58:24.119Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
     }
   },
   "seen_urls": {
@@ -73951,7 +74217,15 @@
     "https://phdfinder.com/2026/12/25/sweden-phd-position-in-human-rights-and-drug-trafficking-at-gothenburg": "opp_815a8f432c14f8da",
     "https://web103.reachmee.com/ext/I005/1035/job?job_id=42296&lang=UK&site=7&validator=9b89bead79bb7258ad55c8d75228e5b7": "opp_815a8f432c14f8da",
     "https://phdfinder.com/2026/12/09/switzerland-postdoc-position-in-mass-spectrometry-at-eth-zurich": "opp_aa5f6946d7e7184d",
-    "https://jobs.ethz.ch/job/view/JOPG_ethz_X2ctRh0G9TiYKrmm2y": "opp_aa5f6946d7e7184d"
+    "https://jobs.ethz.ch/job/view/JOPG_ethz_X2ctRh0G9TiYKrmm2y": "opp_aa5f6946d7e7184d",
+    "https://opportunitydesk.org/2026/12/17/african-stars-fellowship-2027": "opp_992e4df2345eeece",
+    "https://starsfellows.africa/call-for-applications-african-stars-advanced-and-translational-training-att-fellowship-2027": "opp_992e4df2345eeece",
+    "https://opportunitydesk.org/2026/12/17/cambridge-amgen-scholars-programme-2027": "opp_f8cac960375779bc",
+    "https://amgenscholars.bio.cam.ac.uk/cambridge-programme/guide-applying": "opp_f8cac960375779bc",
+    "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027": "opp_670dfe75bee69eef",
+    "https://digitalminds.cam/fellowship": "opp_670dfe75bee69eef",
+    "https://euraxess.ec.europa.eu/jobs/487920": "opp_d9d95693c5195cb3",
+    "https://euraxess.ec.europa.eu/jobs/487280": "opp_7ab7b0a58eea87d6"
   },
-  "last_offer_number": 1051
+  "last_offer_number": 1054
 }

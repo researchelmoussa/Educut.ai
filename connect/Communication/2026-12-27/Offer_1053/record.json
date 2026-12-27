@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-27T02:58:07Z",
+  "last_verified_at": "2026-12-27T02:58:16.543Z",
+  "opportunity_type": "research",
+  "institution": {
+    "name": "University of Cambridge",
+    "website": "https://www.cam.ac.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "Cambridge Amgen Scholars Programme 2027",
+    "evidence_url": "https://amgenscholars.bio.cam.ac.uk/cambridge-programme/guide-applying",
+    "evidence_quote": "Search-result summary, not verbatim page text: University of Cambridge Amgen Scholars \"Guide to applying\" page for the Cambridge programme 2027 cohort; the programme is listed as \"Cambridge Amgen Scholars Programme 2027\"."
+  },
+  "application_url": "https://amgenscholars.bio.cam.ac.uk/cambridge-programme/guide-applying",
+  "source_url": "https://opportunitydesk.org/2026/12/17/cambridge-amgen-scholars-programme-2027/",
+  "source_list_url": "https://fellowshipsguide.com/category/summer-schools/",
+  "location": {
+    "city": "Cambridge",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "field": "Life sciences research",
+  "seniority": "Undergraduate",
+  "description_short": "Research placement programme for undergraduates at the University of Cambridge, ending with a symposium. Applicants must be in the second year of a three-year bachelor's degree, or the second or third year of a four-year programme.",
+  "published_at": {
+    "value": "2026-12-17",
+    "evidence_url": "https://opportunitydesk.org/2026/12/17/cambridge-amgen-scholars-programme-2027/",
+    "evidence_quote": "Search-result summary, not verbatim page text: Opportunity Desk post dated 17 December 2026 (URL path /2026/12/17/) titled \"Cambridge Amgen Scholars Programme 2027 (Funded)\", deadline February 1, 2027."
+  },
+  "deadline": {
+    "value": "2027-02-01",
+    "timezone": "Europe/London",
+    "evidence_url": "https://amgenscholars.bio.cam.ac.uk/cambridge-programme/guide-applying",
+    "evidence_quote": "Search-result summary, not verbatim page text: The university application guide gives the 2027 cohort deadline as 1 February 2027 at 23:59 GMT; referee and project supervisor forms are due 5 February 2027."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official University of Cambridge application guide (seen in search results) gives a deadline of 1 February 2027 23:59 GMT, a future date",
+    "Opportunity Desk listing dated 17 December 2026 gives the same deadline",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the page and application form could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Exact programme title on the official page not seen verbatim; title taken from the listing name \"Cambridge Amgen Scholars Programme 2027\"",
+    "Posting date taken from the Opportunity Desk listing date (17 December 2026); the publication date on the official page was not seen",
+    "Eligibility by country of home university not confirmed on the official page; verify before applying"
+  ],
+  "id": "opp_f8cac960375779bc",
+  "fingerprint": "1710531613d42372",
+  "content_hash": "sha256:16845bdccd56d3fba6b66f991c57eb48aa58212b8beb76182f01169a83aa3c21"
+}
