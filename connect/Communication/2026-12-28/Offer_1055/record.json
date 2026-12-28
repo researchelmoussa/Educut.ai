@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-28T04:30:00Z",
+  "last_verified_at": "2026-12-28T03:03:26.383Z",
+  "opportunity_type": "phd",
+  "institution": {
+    "name": "Utrecht University, Debye Institute for Nanomaterials Science",
+    "website": "https://www.uu.nl",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "PhD position in 3D Electron Ptychography of 2D Materials",
+    "evidence_url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/phd-position-in-3d-electron-ptychography-of-2d-materials",
+    "evidence_quote": "Search-result summary, not verbatim page text: Utrecht University vacancy page and AcademicTransfer listing (366705) titled \"PhD position in 3D Electron Ptychography of 2D Materials\"."
+  },
+  "application_url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/phd-position-in-3d-electron-ptychography-of-2d-materials",
+  "source_url": "https://www.academictransfer.com/en/jobs/366705/phd-position-in-3d-electron-ptychography-of-2d-materials/",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": "Utrecht",
+    "country": "Netherlands",
+    "country_code": "NL"
+  },
+  "field": "Physics; electron microscopy; nanomaterials",
+  "seniority": "PhD candidate",
+  "description_short": "PhD project at the Debye Institute for Nanomaterials Science, Utrecht University, within the national CHAIN consortium, extending electron ptychography from 2D to 3D reconstructions using test samples of 2D materials and samples from industrial partners.",
+  "published_at": {
+    "value": "2026-12-21",
+    "evidence_url": "https://www.academictransfer.com/en/jobs/366705/phd-position-in-3d-electron-ptychography-of-2d-materials/",
+    "evidence_quote": "Search-result summary, not verbatim page text: The AcademicTransfer entry for the PhD position in 3D Electron Ptychography of 2D Materials shows it was published on 21 December 2026 (Published 21 Dec '26)."
+  },
+  "deadline": {
+    "value": "2027-02-01",
+    "timezone": "Europe/Amsterdam",
+    "evidence_url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/phd-position-in-3d-electron-ptychography-of-2d-materials",
+    "evidence_quote": "Search-result summary, not verbatim page text: The Utrecht University listing and the AcademicTransfer listing both give an application deadline of 1 February 2027 (Deadline 1 Feb '27)."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Utrecht University and AcademicTransfer listings (seen in search results) give a deadline of 1 February 2027, a future date",
+    "Published on AcademicTransfer on 21 December 2026",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the pages could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Deadline time not stated"
+  ],
+  "id": "opp_36036110f0538329",
+  "fingerprint": "68d34b2077d4466a",
+  "content_hash": "sha256:ad0af50b041b3ef443ed29f9b86ce7f3e666f8be18e0746513b1539fef86f16f"
+}
