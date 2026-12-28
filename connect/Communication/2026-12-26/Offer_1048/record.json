@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-26T06:00:00Z",
+  "last_verified_at": "2026-12-26T02:57:18.462Z",
+  "institution": {
+    "name": "Radboud University, Faculty of Philosophy, Theology and Religious Studies",
+    "website": "https://www.ru.nl",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "opportunity_type": "phd",
+  "title": {
+    "value": "PhD Position: Phenomenology of Art Experiences in Times of Climate Change: Interactions of Eco-emotions, Imagination and Behaviour",
+    "evidence_url": "https://www.ru.nl/en/working-at/job-opportunities/phd-position-phenomenology-of-art-experiences-in-times-of-climate-change-interactions-of-eco-emotions-imagination-and-behaviour",
+    "evidence_quote": "Search-result summary, not verbatim page text: Radboud University job opportunity page titled \"PhD Position: Phenomenology of Art Experiences in Times of Climate Change: Interactions of Eco-emotions, Imagination and Behaviour\" in the Faculty of Philosophy, Theology and Religious Studies."
+  },
+  "application_url": "https://www.ru.nl/en/working-at/job-opportunities/phd-position-phenomenology-of-art-experiences-in-times-of-climate-change-interactions-of-eco-emotions-imagination-and-behaviour",
+  "source_url": "https://phdfinder.com/2026/12/25/netherlands-phd-position-in-art-phenomenology-at-radboud-university/",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": null,
+    "country": "Netherlands",
+    "country_code": "NL"
+  },
+  "field": "Philosophy; phenomenology; art and climate change",
+  "seniority": "PhD candidate",
+  "description_short": "PhD position at Radboud University's Faculty of Philosophy, Theology and Religious Studies on the phenomenology of art experiences in times of climate change, studying how eco-emotions and imagination interact with behaviour. Requires a philosophy master's and grounding in phenomenology.",
+  "published_at": {
+    "value": "2026-12-25",
+    "evidence_url": "https://phdfinder.com/2026/12/25/netherlands-phd-position-in-art-phenomenology-at-radboud-university/",
+    "evidence_quote": "Search-result summary, not verbatim page text: PhDFinder aggregator post dated 25 December 2026 (URL path /2026/12/25/) for a PhD position in art phenomenology at Radboud University, deadline 29 January 2027, linking to the Radboud job page."
+  },
+  "deadline": {
+    "value": "2027-01-29",
+    "timezone": "Europe/Amsterdam",
+    "evidence_url": "https://www.ru.nl/en/working-at/job-opportunities/phd-position-phenomenology-of-art-experiences-in-times-of-climate-change-interactions-of-eco-emotions-imagination-and-behaviour",
+    "evidence_quote": "Search-result summary, not verbatim page text: Radboud PhD on phenomenology of art experiences under climate change, in the Faculty of Philosophy, Theology and Religious Studies. The application deadline is 29 January 2027, with a preferred start around 1 May 2027 and interviews planned for March 2027."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official Radboud job page (seen in search results) gives an application deadline of 29 January 2027, a future date",
+    "PhDFinder listing dated 25 December 2026 gives the same deadline",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the Radboud page and its application form could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Posting date taken from the PhDFinder listing date (25 December 2026); the publication date on the Radboud page itself was not seen",
+    "Aggregator summaries disagree on how the temporary contract is structured (not recorded)",
+    "City not stated in the evidence seen; left null",
+    "Deadline time of day not seen; timezone assumed from the institution's location"
+  ],
+  "id": "opp_695e2fea7a3bee38",
+  "fingerprint": "7f57b99dfe1b1de9",
+  "content_hash": "sha256:359e0bbde1c63bfe369edbf03b007a0a041be644a033d96ee2ca694dd6534330"
+}

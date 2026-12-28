@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "phd",
+  "title": {
+    "value": "Doctoral position in English",
+    "evidence_url": "https://uu.varbi.com/en/what:job/jobID:1000266/",
+    "evidence_quote": "Search-result summary, not verbatim page text: Doctoral position in English (Uppsala University, job 1000266, Department of English, reference UFV-PA 2026/3976)"
+  },
+  "institution": {
+    "name": "Uppsala University, Department of English",
+    "website": "https://www.uu.se",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://uu.varbi.com/en/what:job/jobID:1000266/",
+  "source_url": "https://uu.varbi.com/en/what:job/jobID:1000266/",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": "Uppsala",
+    "country": "Sweden",
+    "country_code": "SE"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "English",
+  "seniority": "Doctoral student",
+  "qualifications": [],
+  "skills": [],
+  "description_short": "Uppsala University's Department of English is recruiting a doctoral student in English. Applications are submitted through the university's recruitment system under reference UFV-PA 2026/3976.",
+  "published_at": {
+    "value": "2026-12-15",
+    "evidence_url": "https://uu.varbi.com/en/what:job/jobID:1000266/",
+    "evidence_quote": "Search-result summary, not verbatim page text: The current listing for job 1000266 is the Department of English's doctoral position, and its last application date is 15 February 2027. The listing was published on 15 December 2026, and its reference number is UFV-PA 2026/3976."
+  },
+  "deadline": {
+    "value": "2027-02-15",
+    "timezone": "Europe/Stockholm",
+    "evidence_url": "https://uu.varbi.com/en/what:job/jobID:1000266/",
+    "evidence_quote": "Search-result summary, not verbatim page text: Its last application date is 15 February 2027. The Uppsala vacancy index also lists this position with a 2027-02-15 deadline, which matches the job page."
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official Varbi posting (seen in search results): published 2026-12-15, last application date 2027-02-15; vacancy index shows the same deadline",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the page and application form could not be fetched from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Research area within English and eligibility details were not seen in the search results"
+  ],
+  "discovered_at": "2026-12-19T09:00:00Z",
+  "last_verified_at": "2026-12-19T02:58:40.295Z",
+  "id": "opp_f142534fc5a16056",
+  "fingerprint": "129ef2d018c1aed4",
+  "content_hash": "sha256:f6260a7fdca7bc6e6fc6fed6fef10a162d97178feb6ec94d3ecf711f70c25048"
+}

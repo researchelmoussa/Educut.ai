@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-27T02:58:07Z",
+  "last_verified_at": "2026-12-27T02:58:16.735Z",
+  "opportunity_type": "phd",
+  "institution": {
+    "name": "University of Helsinki",
+    "website": "https://www.helsinki.fi",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "Doctoral Researcher (MSCA) in Microbiology / Molecular biology",
+    "evidence_url": "https://euraxess.ec.europa.eu/jobs/487920",
+    "evidence_quote": "Search-result summary, not verbatim page text: EURAXESS job offer 487920 titled \"Doctoral Researcher (MSCA) in Microbiology / Molecular biology\", University of Helsinki."
+  },
+  "application_url": "https://euraxess.ec.europa.eu/jobs/487920",
+  "source_url": "https://euraxess.ec.europa.eu/jobs/487920",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": "Helsinki",
+    "country": "Finland",
+    "country_code": "FI"
+  },
+  "field": "Microbiology; molecular biology; gut microbiota and host interactions",
+  "seniority": "Doctoral researcher",
+  "description_short": "Doctoral researcher position in Reetta Satokari's group at the University of Helsinki Faculty of Medicine, within the GlycoAxis network, on immunoregulatory Gram-negative commensals and their glycans in gut barrier conditioning.",
+  "published_at": {
+    "value": "2026-12-16",
+    "evidence_url": "https://euraxess.ec.europa.eu/jobs/487920",
+    "evidence_quote": "Search-result summary, not verbatim page text: The EURAXESS listing (job 487920) for a Doctoral Researcher (MSCA) in Microbiology / Molecular biology at the University of Helsinki was posted on 16 December 2026."
+  },
+  "deadline": {
+    "value": "2027-02-01",
+    "timezone": "Europe/Helsinki",
+    "evidence_url": "https://euraxess.ec.europa.eu/jobs/487920",
+    "evidence_quote": "Search-result summary, not verbatim page text: The application deadline is 1 February 2027 at 00:00 UTC; the university listing gives \"the closing date for applications is 1.2.2027\"."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "EURAXESS job offer 487920 and the University of Helsinki listing (seen in search results) give a deadline of 1 February 2027, a future date",
+    "Posted on EURAXESS on 16 December 2026",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the posting and the university recruitment system could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Deadline time differs between sources (EURAXESS 1 February 2027 00:00 UTC; university listing gives the date 1.2.2027 without time); applicants should treat 31 January 2027 as the safe last day",
+    "EURAXESS lists the research field as Chemistry, which differs from the title",
+    "Applications go through the University of Helsinki recruitment system; its direct posting URL was not seen, so application_url is the EURAXESS posting",
+    "Full eligibility criteria (MSCA mobility rule) not seen"
+  ],
+  "id": "opp_d9d95693c5195cb3",
+  "fingerprint": "3cb14cae7f855dd3",
+  "content_hash": "sha256:348294356f7b1610adf8b926036e2c1c405b5e4d4ca7994e409f17c773a9fa37"
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-28T04:30:00Z",
+  "last_verified_at": "2026-12-28T03:03:25.922Z",
+  "opportunity_type": "professional_development",
+  "institution": {
+    "name": "Python Software Foundation (PyCon US)",
+    "website": "https://us.pycon.org",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "Travel Grants - PyCon US 2027",
+    "evidence_url": "https://us.pycon.org/2027/attend/travel-grants/",
+    "evidence_quote": "Search-result summary, not verbatim page text: Official page \"Travel Grants - PyCon US 2027\" at us.pycon.org/2027/attend/travel-grants/."
+  },
+  "application_url": "https://us.pycon.org/2027/attend/travel-grants/",
+  "source_url": "https://pycon.blogspot.com/2026/12/the-news-youve-been-waiting-for-is.html",
+  "source_list_url": "https://fellowshipsguide.com/category/conferences/",
+  "location": {
+    "city": "Long Beach",
+    "country": "United States",
+    "country_code": "US"
+  },
+  "field": "Software; Python programming community",
+  "seniority": "Open to community members",
+  "description_short": "Travel grant applications for attending PyCon US 2027, the Python community conference held in Long Beach. All requests are decided in a single round, and applicants are advised to wait for the grant decision before registering.",
+  "published_at": {
+    "value": "2026-12-15",
+    "evidence_url": "https://us.pycon.org/2027/attend/travel-grants/",
+    "evidence_quote": "Search-result summary, not verbatim page text: The official PyCon US 2027 travel grants page says travel grant applications opened December 15, 2026; the PyCon blog post \"PyCon US 2027 Registration, Hotel Block and Travel Grants - NOW OPEN!\" is dated December 2026."
+  },
+  "deadline": {
+    "value": "2027-02-19T23:59:59-05:00",
+    "timezone": "America/New_York",
+    "evidence_url": "https://us.pycon.org/2027/attend/faq/",
+    "evidence_quote": "Search-result summary, not verbatim page text: The PyCon US 2027 Travel Grants FAQ says applications close at 23:59:59 on February 19th US Eastern (2027); awards are scheduled for February 26, 2027."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official travel grants page and FAQ (seen in search results) say applications opened December 15, 2026 and close February 19, 2027, a future date",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the pages could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Conference dates differ between official pages (May 12-16 vs May 12-18, 2027)",
+    "Grant amounts and covered costs not recorded"
+  ],
+  "id": "opp_9b26022be78e5308",
+  "fingerprint": "0cc8d9ab62af1ce2",
+  "content_hash": "sha256:5a2e6dbda0eff7afd9e919e4b090c01bccd289b35d6ce0f6c7abd79d40bf584e"
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "academic_position",
+  "title": {
+    "value": "Associate Professor of Engineering (Mechanical Engineering)",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTY746/associate-professor-of-engineering-mechanical-engineering",
+    "evidence_quote": "Search-result summary, not verbatim page text: Associate Professor of Engineering (Mechanical Engineering) at University of Oxford"
+  },
+  "institution": {
+    "name": "University of Oxford, Department of Engineering Science",
+    "website": "https://www.ox.ac.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://eng.ox.ac.uk/jobs",
+  "source_url": "https://www.jobs.ac.uk/job/DTY746/associate-professor-of-engineering-mechanical-engineering",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "location": {
+    "city": null,
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Mechanical Engineering (surface propulsion technologies)",
+  "seniority": "Associate Professor",
+  "qualifications": [
+    "Supporting statement, CV and research proposal in one PDF of no more than 6 pages"
+  ],
+  "skills": [
+    "Internal combustion engines",
+    "Instrumentation and optical diagnostics",
+    "Tribology",
+    "Thermal management",
+    "Reaction dynamics"
+  ],
+  "description_short": "The University of Oxford's Department of Engineering Science seeks an Associate Professor of Mechanical Engineering for research in surface propulsion technologies, including internal combustion engines, optical diagnostics, tribology and thermal management. The post includes a Tutorial Fellowship at Exeter College.",
+  "published_at": {
+    "value": "2026-12-14",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTY746/associate-professor-of-engineering-mechanical-engineering",
+    "evidence_quote": "Search-result summary, not verbatim page text: It is listed by the University of Oxford's Department of Engineering Science, placed on 14 December 2026, with a closing date of 8 February 2027."
+  },
+  "deadline": {
+    "value": "2027-02-08T12:00:00+00:00",
+    "timezone": "Europe/London",
+    "evidence_url": "https://www.jobs.ac.uk/job/DTY746/associate-professor-of-engineering-mechanical-engineering",
+    "evidence_quote": "Search-result summary, not verbatim page text: The jobs.ac.uk listing says the closing date for applications is 12:00 noon on Monday 8 February 2027. The Oxford engineering vacancies page also lists this post with a closing date of Feb 08, 2027."
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "jobs.ac.uk listing placed 2026-12-14; closing date 12:00 noon 8 February 2027",
+    "Oxford Engineering Science vacancies page (seen in search results) lists the same closing date",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the page and application form could not be fetched from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "application_url is the department's vacancies page; the specific application form was not seen",
+    "Contract type differs between sources (fixed-term on jobs.ac.uk vs permanent-track in the job description); not recorded",
+    "City not stated in the evidence seen; left null"
+  ],
+  "discovered_at": "2026-12-19T09:00:00Z",
+  "last_verified_at": "2026-12-19T02:55:57.301Z",
+  "id": "opp_6f33524dc30be533",
+  "fingerprint": "249959934a9f3c1d",
+  "content_hash": "sha256:bda0d43b3545e6814465f0d6b30772d300f4e42f79e30da92db2421f85cef5dd"
+}

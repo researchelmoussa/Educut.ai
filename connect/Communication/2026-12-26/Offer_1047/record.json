@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-26T06:00:00Z",
+  "last_verified_at": "2026-12-26T02:56:08.314Z",
+  "institution": {
+    "name": "University of Brescia (Università degli Studi di Brescia)",
+    "website": "https://www.unibs.it",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "opportunity_type": "phd",
+  "title": {
+    "value": "III Call for Applications to 2 PhD Programmes, XLII cycle, A.Y 2026/2027",
+    "evidence_url": "https://www.unibs.it/en/university/work-us/calls-and-notices/iii-call-applications-2-phd-programmes-xlii-cycle-ay-20262027",
+    "evidence_quote": "Search-result summary, not verbatim page text: University of Brescia calls-and-notices page titled \"III Call for Applications to 2 PhD Programmes, XLII cycle, A.Y 2026/2027\", covering the PhD programmes in Information Engineering and Mechanical and Industrial Engineering; approved by Rector's Decree dated 22/12/2026, n. 1327/2026."
+  },
+  "application_url": "https://www.unibs.it/en/university/work-us/calls-and-notices/iii-call-applications-2-phd-programmes-xlii-cycle-ay-20262027",
+  "source_url": "https://phdfinder.com/2026/12/26/italy-phd-position-in-biomaterial-engineering-at-university-of-brescia/",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": "Brescia",
+    "country": "Italy",
+    "country_code": "IT"
+  },
+  "field": "Information Engineering; Mechanical and Industrial Engineering",
+  "seniority": "PhD candidate",
+  "description_short": "Third call for applications to two University of Brescia PhD programmes, Information Engineering and Mechanical and Industrial Engineering, in the XLII cycle. Selection is based on the candidate's profile, a research project presentation and an interview.",
+  "published_at": {
+    "value": "2026-12-26",
+    "evidence_url": "https://phdfinder.com/2026/12/26/italy-phd-position-in-biomaterial-engineering-at-university-of-brescia/",
+    "evidence_quote": "Search-result summary, not verbatim page text: PhDFinder aggregator post dated 26 December 2026 (URL path /2026/12/26/) for PhD positions under the University of Brescia call for the Information Engineering and Mechanical and Industrial Engineering programmes, XLII cycle; the official call was approved by Rector's Decree dated 22/12/2026."
+  },
+  "deadline": {
+    "value": "2027-01-21T14:00:00+01:00",
+    "timezone": "Europe/Rome",
+    "evidence_url": "https://www.unibs.it/en/university/work-us/calls-and-notices/iii-call-applications-2-phd-programmes-xlii-cycle-ay-20262027",
+    "evidence_quote": "Search-result summary, not verbatim page text: The online application window closes on January 21, 2027 at 14:00 Italian time, and the programme is scheduled to start on March 20, 2027."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official University of Brescia call page (seen in search results) gives an online application deadline of 21 January 2027, 14:00 Italian time, which is in the future",
+    "Call approved by Rector's Decree dated 22/12/2026; PhDFinder listing dated 26 December 2026 repeats the 21 January 2027 deadline",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the call page and the Esse3 application portal could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Posting date taken from the PhDFinder listing date (26 December 2026); the call itself was approved by Rector's Decree dated 22/12/2026",
+    "The PhDFinder post headline mentions biomaterial engineering; the official call covers two whole PhD programmes, so the official call title is used",
+    "Number of positions per programme not seen on the official page (to be checked in Annexes A and B)",
+    "City taken from the institution's name and seat (Brescia)"
+  ],
+  "id": "opp_f641ef7860f8b713",
+  "fingerprint": "393aa80f81a915a6",
+  "content_hash": "sha256:72727c4d6b2145069862abb4d7228dd92a70a1fd84fac7542eb06681bad979f5"
+}

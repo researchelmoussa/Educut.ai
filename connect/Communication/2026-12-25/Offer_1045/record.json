@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "phd",
+  "title": {
+    "value": "PhD in Department of Strategy and Innovation 2027",
+    "evidence_url": "https://www.cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-department-strategy-and-innovation-2027",
+    "evidence_quote": "Search-result summary, not verbatim page text: CBS has a posting titled \"PhD in Department of Strategy and Innovation 2027\"; Copenhagen Business School invites applications for a number of vacant PhD scholarships at the Department of Strategy and Innovation. Expected starting date is 1 September 2027."
+  },
+  "institution": {
+    "name": "Copenhagen Business School (CBS)",
+    "website": "https://www.cbs.dk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-department-strategy-and-innovation-2027",
+  "source_url": "https://phdfinder.com/2026/12/21/denmark-phd-position-in-strategy-and-innovation-at-cbs/",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": null,
+    "country": "Denmark",
+    "country_code": "DK"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Strategy, innovation, entrepreneurship and international business",
+  "seniority": "PhD candidate",
+  "qualifications": [],
+  "skills": [],
+  "description_short": "PhD positions at the Department of Strategy and Innovation, Copenhagen Business School. Applicants may propose projects on advertised topics such as startups, talent and careers, AI adoption, corporate venturing, and multinational corporations and geopolitics, or other department topics.",
+  "published_at": {
+    "value": "2026-12-21",
+    "evidence_url": "https://phdfinder.com/2026/12/21/denmark-phd-position-in-strategy-and-innovation-at-cbs/",
+    "evidence_quote": "Search-result summary, not verbatim page text: PhDFinder aggregator post dated 21 December 2026 (URL path /2026/12/21/) for several PhD scholarships in the Department of Strategy and Innovation at Copenhagen Business School."
+  },
+  "deadline": {
+    "value": "2027-02-10",
+    "timezone": "Europe/Copenhagen",
+    "evidence_url": "https://www.cbs.dk/en/about-cbs/job-and-career/vacant-positions",
+    "evidence_quote": "Search-result summary, not verbatim page text: CBS's vacant positions page lists a \"PhD in Department of Strategy and Innovation 2027\" with an application deadline of 10 February 2027. (The PhDFinder copy of the advert also states: applications close on 10 February 2027.)"
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official CBS vacant-positions index (seen in search results) lists the posting with an application deadline of 10 February 2027, which is in the future",
+    "PhDFinder listing dated 21 December 2026 repeats the 10 February 2027 deadline and links to the CBS vacancy page",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the CBS page and its application form could not be fetched from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Posting date comes from the PhDFinder listing date (21 December 2026); the publication date on the CBS page itself was not seen",
+    "The deadline field on the CBS vacancy page was blank in one search snippet; the 10 February 2027 date comes from the CBS vacant-positions index summary and the PhDFinder copy",
+    "Deadline time of day not seen; timezone assumed from the institution's location",
+    "City not stated in the evidence seen; left null",
+    "Number of scholarships not stated (\"a number of\")",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified"
+  ],
+  "discovered_at": "2026-12-25T04:00:00Z",
+  "last_verified_at": "2026-12-25T03:01:12.558Z",
+  "id": "opp_7ffd4ffddbc53c98",
+  "fingerprint": "89cb42675658a3ae",
+  "content_hash": "sha256:18b9ced8a0ca7fc3f93aa59be26c89f2ff95ae224909ffefb9997e3cae5a4aca"
+}

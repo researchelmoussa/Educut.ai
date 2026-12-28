@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "scholarship",
+  "title": {
+    "value": "Stipendier til Master i Scienceundervisning 2027",
+    "evidence_url": "https://novonordiskfonden.dk/en/grant/631156/",
+    "evidence_quote": "Search-result summary, not verbatim page text: Stipendier til Master i Scienceundervisning 2027"
+  },
+  "institution": {
+    "name": "Novo Nordisk Fonden (Novo Nordisk Foundation)",
+    "website": "https://novonordiskfonden.dk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://novonordiskfonden.dk/en/grant/631156/",
+  "source_url": "https://novonordiskfonden.dk/en/grant/631156/",
+  "source_list_url": "https://fellowshipsguide.com/category/bs-ms-scholarships/",
+  "location": {
+    "city": null,
+    "country": "Denmark",
+    "country_code": "DK"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Science education",
+  "seniority": "Upper-secondary teachers",
+  "qualifications": [
+    "Degree with a science subject",
+    "Completed pedagogikum",
+    "At least two years of teaching experience at upper secondary level"
+  ],
+  "skills": [],
+  "description_short": "Novo Nordisk Fonden scholarships for upper-secondary teachers to take the Master in Science Teaching run by the University of Copenhagen. Applicants need a science degree, completed pedagogikum and upper-secondary teaching experience.",
+  "published_at": {
+    "value": "2026-12-03",
+    "evidence_url": "https://novonordiskfonden.dk/en/grant/?sort=DESC",
+    "evidence_quote": "Search-result summary, not verbatim page text: The grants archive lists the call as opening 3 December 2026 and closing 25 February 2027 at 2:00pm Copenhagen time."
+  },
+  "deadline": {
+    "value": "2027-02-25",
+    "timezone": "Europe/Copenhagen",
+    "evidence_url": "https://novonordiskfonden.dk/en/grant/?sort=DESC",
+    "evidence_quote": "Search-result summary, not verbatim page text: The grants archive lists the call as opening 3 December 2026 and closing 25 February 2027 at 2:00pm Copenhagen time."
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official Novo Nordisk Fonden grants archive seen in search results: call opens 3 December 2026, closes 25 February 2027 14:00 Copenhagen time",
+    "Posting date 2026-12-03 (on/after 2026-11-26) and deadline 2027-02-25 (after 2027-01-06, year stated) seen in search results of the posting",
+    "Status capped at OPEN_LIKELY: the page could not be fetched from this environment (egress proxy refused the host)"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "City not stated in the evidence seen; left null",
+    "published_at is the call opening date in the official grants archive",
+    "Eligibility details come from the foundation's Danish-language grant page, which a search summary described as partly carried over from an earlier call (budget line refers to 2025); verify",
+    "Call is for applicants in Denmark",
+    "Deadline time 14:00 Copenhagen; value recorded as date only"
+  ],
+  "discovered_at": "2026-12-17T00:00:00Z",
+  "last_verified_at": "2026-12-17T02:57:13.423Z",
+  "id": "opp_ff45bafb0588bc71",
+  "fingerprint": "1ae26f3c2af9c6a0",
+  "content_hash": "sha256:2fc7dcb9e7a007b89408ea355f75871d5aadeecec4267270f02a8e882bda76ac"
+}

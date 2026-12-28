@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "postdoc",
+  "title": {
+    "value": "Postdoctoral studies in RNA Biology and Genomics (scholarship)",
+    "evidence_url": "https://ki.varbi.com/en/what:job/jobID:1001763/",
+    "evidence_quote": "Search-result summary, not verbatim page text: Postdoctoral studies in RNA Biology and Genomics (scholarship), Karolinska Institutet, Solna (reference STÖD 2-5320/2026)"
+  },
+  "institution": {
+    "name": "Karolinska Institutet",
+    "website": "https://ki.se",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://ki.varbi.com/en/what:job/jobID:1001763/",
+  "source_url": "https://ki.varbi.com/en/what:job/jobID:1001763/",
+  "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+  "location": {
+    "city": "Solna",
+    "country": "Sweden",
+    "country_code": "SE"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "RNA biology and genomics",
+  "seniority": "Postdoctoral",
+  "qualifications": [
+    "Applicants who live in Sweden or previously studied at KI or another Swedish institution are excluded from scholarships",
+    "CV, publication list and a one-page summary of current work via Varbi"
+  ],
+  "skills": [],
+  "description_short": "Postdoctoral studies in the lab of Vicente Jose Pelechano Garcia at Karolinska Institutet, focused on genome-wide RNA methods and gene regulation. Applicants living in Sweden or previously studying at a Swedish institution are not eligible.",
+  "published_at": {
+    "value": "2026-12-15",
+    "evidence_url": "https://ki.varbi.com/en/what:job/jobID:1001763/",
+    "evidence_quote": "Search-result summary, not verbatim page text: The listing shows a published date of 15 December 2026 and a last application date of 17 January 2027 (reference STÖD 2-5320/2026)."
+  },
+  "deadline": {
+    "value": "2027-01-17",
+    "timezone": "Europe/Stockholm",
+    "evidence_url": "https://ki.varbi.com/en/what:job/jobID:1001763/",
+    "evidence_quote": "Search-result summary, not verbatim page text: The listing shows a published date of 15 December 2026 and a last application date of 17 January 2027. The KI job index page lists the RNA posting with a 2027-01-17 deadline."
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official KI Varbi posting (seen in search results): published 2026-12-15, last application date 2027-01-17",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the page and application form could not be fetched from this environment"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "The posting is a scholarship; eligibility excludes applicants resident in Sweden or with prior Swedish study",
+    "Search result linked the Dutch-language Varbi URL (/nl/); application_url uses the English path for the same job ID"
+  ],
+  "discovered_at": "2026-12-19T09:00:00Z",
+  "last_verified_at": "2026-12-19T03:05:28.563Z",
+  "id": "opp_8360c47ce00125b8",
+  "fingerprint": "12eac56ce50c776a",
+  "content_hash": "sha256:0c79d017951275acfd1f56b1290848c3062ac583709e551c440a63e36a7a367a"
+}

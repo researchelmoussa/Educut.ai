@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-26T06:00:00Z",
+  "last_verified_at": "2026-12-26T03:02:41.090Z",
+  "institution": {
+    "name": "University of Birmingham",
+    "website": "https://www.birmingham.ac.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "opportunity_type": "phd",
+  "title": {
+    "value": "PhD Studentship: Hydrogen Permeation and Degradation in Structural Materials for Energy Applications",
+    "evidence_url": "https://www.jobs.ac.uk/job/DUB809/phd-studentship-hydrogen-permeation-and-degradation-in-structural-materials-for-energy-applications",
+    "evidence_quote": "Search-result summary, not verbatim page text: jobs.ac.uk listing \"PhD Studentship: Hydrogen Permeation and Degradation in Structural Materials for Energy Applications at University of Birmingham\"."
+  },
+  "application_url": "https://www.jobs.ac.uk/job/DUB809/phd-studentship-hydrogen-permeation-and-degradation-in-structural-materials-for-energy-applications",
+  "source_url": "https://www.jobs.ac.uk/job/DUB809/phd-studentship-hydrogen-permeation-and-degradation-in-structural-materials-for-energy-applications",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": "Birmingham",
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "field": "Materials science; hydrogen and energy materials",
+  "seniority": "PhD candidate",
+  "description_short": "PhD position at the University of Birmingham on hydrogen permeation and degradation in structural materials for energy applications. The listing states it is open to UK Home students.",
+  "published_at": {
+    "value": "2026-12-23",
+    "evidence_url": "https://www.jobs.ac.uk/job/DUB809/phd-studentship-hydrogen-permeation-and-degradation-in-structural-materials-for-energy-applications",
+    "evidence_quote": "Search-result summary, not verbatim page text: Placed On: 23rd December 2026 · Closes: 26th February 2027"
+  },
+  "deadline": {
+    "value": "2027-02-26",
+    "timezone": "Europe/London",
+    "evidence_url": "https://www.jobs.ac.uk/job/DUB809/phd-studentship-hydrogen-permeation-and-degradation-in-structural-materials-for-energy-applications",
+    "evidence_quote": "Search-result summary, not verbatim page text: Placed On: 23rd December 2026 · Closes: 26th February 2027"
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "jobs.ac.uk listing (seen in search results) shows Placed On 23 December 2026 and Closes 26 February 2027, a future date",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the listing and the University of Birmingham application page could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Evidence comes from the jobs.ac.uk job portal, not the University of Birmingham's own page",
+    "Eligibility restricted to UK Home students according to the listing",
+    "Closing time of day not seen; timezone assumed from the institution's location",
+    "City taken from the institution's name; the listing text was not read in full"
+  ],
+  "id": "opp_cde9d52308a58cbb",
+  "fingerprint": "988b83ad89cb1be0",
+  "content_hash": "sha256:5cd1735029b45fb4e58e151ec775b2fe869ea4c5bcc5f97082b9d9d7ae24743b"
+}

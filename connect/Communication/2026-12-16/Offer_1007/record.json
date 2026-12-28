@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "opportunity_type": "internship",
+  "title": {
+    "value": "Summer internships",
+    "evidence_url": "https://www.mpia.de/en/careers/internships/summer",
+    "evidence_quote": "Search-result summary, not verbatim page text: Summer internships (MPIA page title): MPIA's 2027 summer internship page, dated December 4, 2026, says applications for the 2027 internship are OPEN until January 14th, 11:59 CET."
+  },
+  "institution": {
+    "name": "Max Planck Institute for Astronomy (MPIA)",
+    "website": "https://www.mpia.de",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.mpia.de/en/careers/internships/summer",
+  "source_url": "https://www.mpia.de/en/careers/internships/summer",
+  "source_list_url": "https://fellowshipsguide.com/category/internships/",
+  "location": {
+    "city": "Heidelberg",
+    "country": "Germany",
+    "country_code": "DE"
+  },
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "field": "Astronomy and astrophysics",
+  "seniority": "Bachelor and master students",
+  "qualifications": [
+    "Bachelor or master student",
+    "Not open to students holding a master's degree obtained in 2025 or earlier, or already enrolled in a PhD programme"
+  ],
+  "skills": [],
+  "description_short": "Summer research internships at the Max Planck Institute for Astronomy in Heidelberg for bachelor and master students worldwide, working in person on research projects in English. Applications use MPIA's online application system.",
+  "published_at": {
+    "value": "2026-12-04",
+    "evidence_url": "https://www.mpia.de/en/careers/internships/summer",
+    "evidence_quote": "Search-result summary, not verbatim page text: MPIA's 2027 summer internship page, dated December 4, 2026, says applications for the 2027 internship are OPEN until January 14th, 11:59 CET."
+  },
+  "deadline": {
+    "value": "2027-01-14T11:59:00+01:00",
+    "timezone": "Europe/Berlin",
+    "evidence_url": "https://www.mpia.de/en/careers/internships/summer",
+    "evidence_quote": "Search-result summary, not verbatim page text: all application documents will be due on January 14th, 2027 11:59 CET and must be submitted using our online application system."
+  },
+  "compensation": null,
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official MPIA summer internships page seen in search results: dated December 4, 2026; applications OPEN until January 14th, 2027 11:59 CET",
+    "Posted on/after 2026-11-25; deadline after 2027-01-05 with the year stated",
+    "Status capped at OPEN_LIKELY: the official page could not be fetched from this environment (egress proxy refused the host)"
+  ],
+  "pipeline_status": "DISCOVERED",
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation, duration, start date and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Number of internships differs between an older German-language MPIA page and the 2027 English page; not recorded",
+    "Visa eligibility rules apply to non-EU bachelor students (at least four completed semesters)"
+  ],
+  "discovered_at": "2026-12-16T00:00:00Z",
+  "last_verified_at": "2026-12-16T03:00:49.906Z",
+  "id": "opp_0d0dd274a90464ac",
+  "fingerprint": "467c0d201bdb2f61",
+  "content_hash": "sha256:4b8480b49b035655bd04b8ebeb1000e5acd5f32f48190607f05df0a8b6648574"
+}

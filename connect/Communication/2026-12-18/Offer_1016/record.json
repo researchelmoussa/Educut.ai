@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-18T09:00:00Z",
+  "last_verified_at": "2026-12-18T03:04:58.074Z",
+  "skills": [],
+  "qualifications": [
+    "Currently enrolled as an undergraduate or graduate student (Bachelor's or Master's program) at a university outside Japan",
+    "Doctoral course students are not accepted"
+  ],
+  "application_status": "OPEN_LIKELY",
+  "opportunity_type": "research",
+  "title": {
+    "value": "International Summer Program (ISP)",
+    "evidence_url": "https://www.sci.osaka-u.ac.jp/en/international-summer-program-isp/",
+    "evidence_quote": "Search-result summary, not verbatim page text: International Summer Program (ISP) ... The University of Osaka School of Science lists the Application Deadline · 5 pm on January 8, 2027 (JST)."
+  },
+  "institution": {
+    "name": "The University of Osaka, School of Science",
+    "website": "https://www.sci.osaka-u.ac.jp",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://www.sci.osaka-u.ac.jp/en/international-summer-program-isp/",
+  "source_url": "https://www.sci.osaka-u.ac.jp/en/international-summer-program-isp/",
+  "source_list_url": "https://fellowshipsguide.com/category/summer-schools/",
+  "location": {
+    "city": null,
+    "country": "Japan",
+    "country_code": "JP"
+  },
+  "work_arrangement": "onsite",
+  "field": "Science (research program for international students)",
+  "seniority": "Bachelor's or Master's students",
+  "description_short": "A School of Science program at the University of Osaka for students enrolled in a bachelor's or master's program at a university outside Japan; doctoral students are not accepted.",
+  "published_at": {
+    "value": "2026-11-30",
+    "evidence_url": "https://www.sci.osaka-u.ac.jp/en/international-summer-program-isp/",
+    "evidence_quote": "Search-result summary, not verbatim page text: Applications open at 1 pm JST on November 30, 2026, and close at 5 pm JST on January 8, 2027 (1 pm on November 30, 2026 – 5 pm on January 8, 2027)."
+  },
+  "deadline": {
+    "value": "2027-01-08T17:00:00+09:00",
+    "timezone": "Asia/Tokyo",
+    "evidence_url": "https://www.sci.osaka-u.ac.jp/en/international-summer-program-isp/",
+    "evidence_quote": "Search-result summary, not verbatim page text: Application Deadline · 5 pm on January 8, 2027 (JST)."
+  },
+  "status_evidence": [
+    "Official School of Science page (seen in search results): application window 1 pm JST 2026-11-30 to 5 pm JST 2027-01-08",
+    "Status capped at OPEN_LIKELY: the page and online application could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Posting date taken as the opening of the application window (2026-11-30); no separate publication date for the 2027 call was seen",
+    "City not stated in the evidence seen; left null",
+    "The online application form itself was not seen; application_url is the official program page"
+  ],
+  "id": "opp_e9f79b54a89d563b",
+  "fingerprint": "459b237f8b3cbde0",
+  "content_hash": "sha256:72138e0c9b4aba92acfc18c4da4b231c7b3e3e44f2c89a0613d5ba771123c64e"
+}

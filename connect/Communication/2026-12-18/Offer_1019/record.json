@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-18T09:00:00Z",
+  "last_verified_at": "2026-12-18T03:05:04.724Z",
+  "skills": [],
+  "qualifications": [
+    "Abstract of 200–300 words submitted through the conference website form"
+  ],
+  "application_status": "OPEN_LIKELY",
+  "opportunity_type": "other",
+  "title": {
+    "value": "25th International Conference on Onomastics",
+    "evidence_url": "https://linguistlist.org/issues/37/4112/",
+    "evidence_quote": "Search-result summary, not verbatim page text: LINGUIST List 37.4112 Confs: 25th International Conference on Onomastics (Poland)"
+  },
+  "institution": {
+    "name": "Institute of Polish Language of the Polish Academy of Sciences",
+    "website": null,
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "application_url": "https://25mioko.ijppan.pl/en/",
+  "source_url": "https://linguistlist.org/issues/37/4112/",
+  "source_list_url": "https://fellowshipsguide.com/category/conferences/",
+  "location": {
+    "city": "Kraków",
+    "country": "Poland",
+    "country_code": "PL"
+  },
+  "work_arrangement": "onsite",
+  "field": "Onomastics (linguistics)",
+  "seniority": null,
+  "description_short": "Call for abstracts for the 25th MiOKO conference, \"Proper Names and World(s): Towards Open Onomastics\", hosted by the Institute of Polish Language (Polish Academy of Sciences) and the Jagiellonian University's Faculty of Philology. Polish, other Slavic languages and English accepted.",
+  "published_at": {
+    "value": "2026-12-08",
+    "evidence_url": "https://linguistlist.org/issues/37/4112/",
+    "evidence_quote": "Search-result summary, not verbatim page text: The LINGUIST List announcement (Issue 37.4112, posted December 8, 2026) confirms the conference details. The organiser's message is dated 7 December 2026."
+  },
+  "deadline": {
+    "value": "2027-03-31",
+    "timezone": null,
+    "evidence_url": "https://linguistlist.org/issues/37/4112/",
+    "evidence_quote": "Search-result summary, not verbatim page text: Submission Deadline: 31-Mar-2027 ... Please submit an abstract of 200–300 words by 31 March 2027 using the submission form on the conference website."
+  },
+  "status_evidence": [
+    "LINGUIST List issue 37.4112 (seen in search results), posted 2026-12-08, gives the submission deadline 31-Mar-2027 (year stated, after 2027-01-07)",
+    "Submission is through the form on the conference website https://25mioko.ijppan.pl/en/",
+    "Status capped at OPEN_LIKELY: neither page could be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Posting date is the LINGUIST List announcement date; the conference website's own publication date was not seen",
+    "Institution website not confirmed; left null",
+    "The organisers reserve the right to select papers; on-site format assumed from the conference listing, not confirmed",
+    "Deadline time and time zone not stated"
+  ],
+  "id": "opp_1fb519db58f62bfd",
+  "fingerprint": "d0e98a75634737f9",
+  "content_hash": "sha256:16dee5bd7d10ab8271712b362e4b8ebf174cd3863048fb42957baba1e0d574fa"
+}
