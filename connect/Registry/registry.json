@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-27T03:00:09.270Z",
+  "updated_at": "2026-12-28T03:06:19.341Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -45391,7 +45391,7 @@
       "deadline": "2026-12-27T23:55:00+01:00",
       "content_hash": "sha256:0314d75282414b4188a1e663ee8bb18e8d0bff7a047a1255ef892f536d15d6bb",
       "last_verified_at": "2026-11-18T02:58:37.330Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-18T02:58:37.471Z",
       "history": [
         {
@@ -45435,6 +45435,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-28T02:49:49.520Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-27T23:55:00+01:00 passed"
         }
       ],
       "offer_number": 643
@@ -72763,6 +72770,382 @@
           "reason": "application_status=OPEN_LIKELY"
         }
       ]
+    },
+    "opp_f026515d2c1322c4": {
+      "id": "opp_f026515d2c1322c4",
+      "fingerprint": "c5c1ce9324547a8d",
+      "title": "Postdoctoral Research Position at the Center for Language, Meaning and Society (CLaMS)",
+      "institution": "University of Graz, Center for Language, Meaning and Society (CLaMS)",
+      "city": "Graz",
+      "country": "Austria",
+      "source_url": "https://phdfinder.com/2026/12/21/austria-postdoc-position-in-formal-semantics-at-university-of-graz/",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://jobs.uni-graz.at/en/jobs/c34626b0-e05e-4582-b7df-b3c16f88ca01",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-01",
+      "content_hash": "sha256:5de2351916e6119ab710d1e08316d37207b438767d8a15244562d845003d83a3",
+      "last_verified_at": "2026-12-28T03:03:24.948Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-28T03:03:31.055Z",
+      "history": [
+        {
+          "at": "2026-12-28T03:03:31.055Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-28T03:03:31.056Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_35ef60ccbe5d425e": {
+      "id": "opp_35ef60ccbe5d425e",
+      "fingerprint": "75af4d652a2b0a9a",
+      "title": "Call for 2 PhD hiring, under the scope of the project 6GLOBAL",
+      "institution": "Instituto de Telecomunicações (IT)",
+      "city": "Aveiro",
+      "country": "Portugal",
+      "source_url": "https://phdfinder.com/2026/12/25/portugal-postdoc-position-in-software-defined-networking-at-it/",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://www.it.pt/Positions/PostDoc/838",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-22",
+      "content_hash": "sha256:df0209e9782bfac0be5bd04b5e0fb90f6bea6addaf3a4bf968f8b1bf7910df0f",
+      "last_verified_at": "2026-12-28T03:03:25.277Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-28T03:03:31.350Z",
+      "history": [
+        {
+          "at": "2026-12-28T03:03:31.350Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-28T03:03:31.350Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_0fa4d509166ebf07": {
+      "id": "opp_0fa4d509166ebf07",
+      "fingerprint": "0f31d6e41688de71",
+      "title": "2027 Richard C. Longworth Media Fellowships",
+      "institution": "Pulitzer Center",
+      "city": null,
+      "country": "United States",
+      "source_url": "https://opportunitydesk.org/2026/12/16/richard-c-longworth-media-fellowships-2027/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/longworth-media-fellowships",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-01",
+      "content_hash": "sha256:d1a63010e89892623056bb4b9559c416bfbf5679784bd7dc9377e1bbabd92008",
+      "last_verified_at": "2026-12-28T03:03:25.496Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-28T03:03:31.627Z",
+      "history": [
+        {
+          "at": "2026-12-28T03:03:31.627Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-28T03:03:31.627Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-28T03:06:05.558Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-28T03:06:05.558Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-28T03:06:18.080Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-28T03:06:18.080Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1056
+    },
+    "opp_469055a991c95687": {
+      "id": "opp_469055a991c95687",
+      "fingerprint": "c8db7c2481ab4cf4",
+      "title": "PhD-candidate in Translational Prostate Cancer Biology",
+      "institution": "Maastro",
+      "city": "Maastricht",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/en/jobs/366811/phd-candidate-in-translational-prostate-cancer-biology/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366811/phd-candidate-in-translational-prostate-cancer-biology/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-22",
+      "content_hash": "sha256:29f9468e751943d2708f11e0c888ee23b37681a28abee2de9c82ef17bc6364b9",
+      "last_verified_at": "2026-12-28T03:03:25.699Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-28T03:03:31.894Z",
+      "history": [
+        {
+          "at": "2026-12-28T03:03:31.894Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-28T03:03:31.894Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-28T03:06:06.797Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-28T03:06:06.797Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-28T03:06:19.341Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-28T03:06:19.341Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1059
+    },
+    "opp_9b26022be78e5308": {
+      "id": "opp_9b26022be78e5308",
+      "fingerprint": "0cc8d9ab62af1ce2",
+      "title": "Travel Grants - PyCon US 2027",
+      "institution": "Python Software Foundation (PyCon US)",
+      "city": "Long Beach",
+      "country": "United States",
+      "source_url": "https://pycon.blogspot.com/2026/12/the-news-youve-been-waiting-for-is.html",
+      "source_list_url": "https://fellowshipsguide.com/category/conferences/",
+      "application_url": "https://us.pycon.org/2027/attend/travel-grants/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-19T23:59:59-05:00",
+      "content_hash": "sha256:5a2e6dbda0eff7afd9e919e4b090c01bccd289b35d6ce0f6c7abd79d40bf584e",
+      "last_verified_at": "2026-12-28T03:03:25.922Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-28T03:03:32.159Z",
+      "history": [
+        {
+          "at": "2026-12-28T03:03:32.159Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-28T03:03:32.159Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-28T03:06:06.014Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-28T03:06:06.014Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-28T03:06:18.487Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-28T03:06:18.487Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1057
+    },
+    "opp_585e2a7d5636194a": {
+      "id": "opp_585e2a7d5636194a",
+      "fingerprint": "c932f9826e3d0e06",
+      "title": "Assistant / Associate Professor of Delta Geotechnics",
+      "institution": "Delft University of Technology (TU Delft)",
+      "city": "Delft",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/en/jobs/366661/assistant-associate-professor-of-delta-geotechnics/",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366661/assistant-associate-professor-of-delta-geotechnics/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-19",
+      "content_hash": "sha256:f35f0938fd127ae7a968da42857919c10b7037479f560706ec55d8f14c8674fb",
+      "last_verified_at": "2026-12-28T03:03:26.156Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-28T03:03:32.425Z",
+      "history": [
+        {
+          "at": "2026-12-28T03:03:32.425Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-28T03:03:32.425Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-28T03:06:06.418Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-28T03:06:06.418Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-28T03:06:18.940Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-28T03:06:18.940Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1058
+    },
+    "opp_36036110f0538329": {
+      "id": "opp_36036110f0538329",
+      "fingerprint": "68d34b2077d4466a",
+      "title": "PhD position in 3D Electron Ptychography of 2D Materials",
+      "institution": "Utrecht University, Debye Institute for Nanomaterials Science",
+      "city": "Utrecht",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/en/jobs/366705/phd-position-in-3d-electron-ptychography-of-2d-materials/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.uu.nl/en/organisation/working-at-utrecht-university/jobs/phd-position-in-3d-electron-ptychography-of-2d-materials",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-01",
+      "content_hash": "sha256:ad0af50b041b3ef443ed29f9b86ce7f3e666f8be18e0746513b1539fef86f16f",
+      "last_verified_at": "2026-12-28T03:03:26.383Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-28T03:03:32.659Z",
+      "history": [
+        {
+          "at": "2026-12-28T03:03:32.659Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-28T03:03:32.660Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-28T03:06:11.821Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-28T03:06:11.822Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-28T03:06:17.518Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-28T03:06:17.518Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1055
     }
   },
   "seen_urls": {
@@ -74225,7 +74608,19 @@
     "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027": "opp_670dfe75bee69eef",
     "https://digitalminds.cam/fellowship": "opp_670dfe75bee69eef",
     "https://euraxess.ec.europa.eu/jobs/487920": "opp_d9d95693c5195cb3",
-    "https://euraxess.ec.europa.eu/jobs/487280": "opp_7ab7b0a58eea87d6"
+    "https://euraxess.ec.europa.eu/jobs/487280": "opp_7ab7b0a58eea87d6",
+    "https://phdfinder.com/2026/12/21/austria-postdoc-position-in-formal-semantics-at-university-of-graz": "opp_f026515d2c1322c4",
+    "https://jobs.uni-graz.at/en/jobs/c34626b0-e05e-4582-b7df-b3c16f88ca01": "opp_f026515d2c1322c4",
+    "https://phdfinder.com/2026/12/25/portugal-postdoc-position-in-software-defined-networking-at-it": "opp_35ef60ccbe5d425e",
+    "https://it.pt/Positions/PostDoc/838": "opp_35ef60ccbe5d425e",
+    "https://opportunitydesk.org/2026/12/16/richard-c-longworth-media-fellowships-2027": "opp_0fa4d509166ebf07",
+    "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/longworth-media-fellowships": "opp_0fa4d509166ebf07",
+    "https://academictransfer.com/en/jobs/366811/phd-candidate-in-translational-prostate-cancer-biology": "opp_469055a991c95687",
+    "https://pycon.blogspot.com/2026/12/the-news-youve-been-waiting-for-is.html": "opp_9b26022be78e5308",
+    "https://us.pycon.org/2027/attend/travel-grants": "opp_9b26022be78e5308",
+    "https://academictransfer.com/en/jobs/366661/assistant-associate-professor-of-delta-geotechnics": "opp_585e2a7d5636194a",
+    "https://academictransfer.com/en/jobs/366705/phd-position-in-3d-electron-ptychography-of-2d-materials": "opp_36036110f0538329",
+    "https://uu.nl/en/organisation/working-at-utrecht-university/jobs/phd-position-in-3d-electron-ptychography-of-2d-materials": "opp_36036110f0538329"
   },
-  "last_offer_number": 1054
+  "last_offer_number": 1059
 }
