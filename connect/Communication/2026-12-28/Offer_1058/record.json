@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-28T04:30:00Z",
+  "last_verified_at": "2026-12-28T03:03:26.156Z",
+  "opportunity_type": "academic_position",
+  "institution": {
+    "name": "Delft University of Technology (TU Delft)",
+    "website": "https://www.tudelft.nl",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "Assistant / Associate Professor of Delta Geotechnics",
+    "evidence_url": "https://www.academictransfer.com/en/jobs/366661/assistant-associate-professor-of-delta-geotechnics/",
+    "evidence_quote": "Search-result summary, not verbatim page text: AcademicTransfer listing 366661 titled \"Assistant / Associate Professor of Delta Geotechnics\", Delft University of Technology (TU Delft), Vacancy ID 4238."
+  },
+  "application_url": "https://www.academictransfer.com/en/jobs/366661/assistant-associate-professor-of-delta-geotechnics/",
+  "source_url": "https://www.academictransfer.com/en/jobs/366661/assistant-associate-professor-of-delta-geotechnics/",
+  "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+  "location": {
+    "city": "Delft",
+    "country": "Netherlands",
+    "country_code": "NL"
+  },
+  "field": "Geotechnical engineering; geoscience and engineering",
+  "seniority": "Assistant / Associate Professor",
+  "description_short": "Academic position in the Department of Geoscience and Engineering at TU Delft on how soils and sediments behave in deltaic environments, including dike and embankment design, coupled processes, geohazards, and environmental and energy geotechnics.",
+  "published_at": {
+    "value": "2026-12-18",
+    "evidence_url": "https://www.academictransfer.com/en/jobs/366661/assistant-associate-professor-of-delta-geotechnics/",
+    "evidence_quote": "Search-result summary, not verbatim page text: AcademicTransfer listing for TU Delft Assistant / Associate Professor of Delta Geotechnics: Deadline 19 Feb '27, Published 18 Dec '26, Vacancy ID 4238."
+  },
+  "deadline": {
+    "value": "2027-02-19",
+    "timezone": "Europe/Amsterdam",
+    "evidence_url": "https://www.academictransfer.com/en/jobs/366661/assistant-associate-professor-of-delta-geotechnics/",
+    "evidence_quote": "Search-result summary, not verbatim page text: AcademicTransfer listing (Vacancy ID 4238) shows Deadline 19 Feb '27; the posting says applications are due no later than 19 February 2027."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "AcademicTransfer listing (seen in search results) gives a deadline of 19 February 2027, a future date",
+    "Published on AcademicTransfer on 18 December 2026",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the pages could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Evidence comes from the AcademicTransfer listing; the TU Delft careers-site copy was not seen",
+    "Contract type not confirmed"
+  ],
+  "id": "opp_585e2a7d5636194a",
+  "fingerprint": "c932f9826e3d0e06",
+  "content_hash": "sha256:f35f0938fd127ae7a968da42857919c10b7037479f560706ec55d8f14c8674fb"
+}
