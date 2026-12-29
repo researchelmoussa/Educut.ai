@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [
+    "Aged 22 to 32",
+    "Enrolled in a graduate programme when applying",
+    "Fluent written and spoken English",
+    "Not working full-time"
+  ],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-29T02:58:40Z",
+  "last_verified_at": "2026-12-29T03:09:42.659Z",
+  "opportunity_type": "professional_development",
+  "institution": {
+    "name": "United Nations Office at Geneva",
+    "website": "https://www.ungeneva.org",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "Graduate Study Programme",
+    "evidence_url": "https://www.ungeneva.org/en/engage/students-graduates/graduate-study-programme",
+    "evidence_quote": "Search-result summary, not verbatim page text: UN Geneva page heading: Graduate Study Programme"
+  },
+  "application_url": "https://www.ungeneva.org/en/engage/students-graduates/graduate-study-programme",
+  "source_url": "https://www.globalsouthopportunities.com/2026/12/16/graduate-40/",
+  "source_list_url": "https://fellowshipsguide.com/category/summer-schools/",
+  "location": {
+    "city": "Geneva",
+    "country": "Switzerland",
+    "country_code": "CH"
+  },
+  "field": "Multilateralism; communications; international relations",
+  "seniority": "Graduate students",
+  "description_short": "Programme at the Palais des Nations on the theme \"From Geneva to the World: Communicating Multilateralism in the Age of AI\", open to graduate students aged 22 to 32 from all academic backgrounds.",
+  "published_at": {
+    "value": "2026-12-16",
+    "evidence_url": "https://www.ungeneva.org/en/engage/students-graduates/graduate-study-programme",
+    "evidence_quote": "Search-result summary, not verbatim page text: The official UN Geneva page lists the application window for the 65th Graduate Study Programme as 16 December 2026 to 28 February 2027; Global South Opportunities listed it on 16 December 2026 (URL /2026/12/16/)."
+  },
+  "deadline": {
+    "value": "2027-02-28T23:59:00+01:00",
+    "timezone": "Europe/Zurich",
+    "evidence_url": "https://www.ungeneva.org/en/engage/students-graduates/graduate-study-programme",
+    "evidence_quote": "Search-result summary, not verbatim page text: The official UN Geneva site lists the application window as 16 December 2026 to 28 February 2027; UNRIC also gives 28 February 2027 as the deadline (midnight Geneva time per one source)."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official UN Geneva page (seen in search results) says applications are open from 16 December 2026 to 28 February 2027 and links to the online form",
+    "UNRIC confirms the 28 February 2027 deadline",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the pages could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Applications go through an online (SurveyMonkey) form linked from the official page; the form itself was not checked",
+    "Programme dates 28 June to 9 July 2027 per the official page (not shown in the description by rule)",
+    "Participants pay their own travel, visa, accommodation and meals per the official page",
+    "Title taken from the UNRIC heading; the UN Geneva page heading is \"Graduate Study Programme\"",
+    "Exact deadline time (midnight CET) given by one secondary source only"
+  ],
+  "id": "opp_da2bb1162625134a",
+  "fingerprint": "88f3c51efb1f12ed",
+  "content_hash": "sha256:ac74249cbc8407c3176d0e780ec8d233daa57383b846ca8abc1b36ec5e10f878"
+}
