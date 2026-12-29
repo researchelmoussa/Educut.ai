@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-28T03:06:19.341Z",
+  "updated_at": "2026-12-29T03:11:45.601Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -50776,7 +50776,7 @@
       "deadline": "2026-12-27",
       "content_hash": "sha256:29570920e7f2803dadcda4f5e4b523ba74d835805297c36580ce7cacc0585155",
       "last_verified_at": "2026-11-21T03:01:00.783Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-21T03:01:16.915Z",
       "history": [
         {
@@ -50820,6 +50820,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-29T02:51:12.426Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-27 passed"
         }
       ],
       "offer_number": 717
@@ -55519,7 +55526,7 @@
       "deadline": "2026-12-27",
       "content_hash": "sha256:c7285ce7e1e5f7ebe30754532eaec2f201faa98e10bd1f42c3781964ba214243",
       "last_verified_at": "2026-11-26T03:05:07.785Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-26T03:05:07.965Z",
       "history": [
         {
@@ -55563,6 +55570,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-29T02:51:12.427Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-27 passed"
         }
       ],
       "offer_number": 782
@@ -73146,6 +73160,648 @@
         }
       ],
       "offer_number": 1055
+    },
+    "opp_8624afcff90d76ec": {
+      "id": "opp_8624afcff90d76ec",
+      "fingerprint": "cf419f3caccd129e",
+      "title": "FAIM -KU Leuven vacancy : three PhD positions in fair AI (Marie Skłodowska-Curie Doctoral Network)",
+      "institution": "KU Leuven",
+      "city": "Leuven",
+      "country": "Belgium",
+      "source_url": "https://phdfinder.com/2026/12/19/belgium-phd-position-in-fair-ai-resource-allocation-at-ku-leuven/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.kuleuven.be/personeel/jobsite/jobs/60799599",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-03-05T23:59:00+01:00",
+      "content_hash": "sha256:2c79e6e804d97e1f594485e6d0136cd933587669f64c23b77584485aa39f6de5",
+      "last_verified_at": "2026-12-29T02:58:44.871Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-29T02:58:48.871Z",
+      "history": [
+        {
+          "at": "2026-12-29T02:58:48.871Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-29T02:58:48.872Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-29T03:11:38.665Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-29T03:11:38.665Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-29T03:11:45.601Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-29T03:11:45.601Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1067
+    },
+    "opp_da2bb1162625134a": {
+      "id": "opp_da2bb1162625134a",
+      "fingerprint": "88f3c51efb1f12ed",
+      "title": "Graduate Study Programme",
+      "institution": "United Nations Office at Geneva",
+      "city": "Geneva",
+      "country": "Switzerland",
+      "source_url": "https://www.globalsouthopportunities.com/2026/12/16/graduate-40/",
+      "source_list_url": "https://fellowshipsguide.com/category/summer-schools/",
+      "application_url": "https://www.ungeneva.org/en/engage/students-graduates/graduate-study-programme",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-28T23:59:00+01:00",
+      "content_hash": "sha256:ac74249cbc8407c3176d0e780ec8d233daa57383b846ca8abc1b36ec5e10f878",
+      "last_verified_at": "2026-12-29T03:09:42.659Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-29T02:58:49.008Z",
+      "history": [
+        {
+          "at": "2026-12-29T02:58:49.009Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-29T02:58:49.009Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-29T03:09:42.787Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-29T03:11:38.522Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-29T03:11:38.522Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-29T03:11:45.470Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-29T03:11:45.470Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1066
+    },
+    "opp_d0f9268897a26037": {
+      "id": "opp_d0f9268897a26037",
+      "fingerprint": "e33d2fff1f1216a5",
+      "title": "Doctoral position in Multilingualism",
+      "institution": "University of Gothenburg, Department of Swedish, Multilingualism and Language Technology",
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "source_url": "https://phdfinder.com/2026/12/27/sweden-phd-position-in-multilingualism-research-at-university-of-gothenburg/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42238",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-24T23:59:00+01:00",
+      "content_hash": "sha256:dc6d6399b910b02cbab21239835b9e1449d7ab567383f34727260f9ff9c90e3c",
+      "last_verified_at": "2026-12-29T03:01:31.952Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-29T03:01:32.078Z",
+      "history": [
+        {
+          "at": "2026-12-29T03:01:32.078Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-29T03:01:32.079Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_f9e6e7e1ac5f487b": {
+      "id": "opp_f9e6e7e1ac5f487b",
+      "fingerprint": "c772e6be5b81a4a3",
+      "title": "Doctoral position in Scandinavian languages",
+      "institution": "University of Gothenburg, Department of Swedish, Multilingualism and Language Technology",
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "source_url": "https://phdfinder.com/2026/12/27/sweden-phd-position-in-scandinavian-languages-at-university-of-gothenburg/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42236",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-24T23:59:00+01:00",
+      "content_hash": "sha256:bf87e6adbdcd257833c5e5b434d81cee55d6a7dcdcdfb7b3344357b85cdd8095",
+      "last_verified_at": "2026-12-29T03:01:32.204Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-29T03:01:32.324Z",
+      "history": [
+        {
+          "at": "2026-12-29T03:01:32.324Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-29T03:01:32.325Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_0c8df6fd6b9a7cc3": {
+      "id": "opp_0c8df6fd6b9a7cc3",
+      "fingerprint": "0a1447e6b7e752a8",
+      "title": "Doctoral position in Language Technology",
+      "institution": "University of Gothenburg, Department of Swedish, Multilingualism and Language Technology",
+      "city": "Gothenburg",
+      "country": "Sweden",
+      "source_url": "https://phdfinder.com/2026/12/27/sweden-phd-position-in-language-technology-at-university-of-gothenburg/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://web103.reachmee.com/ext/I005/1035/job?site=7&lang=UK&validator=9b89bead79bb7258ad55c8d75228e5b7&job_id=42228",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-24T23:59:00+01:00",
+      "content_hash": "sha256:d9a76b06262358877f7afe5bad303f166b22efd9991ca21273c41409619e5cdf",
+      "last_verified_at": "2026-12-29T03:01:32.450Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-29T03:01:32.571Z",
+      "history": [
+        {
+          "at": "2026-12-29T03:01:32.571Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-29T03:01:32.571Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_f2a0ff1d71ac23f7": {
+      "id": "opp_f2a0ff1d71ac23f7",
+      "fingerprint": "34eb4574deb4f133",
+      "title": "PhD student in Business Administration with focus on Marketing",
+      "institution": "Stockholm University, Stockholm Business School",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "source_url": "https://phdfinder.com/2026/12/17/sweden-phd-position-in-critical-marketing-at-stockholm-university/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://su.varbi.com/what:job/jobID:997322/where:4",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-01T23:59:00+01:00",
+      "content_hash": "sha256:8499efcf2f82645e87cc1d1c180ff575c57b621703b82116fb4c90223c31a22d",
+      "last_verified_at": "2026-12-29T03:01:32.696Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-29T03:01:32.814Z",
+      "history": [
+        {
+          "at": "2026-12-29T03:01:32.814Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-29T03:01:32.814Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-29T03:11:37.665Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-29T03:11:37.665Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-29T03:11:44.662Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-29T03:11:44.662Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1060
+    },
+    "opp_5bdffbeda55a0fb2": {
+      "id": "opp_5bdffbeda55a0fb2",
+      "fingerprint": "f5746bc279e00aa4",
+      "title": "PhD student in Linguistics with a specialisation in the acquisition and use of Arabic, Turkish or other minority languages in Sweden",
+      "institution": "Uppsala University, Department of Linguistics and Philology",
+      "city": "Uppsala",
+      "country": "Sweden",
+      "source_url": "https://phdfinder.com/2026/12/15/sweden-phd-position-in-minority-language-acquisition-at-uppsala-university/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=1000161",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-15",
+      "content_hash": "sha256:3854fa6d306ad043b962f6fb78bb60fabc6c80d7d8f3339f6f89ee6a1b16602c",
+      "last_verified_at": "2026-12-29T03:02:13.568Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-29T03:02:13.684Z",
+      "history": [
+        {
+          "at": "2026-12-29T03:02:13.684Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-29T03:02:13.685Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-29T03:11:38.237Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-29T03:11:38.237Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-29T03:11:45.198Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-29T03:11:45.198Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1064
+    },
+    "opp_822464361fd7a77e": {
+      "id": "opp_822464361fd7a77e",
+      "fingerprint": "7e77cf00916a5d14",
+      "title": "Postdoctoral scholarship (2 years) within 3D X-ray characterisation of biochar for sustainable phosphorus recycling",
+      "institution": "Umeå University, Department of Applied Physics and Electronics",
+      "city": "Umeå",
+      "country": "Sweden",
+      "source_url": "https://phdfinder.com/2026/12/20/sweden-postdoc-position-in-biochar-phosphorus-recovery-at-umea-university/",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://www.umu.se/en/work-with-us/postdoctoral-scholarships/postdoctoral-scholarship-2-years-within-3d-x-ray-characterisation-of-biochar-for-sustainable-phosphorus-recycling_1003936/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-18T23:59:00+01:00",
+      "content_hash": "sha256:233a34b521dbac0bdbe82e10a7f9193293ef7faf76aaa42a2c1f0c2fdc10f050",
+      "last_verified_at": "2026-12-29T03:09:42.348Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-29T03:04:40.508Z",
+      "history": [
+        {
+          "at": "2026-12-29T03:04:40.508Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-29T03:04:40.509Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-29T03:09:42.527Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-29T03:11:38.377Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-29T03:11:38.377Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-29T03:11:45.335Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-29T03:11:45.335Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1065
+    },
+    "opp_26a4669cb295e322": {
+      "id": "opp_26a4669cb295e322",
+      "fingerprint": "ab90a6bf7ba48aae",
+      "title": "Postdoctoral researcher in Natural capital economics and modelling",
+      "institution": "University of Helsinki, Department of Economics and Management",
+      "city": "Helsinki",
+      "country": "Finland",
+      "source_url": "https://phdfinder.com/2026/12/10/finland-postdoc-position-in-natural-capital-assessment-at-university-of-helsinki/",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://jobs.helsinki.fi/job/Helsinki-Postdoctoral-researcher-in-Natural-capital-economics-and-modelling/1379825157",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-10T23:59:00+02:00",
+      "content_hash": "sha256:f52dd3cce7d32b0e0ed8dd9880c0ffa7c5d0b1194884fe18b4aeed937d684435",
+      "last_verified_at": "2026-12-29T03:05:15.875Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-29T03:05:15.997Z",
+      "history": [
+        {
+          "at": "2026-12-29T03:05:15.997Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-29T03:05:15.997Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-29T03:11:38.096Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-29T03:11:38.096Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-29T03:11:45.064Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-29T03:11:45.064Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1063
+    },
+    "opp_16d96ec05e014492": {
+      "id": "opp_16d96ec05e014492",
+      "fingerprint": "050c700ce55e1ec1",
+      "title": "Doctoral scholarship holder in Transport resilience against natural and anthropogenic disruptions",
+      "institution": "University of Antwerp",
+      "city": "Antwerp",
+      "country": "Belgium",
+      "source_url": "https://phdfinder.com/2026/12/11/belgium-phd-position-in-transport-resilience-at-university-of-antwerp/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://academicpositions.com/be/ad/university-of-antwerp/2026/doctoral-scholarship-holder-in-transport-resilience-against-natural-and-anthropogenic-disruptions/256357",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-09T23:59:00+01:00",
+      "content_hash": "sha256:e3887df5fbd205f347757e21a039cff19628258c2d39eba3c7227e0b28f6273f",
+      "last_verified_at": "2026-12-29T03:05:56.993Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-29T03:05:57.116Z",
+      "history": [
+        {
+          "at": "2026-12-29T03:05:57.116Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-29T03:05:57.116Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-29T03:11:37.954Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-29T03:11:37.954Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-29T03:11:44.931Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-29T03:11:44.931Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1062
+    },
+    "opp_1bd557c71cb47c47": {
+      "id": "opp_1bd557c71cb47c47",
+      "fingerprint": "d34569d54bfaa6ba",
+      "title": "PhD student in Business Administration with focus on Management and Organization",
+      "institution": "Stockholm University, Stockholm Business School",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "source_url": "https://phdfinder.com/2026/12/15/sweden-phd-position-in-management-and-organisation-at-stockholm-university/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://su.varbi.com/what:job/jobID:997279/where:4",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-01T23:59:00+01:00",
+      "content_hash": "sha256:bea6f19d60ba4f25c1394eafe7c3770317bc77bceca3d6862a8e7817691dfdc0",
+      "last_verified_at": "2026-12-29T03:07:13.189Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-29T03:07:13.311Z",
+      "history": [
+        {
+          "at": "2026-12-29T03:07:13.312Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-29T03:07:13.312Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-29T03:11:37.810Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-29T03:11:37.810Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-29T03:11:44.796Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-29T03:11:44.797Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1061
+    },
+    "opp_474c185b135a3b26": {
+      "id": "opp_474c185b135a3b26",
+      "fingerprint": "b731de565b7d5619",
+      "title": "Postdoctoral researcher on leadership and employee development",
+      "institution": "KU Leuven, Faculty of Psychology and Educational Sciences",
+      "city": "Leuven",
+      "country": "Belgium",
+      "source_url": "https://phdfinder.com/2026/12/15/belgium-postdoc-position-in-organizational-psychology-at-ku-leuven/",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://www.kuleuven.be/personeel/jobsite/jobs/60795676?lang=en",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-01T23:59:00+01:00",
+      "content_hash": "sha256:ce9884f26540e4616c5e602e369a04c2a97c5c5484015ce43018594aee0af390",
+      "last_verified_at": "2026-12-29T03:08:13.551Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-29T03:08:13.669Z",
+      "history": [
+        {
+          "at": "2026-12-29T03:08:13.669Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-29T03:08:13.669Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
     }
   },
   "seen_urls": {
@@ -74620,7 +75276,31 @@
     "https://us.pycon.org/2027/attend/travel-grants": "opp_9b26022be78e5308",
     "https://academictransfer.com/en/jobs/366661/assistant-associate-professor-of-delta-geotechnics": "opp_585e2a7d5636194a",
     "https://academictransfer.com/en/jobs/366705/phd-position-in-3d-electron-ptychography-of-2d-materials": "opp_36036110f0538329",
-    "https://uu.nl/en/organisation/working-at-utrecht-university/jobs/phd-position-in-3d-electron-ptychography-of-2d-materials": "opp_36036110f0538329"
+    "https://uu.nl/en/organisation/working-at-utrecht-university/jobs/phd-position-in-3d-electron-ptychography-of-2d-materials": "opp_36036110f0538329",
+    "https://phdfinder.com/2026/12/19/belgium-phd-position-in-fair-ai-resource-allocation-at-ku-leuven": "opp_8624afcff90d76ec",
+    "https://kuleuven.be/personeel/jobsite/jobs/60799599": "opp_8624afcff90d76ec",
+    "https://globalsouthopportunities.com/2026/12/16/graduate-40": "opp_da2bb1162625134a",
+    "https://ungeneva.org/en/engage/students-graduates/graduate-study-programme": "opp_da2bb1162625134a",
+    "https://phdfinder.com/2026/12/27/sweden-phd-position-in-multilingualism-research-at-university-of-gothenburg": "opp_d0f9268897a26037",
+    "https://web103.reachmee.com/ext/I005/1035/job?job_id=42238&lang=UK&site=7&validator=9b89bead79bb7258ad55c8d75228e5b7": "opp_d0f9268897a26037",
+    "https://phdfinder.com/2026/12/27/sweden-phd-position-in-scandinavian-languages-at-university-of-gothenburg": "opp_f9e6e7e1ac5f487b",
+    "https://web103.reachmee.com/ext/I005/1035/job?job_id=42236&lang=UK&site=7&validator=9b89bead79bb7258ad55c8d75228e5b7": "opp_f9e6e7e1ac5f487b",
+    "https://phdfinder.com/2026/12/27/sweden-phd-position-in-language-technology-at-university-of-gothenburg": "opp_0c8df6fd6b9a7cc3",
+    "https://web103.reachmee.com/ext/I005/1035/job?job_id=42228&lang=UK&site=7&validator=9b89bead79bb7258ad55c8d75228e5b7": "opp_0c8df6fd6b9a7cc3",
+    "https://phdfinder.com/2026/12/17/sweden-phd-position-in-critical-marketing-at-stockholm-university": "opp_f2a0ff1d71ac23f7",
+    "https://su.varbi.com/what:job/jobID:997322/where:4": "opp_f2a0ff1d71ac23f7",
+    "https://phdfinder.com/2026/12/15/sweden-phd-position-in-minority-language-acquisition-at-uppsala-university": "opp_5bdffbeda55a0fb2",
+    "https://uu.se/en/about-uu/join-us/jobs-and-vacancies/job-details?query=1000161": "opp_5bdffbeda55a0fb2",
+    "https://phdfinder.com/2026/12/20/sweden-postdoc-position-in-biochar-phosphorus-recovery-at-umea-university": "opp_822464361fd7a77e",
+    "https://umu.se/en/work-with-us/postdoctoral-scholarships/postdoctoral-scholarship-2-years-within-3d-x-ray-characterisation-of-biochar-for-sustainable-phosphorus-recycling_1003936": "opp_822464361fd7a77e",
+    "https://phdfinder.com/2026/12/10/finland-postdoc-position-in-natural-capital-assessment-at-university-of-helsinki": "opp_26a4669cb295e322",
+    "https://jobs.helsinki.fi/job/Helsinki-Postdoctoral-researcher-in-Natural-capital-economics-and-modelling/1379825157": "opp_26a4669cb295e322",
+    "https://phdfinder.com/2026/12/11/belgium-phd-position-in-transport-resilience-at-university-of-antwerp": "opp_16d96ec05e014492",
+    "https://academicpositions.com/be/ad/university-of-antwerp/2026/doctoral-scholarship-holder-in-transport-resilience-against-natural-and-anthropogenic-disruptions/256357": "opp_16d96ec05e014492",
+    "https://phdfinder.com/2026/12/15/sweden-phd-position-in-management-and-organisation-at-stockholm-university": "opp_1bd557c71cb47c47",
+    "https://su.varbi.com/what:job/jobID:997279/where:4": "opp_1bd557c71cb47c47",
+    "https://phdfinder.com/2026/12/15/belgium-postdoc-position-in-organizational-psychology-at-ku-leuven": "opp_474c185b135a3b26",
+    "https://kuleuven.be/personeel/jobsite/jobs/60795676?lang=en": "opp_474c185b135a3b26"
   },
-  "last_offer_number": 1059
+  "last_offer_number": 1067
 }
