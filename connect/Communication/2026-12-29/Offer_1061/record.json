@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [
+    "At least 90 credits in business administration or equivalent, including an independent thesis of at least 15 credits"
+  ],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-29T03:07:13Z",
+  "last_verified_at": "2026-12-29T03:07:13.189Z",
+  "opportunity_type": "phd",
+  "institution": {
+    "name": "Stockholm University, Stockholm Business School",
+    "website": "https://www.su.se",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "PhD student in Business Administration with focus on Management and Organization",
+    "evidence_url": "https://su.varbi.com/what:job/jobID:997279/where:4",
+    "evidence_quote": "Search-result summary, not verbatim page text: Stockholm University recruitment-system posting titled \"PhD student in Business Administration with focus on Management and Organization\" (reference SU FV-4088-26)."
+  },
+  "application_url": "https://su.varbi.com/what:job/jobID:997279/where:4",
+  "source_url": "https://phdfinder.com/2026/12/15/sweden-phd-position-in-management-and-organisation-at-stockholm-university/",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": "Stockholm",
+    "country": "Sweden",
+    "country_code": "SE"
+  },
+  "field": "Business administration; management and organization",
+  "seniority": "Doctoral student",
+  "description_short": "Doctoral position in the Management and Organization Section of Stockholm Business School at Stockholm University, which may include some teaching, research and administration alongside doctoral studies.",
+  "published_at": {
+    "value": "2026-12-15",
+    "evidence_url": "https://su.varbi.com/what:job/jobID:997279/where:4",
+    "evidence_quote": "Search-result summary, not verbatim page text: The Stockholm University Varbi posting (reference SU FV-4088-26) lists a publication date of 15 Dec 2026 and a last application date of 1 Feb 2027."
+  },
+  "deadline": {
+    "value": "2027-02-01T23:59:00+01:00",
+    "timezone": "Europe/Stockholm",
+    "evidence_url": "https://su.varbi.com/what:job/jobID:997279/where:4",
+    "evidence_quote": "Search-result summary, not verbatim page text: The Stockholm University Varbi posting (reference SU FV-4088-26) lists a publication date of 15 Dec 2026 and a last application date of 1 Feb 2027."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official Stockholm University posting (seen in search results) gives a last application date of 1 February 2027, a future date",
+    "Published 15 December 2026 per the official posting; PhDFinder lists it on 15 December 2026",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the pages could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "One aggregator lists the deadline as not specified; the official posting gives 1 February 2027",
+    "Deadline time of day not seen; 23:59 local time assumed"
+  ],
+  "id": "opp_1bd557c71cb47c47",
+  "fingerprint": "d34569d54bfaa6ba",
+  "content_hash": "sha256:bea6f19d60ba4f25c1394eafe7c3770317bc77bceca3d6862a8e7817691dfdc0"
+}

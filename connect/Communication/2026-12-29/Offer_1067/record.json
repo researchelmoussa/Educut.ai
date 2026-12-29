@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [
+    "Admission requirements of the Doctoral Programme in Business Economics",
+    "MSCA eligibility: no doctoral degree; MSCA mobility rule"
+  ],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-29T02:58:40Z",
+  "last_verified_at": "2026-12-29T02:58:44.871Z",
+  "opportunity_type": "phd",
+  "institution": {
+    "name": "KU Leuven",
+    "website": "https://www.kuleuven.be",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "FAIM -KU Leuven vacancy : three PhD positions in fair AI (Marie Skłodowska-Curie Doctoral Network)",
+    "evidence_url": "https://www.kuleuven.be/personeel/jobsite/jobs/60799599",
+    "evidence_quote": "Search-result summary, not verbatim page text: KU Leuven job site vacancy titled \"FAIM -KU Leuven vacancy : three PhD positions in fair AI (Marie Skłodowska-Curie Doctoral Network)\" (title as shown by Academic Radar for the KU Leuven listing 60799599)."
+  },
+  "application_url": "https://www.kuleuven.be/personeel/jobsite/jobs/60799599",
+  "source_url": "https://phdfinder.com/2026/12/19/belgium-phd-position-in-fair-ai-resource-allocation-at-ku-leuven/",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": "Leuven",
+    "country": "Belgium",
+    "country_code": "BE"
+  },
+  "field": "Information systems; fair and responsible AI",
+  "seniority": "Doctoral candidate (MSCA)",
+  "description_short": "Doctoral research positions in the FAIM Marie Skłodowska-Curie Doctoral Network at KU Leuven's Research Centre for Information Systems Engineering (LIRIS), covering fairness in AI-driven allocation, fair care pathways and fair AI for greener homes.",
+  "published_at": {
+    "value": "2026-12-15",
+    "evidence_url": "https://academicradar.org/opportunity/1589353",
+    "evidence_quote": "Search-result summary, not verbatim page text: Academic Radar lists the KU Leuven FAIM vacancy as \"Added: 15 December 2026\"; PhDFinder lists it on 19 December 2026 (URL /2026/12/19/) and a researchersjob post on X is dated 16 December 2026."
+  },
+  "deadline": {
+    "value": "2027-03-05T23:59:00+01:00",
+    "timezone": "Europe/Brussels",
+    "evidence_url": "https://www.kuleuven.be/personeel/jobsite/jobs/60799599",
+    "evidence_quote": "Search-result summary, not verbatim page text: The official KU Leuven listing says applications close 05/03/2027 23:59 CET."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official KU Leuven job-site listing (seen in search results) gives a deadline of 5 March 2027, a future date",
+    "Listed by Academic Radar on 15 December 2026 and PhDFinder on 19 December 2026",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the pages could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Exact heading of the KU Leuven job-site page not seen verbatim; title taken from the search-result rendering of the official listing",
+    "MSCA eligibility rules (no doctorate; mobility rule) apply; check them on the official listing",
+    "Applicants may apply for one, two or all three projects; check the per-project details on the listing"
+  ],
+  "id": "opp_8624afcff90d76ec",
+  "fingerprint": "cf419f3caccd129e",
+  "content_hash": "sha256:2c79e6e804d97e1f594485e6d0136cd933587669f64c23b77584485aa39f6de5"
+}

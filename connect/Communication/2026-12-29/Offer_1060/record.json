@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-29T03:01:27Z",
+  "last_verified_at": "2026-12-29T03:01:32.696Z",
+  "opportunity_type": "phd",
+  "institution": {
+    "name": "Stockholm University, Stockholm Business School",
+    "website": "https://www.su.se",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "PhD student in Business Administration with focus on Marketing",
+    "evidence_url": "https://su.varbi.com/what:job/jobID:997322/where:4",
+    "evidence_quote": "Search-result summary, not verbatim page text: Stockholm University recruitment-system posting titled \"PhD student in Business Administration with focus on Marketing\" (reference SU FV-4090-26)."
+  },
+  "application_url": "https://su.varbi.com/what:job/jobID:997322/where:4",
+  "source_url": "https://phdfinder.com/2026/12/17/sweden-phd-position-in-critical-marketing-at-stockholm-university/",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": "Stockholm",
+    "country": "Sweden",
+    "country_code": "SE"
+  },
+  "field": "Business administration; marketing; consumer culture theory",
+  "seniority": "Doctoral student",
+  "description_short": "Doctoral position in the Marketing Section of Stockholm Business School, which has a tradition in critical marketing and consumer culture theory, for research on how marketing helps constitute markets, organizations and society.",
+  "published_at": {
+    "value": "2026-12-15",
+    "evidence_url": "https://su.varbi.com/what:job/jobID:997322/where:4",
+    "evidence_quote": "Search-result summary, not verbatim page text: The Stockholm University job posting shows \"Published: 15.Dec.2026 · Last application date: 01.Feb.2027\"."
+  },
+  "deadline": {
+    "value": "2027-02-01T23:59:00+01:00",
+    "timezone": "Europe/Stockholm",
+    "evidence_url": "https://su.varbi.com/what:job/jobID:997322/where:4",
+    "evidence_quote": "Search-result summary, not verbatim page text: The Stockholm University job posting shows \"Published: 15.Dec.2026 · Last application date: 01.Feb.2027\"."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official Stockholm University posting (seen in search results) gives a last application date of 1 February 2027, a future date",
+    "Published 15 December 2026 per the official posting; listed on PhDFinder on 17 December 2026",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the pages could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Some aggregator copies give the deadline time as 22:59 UTC on 1 February 2027 (same as 23:59 CET)",
+    "Eligibility (master's level plus 90 ECTS in business administration) taken from the Stockholm Business School admissions page, not the posting",
+    "Not to be confused with the Stockholm School of Economics (a separate institution)"
+  ],
+  "id": "opp_f2a0ff1d71ac23f7",
+  "fingerprint": "34eb4574deb4f133",
+  "content_hash": "sha256:8499efcf2f82645e87cc1d1c180ff575c57b621703b82116fb4c90223c31a22d"
+}
