@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-30T03:04:38Z",
+  "last_verified_at": "2026-12-30T03:04:39.040Z",
+  "opportunity_type": "academic_position",
+  "institution": {
+    "name": "University of Amsterdam (UvA), Korteweg-de Vries Institute for Mathematics",
+    "website": "https://www.uva.nl",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "Assistant Professor Position in Discrete Mathematics",
+    "evidence_url": "https://www.academictransfer.com/nl/jobs/366767/assistant-professor-position-in-discrete-mathematics",
+    "evidence_quote": "Search-result summary, not verbatim page text: AcademicTransfer vacancy titled \"Assistant Professor Position in Discrete Mathematics\" (University of Amsterdam (UvA), Korteweg-de Vries Institute for Mathematics)."
+  },
+  "application_url": "https://www.academictransfer.com/nl/jobs/366767/assistant-professor-position-in-discrete-mathematics",
+  "source_url": "https://www.academictransfer.com/nl/jobs/366767/assistant-professor-position-in-discrete-mathematics",
+  "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+  "location": {
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "country_code": "NL"
+  },
+  "field": "Discrete mathematics",
+  "seniority": "Assistant Professor",
+  "description_short": "Assistant Professor position in the DM&QI group of the University of Amsterdam's Korteweg-de Vries Institute for Mathematics, for candidates with a PhD in discrete mathematics or a related area and a motivating teaching style.",
+  "published_at": {
+    "value": "2026-12-22",
+    "evidence_url": "https://www.academictransfer.com/nl/jobs/366767/assistant-professor-position-in-discrete-mathematics",
+    "evidence_quote": "Search-result summary, not verbatim page text: AcademicTransfer listing: \"Deadline 28 feb ’27 22 dec ’26 gepubliceerd\" (Assistant Professor in discrete mathematics, University of Amsterdam)."
+  },
+  "deadline": {
+    "value": "2027-02-28",
+    "timezone": "Europe/Amsterdam",
+    "evidence_url": "https://www.academictransfer.com/nl/jobs/366767/assistant-professor-position-in-discrete-mathematics",
+    "evidence_quote": "Search-result summary, not verbatim page text: AcademicTransfer listing: \"Deadline 28 feb ’27\" (vacancy ID 15688); a cached page showing 67 days remaining is consistent with that deadline."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "AcademicTransfer listing (seen in search results) gives a deadline of 2027-02-28, a future date",
+    "Published on AcademicTransfer on 2026-12-22",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the pages could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Deadline shown with a two-digit year on AcademicTransfer; no time of day given",
+    "source_list_url: no approved category matches faculty posts; fellowships category used as the closest"
+  ],
+  "id": "opp_42698f36a84a7fd9",
+  "fingerprint": "6caaa0555028088d",
+  "content_hash": "sha256:fb5e3c0f302d5e2a36dae8869968312e3d257d8c108c935b8f8cf098e3326e33"
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-30T03:04:38Z",
+  "last_verified_at": "2026-12-30T03:04:38.561Z",
+  "opportunity_type": "phd",
+  "institution": {
+    "name": "Delft University of Technology (TU Delft)",
+    "website": "https://www.tudelft.nl",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "PhD Position Systems Security",
+    "evidence_url": "https://www.academictransfer.com/nl/jobs/366619",
+    "evidence_quote": "Search-result summary, not verbatim page text: AcademicTransfer vacancy titled \"PhD Position Systems Security\" (Delft University of Technology (TU Delft))."
+  },
+  "application_url": "https://www.academictransfer.com/nl/jobs/366619",
+  "source_url": "https://www.academictransfer.com/nl/jobs/366619",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": "Delft",
+    "country": "Netherlands",
+    "country_code": "NL"
+  },
+  "field": "Computer science; systems security",
+  "seniority": "PhD candidate",
+  "description_short": "PhD position at TU Delft on software and systems security, including memory safety, binary analysis and deception-based breach detection; programming skills in C/C++ and/or Rust are requested.",
+  "published_at": {
+    "value": "2026-12-18",
+    "evidence_url": "https://www.academictransfer.com/nl/jobs/366619",
+    "evidence_quote": "Search-result summary, not verbatim page text: AcademicTransfer listing: \"Deadline 28 feb ’27 18 dec ’26 gepubliceerd\" (PhD in Systems Security, TU Delft)."
+  },
+  "deadline": {
+    "value": "2027-02-28",
+    "timezone": "Europe/Amsterdam",
+    "evidence_url": "https://www.academictransfer.com/nl/jobs/366619",
+    "evidence_quote": "Search-result summary, not verbatim page text: AcademicTransfer listing: \"Deadline 28 feb ’27\" (vacancy ID 4123); a cached page showing 71 days remaining is consistent with that deadline."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "AcademicTransfer listing (seen in search results) gives a deadline of 2027-02-28, a future date",
+    "Published on AcademicTransfer on 2026-12-18",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the pages could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Deadline shown with a two-digit year on AcademicTransfer; no time of day given",
+    "Title is short; the specific project is described only in the body text"
+  ],
+  "id": "opp_3f2cee88ea584c1f",
+  "fingerprint": "373d6d2249492770",
+  "content_hash": "sha256:5bd9d01ff0537b09ef11eac846e05d3d29d5a9ec07bb81370d1caf46da1fd5a3"
+}
