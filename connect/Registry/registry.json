@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29T03:11:45.601Z",
+  "updated_at": "2026-12-30T03:11:31.210Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -60173,7 +60173,7 @@
       "deadline": "2026-12-28",
       "content_hash": "sha256:bf35f6864b8df3493603d0926ef8d4a6f135c34ae05474843be5eb7f19efa36c",
       "last_verified_at": "2026-12-02T03:12:15.354Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-12-02T03:06:12.131Z",
       "history": [
         {
@@ -60224,6 +60224,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2026-12-30T02:49:42.525Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-28 passed"
         }
       ],
       "offer_number": 870
@@ -73802,6 +73809,776 @@
           "reason": "application_status=OPEN_LIKELY"
         }
       ]
+    },
+    "opp_2935424668c6715d": {
+      "id": "opp_2935424668c6715d",
+      "fingerprint": "bf1a598f8f848dec",
+      "title": "PhD position within Multi-Source Remote Sensing and AI for Land Resource Monitoring",
+      "institution": "Norwegian University of Life Sciences (NMBU)",
+      "city": null,
+      "country": "Norway",
+      "source_url": "https://euraxess.ec.europa.eu/jobs/489637",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://euraxess.ec.europa.eu/jobs/489637",
+      "application_status": "NEEDS_REVIEW",
+      "deadline": "2027-01-31T23:59:00+01:00",
+      "content_hash": "sha256:a9fda4d1a6683e7b047ae3fc550281b79ba431d8bc8240ef4a0da60f1c691e4a",
+      "last_verified_at": "2026-12-30T03:00:24.903Z",
+      "pipeline_status": "NEEDS_REVIEW",
+      "first_seen": "2026-12-30T02:56:33.939Z",
+      "history": [
+        {
+          "at": "2026-12-30T02:56:33.939Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-30T02:56:33.940Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-30T02:57:28.824Z",
+          "from": "VERIFIED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "record content changed"
+        },
+        {
+          "at": "2026-12-30T02:57:28.905Z",
+          "from": "VERIFIED",
+          "to": "NEEDS_REVIEW",
+          "actor": "opportunity-scout",
+          "reason": "EURAXESS listing marked STATUS: EXPIRED despite future deadline; contradictory evidence"
+        }
+      ]
+    },
+    "opp_0c3e33ca8395375a": {
+      "id": "opp_0c3e33ca8395375a",
+      "fingerprint": "96cc49a2a8a6a779",
+      "title": "PhD student: Programmable optomechanical networks as microscopic machines",
+      "institution": "AMOLF",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/en/jobs/366823/phd-student-programmable-optomechanical-networks-as-microscopic-machines/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366823/phd-student-programmable-optomechanical-networks-as-microscopic-machines/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-21",
+      "content_hash": "sha256:f0d3338c5e0edc4c53c04498ed592847ddf4764409d67817bcc46967305063cc",
+      "last_verified_at": "2026-12-30T03:00:24.061Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-30T02:56:34.078Z",
+      "history": [
+        {
+          "at": "2026-12-30T02:56:34.078Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-30T02:56:34.078Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-30T03:11:23.178Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-30T03:11:23.178Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-30T03:11:30.946Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-30T03:11:30.946Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1074
+    },
+    "opp_2db9e70d0ddc18b9": {
+      "id": "opp_2db9e70d0ddc18b9",
+      "fingerprint": "0f2d796e23f7ee16",
+      "title": "Postdoc psychologie – RESILIENCE programma van het Amalia kinderspiercentrum",
+      "institution": "Radboudumc",
+      "city": "Nijmegen",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/en/jobs/366815/postdoc-psychologie-resilience-programma-van-het-amalia-kinderspiercentrum/",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366815/postdoc-psychologie-resilience-programma-van-het-amalia-kinderspiercentrum/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-15",
+      "content_hash": "sha256:467c2fea6ec0cf911b30c4c8cd0f3e6975f21e6b9ffd978b10e28eed8a24bf93",
+      "last_verified_at": "2026-12-30T03:00:24.342Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-30T02:56:34.212Z",
+      "history": [
+        {
+          "at": "2026-12-30T02:56:34.212Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-30T02:56:34.212Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-30T03:11:22.907Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-30T03:11:22.907Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-30T03:11:30.688Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-30T03:11:30.689Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1072
+    },
+    "opp_0d39db45b4643770": {
+      "id": "opp_0d39db45b4643770",
+      "fingerprint": "23fe12a4ebbab378",
+      "title": "Postdoc Higher Education Reform for the Energy Transition in Laos",
+      "institution": "Eindhoven University of Technology (TU/e)",
+      "city": "Eindhoven",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/366807/",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://www.academictransfer.com/366807/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-23",
+      "content_hash": "sha256:5109dce5a490f4d31962647af7ffc451726dfe794e1ed9f8ab41f2095cec7257",
+      "last_verified_at": "2026-12-30T03:00:24.626Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-30T02:56:34.343Z",
+      "history": [
+        {
+          "at": "2026-12-30T02:56:34.343Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-30T02:56:34.343Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-30T03:11:22.365Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-30T03:11:22.365Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-30T03:11:30.165Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-30T03:11:30.165Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1068
+    },
+    "opp_f968467c104661bd": {
+      "id": "opp_f968467c104661bd",
+      "fingerprint": "b2541fccf6317d48",
+      "title": "2027 WPI Fellowship Program",
+      "institution": "World Press Institute (WPI)",
+      "city": null,
+      "country": "United States",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/09/world-press-institute-fellowship-2027-in-the-usa-fully-funded-9-week-international-journalism-fellowship-covering-airfare-accommodation-and-travel-expenses-apply-now/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://apply.worldpressinstitute.org/2027",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-15",
+      "content_hash": "sha256:c686e1fc7f940168cd5f6c8d5c0c543d1215f38135f9164fea92b277583a8207",
+      "last_verified_at": "2026-12-30T03:00:17.968Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-30T03:00:18.093Z",
+      "history": [
+        {
+          "at": "2026-12-30T03:00:18.093Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-30T03:00:18.093Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_f3087c8dbb679120": {
+      "id": "opp_f3087c8dbb679120",
+      "fingerprint": "6936cdb6c139b804",
+      "title": "Assistant Professor Philosophy",
+      "institution": "University of Groningen, Faculty of Philosophy",
+      "city": "Groningen",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/en/jobs/366563/assistant-professor-philosophy/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366563/assistant-professor-philosophy/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-30",
+      "content_hash": "sha256:a37887dc1d8d8b362415b552f7d74c3e31365c1a4b75d0f02f8133b4d899c11f",
+      "last_verified_at": "2026-12-30T03:00:18.217Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-30T03:00:18.333Z",
+      "history": [
+        {
+          "at": "2026-12-30T03:00:18.333Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-30T03:00:18.333Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_265559863ad444f7": {
+      "id": "opp_265559863ad444f7",
+      "fingerprint": "1018cb193341fcff",
+      "title": "Associate Professor / Assistant Professor (Teaching and Learning) in Pharmacology",
+      "institution": "University of Nottingham Ningbo China",
+      "city": "Ningbo",
+      "country": "China",
+      "source_url": "https://www.jobs.ac.uk/job/DUB638/associate-professor-assistant-professor-teaching-and-learning-in-pharmacology",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.jobs.ac.uk/job/DUB638/associate-professor-assistant-professor-teaching-and-learning-in-pharmacology",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:4dca8ccbd399344ba4aebe7659d163f955336479b1138cd26767af6749f3004b",
+      "last_verified_at": "2026-12-30T03:02:50.727Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-30T03:02:50.861Z",
+      "history": [
+        {
+          "at": "2026-12-30T03:02:50.861Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-30T03:02:50.862Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_33672267d17cd968": {
+      "id": "opp_33672267d17cd968",
+      "fingerprint": "6838477ffd75389a",
+      "title": "PhD Position World Models and Control for Complex Robot Embodiments",
+      "institution": "Delft University of Technology (TU Delft)",
+      "city": "Delft",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/en/jobs/366266/phd-position-world-models-and-control-for-complex-robot-embodiments/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366266/phd-position-world-models-and-control-for-complex-robot-embodiments/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:dfada79a6e5551df8435aba1c33cfe6f5560d8447120ef2e23e807a18b3db1aa",
+      "last_verified_at": "2026-12-30T03:04:38.109Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-30T03:04:38.217Z",
+      "history": [
+        {
+          "at": "2026-12-30T03:04:38.217Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-30T03:04:38.217Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-30T03:11:22.500Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-30T03:11:22.500Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-30T03:11:30.298Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-30T03:11:30.298Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1069
+    },
+    "opp_2d4369525890a704": {
+      "id": "opp_2d4369525890a704",
+      "fingerprint": "1a56036183d44d5e",
+      "title": "Postdoc Modelling Eigenstresses in Reinforced Concrete under Hygro-Thermo-Mechanical Processes",
+      "institution": "Delft University of Technology (TU Delft)",
+      "city": "Delft",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/en/jobs/366789/postdoc-modelling-eigenstresses-in-reinforced-concrete-under-hygro-thermo-mechanical-processes/",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://www.academictransfer.com/en/jobs/366789/postdoc-modelling-eigenstresses-in-reinforced-concrete-under-hygro-thermo-mechanical-processes/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:1e07ed66b046c4f32e0fdf6a6ce3bbf33ae2cce60d56b84c4d4581ba906c0388",
+      "last_verified_at": "2026-12-30T03:04:38.336Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-30T03:04:38.449Z",
+      "history": [
+        {
+          "at": "2026-12-30T03:04:38.449Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-30T03:04:38.449Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-30T03:11:22.628Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-30T03:11:22.628Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-30T03:11:30.428Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-30T03:11:30.428Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1070
+    },
+    "opp_3f2cee88ea584c1f": {
+      "id": "opp_3f2cee88ea584c1f",
+      "fingerprint": "373d6d2249492770",
+      "title": "PhD Position Systems Security",
+      "institution": "Delft University of Technology (TU Delft)",
+      "city": "Delft",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/nl/jobs/366619",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.academictransfer.com/nl/jobs/366619",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-28",
+      "content_hash": "sha256:5bd9d01ff0537b09ef11eac846e05d3d29d5a9ec07bb81370d1caf46da1fd5a3",
+      "last_verified_at": "2026-12-30T03:04:38.561Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-30T03:04:38.672Z",
+      "history": [
+        {
+          "at": "2026-12-30T03:04:38.672Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-30T03:04:38.672Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-30T03:11:23.321Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-30T03:11:23.321Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-30T03:11:31.077Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-30T03:11:31.077Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1075
+    },
+    "opp_d5de5134b8dc2ac1": {
+      "id": "opp_d5de5134b8dc2ac1",
+      "fingerprint": "0fb1753cfd3577bf",
+      "title": "Postdoc in space law and policy at the International Institute of Air and Space Law (0,8fte)",
+      "institution": "Leiden University, International Institute of Air and Space Law (IIASL)",
+      "city": "Leiden",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/nl/jobs/366799/postdoc-in-space-law-and-policy-at-the-international-institute-of-air-and-space-law-08fte/",
+      "source_list_url": "https://mlscientist.com/category/postdoc-positions/",
+      "application_url": "https://www.academictransfer.com/nl/jobs/366799/postdoc-in-space-law-and-policy-at-the-international-institute-of-air-and-space-law-08fte/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:9188fa9e7f80415570b3b1ea159f9b59a3499db9fbd75fef6f5f290d38d768a5",
+      "last_verified_at": "2026-12-30T03:04:38.795Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-30T03:04:38.914Z",
+      "history": [
+        {
+          "at": "2026-12-30T03:04:38.914Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-30T03:04:38.914Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-30T03:11:22.758Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-30T03:11:22.758Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-30T03:11:30.556Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-30T03:11:30.557Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1071
+    },
+    "opp_42698f36a84a7fd9": {
+      "id": "opp_42698f36a84a7fd9",
+      "fingerprint": "6caaa0555028088d",
+      "title": "Assistant Professor Position in Discrete Mathematics",
+      "institution": "University of Amsterdam (UvA), Korteweg-de Vries Institute for Mathematics",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/nl/jobs/366767/assistant-professor-position-in-discrete-mathematics",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.academictransfer.com/nl/jobs/366767/assistant-professor-position-in-discrete-mathematics",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-28",
+      "content_hash": "sha256:fb5e3c0f302d5e2a36dae8869968312e3d257d8c108c935b8f8cf098e3326e33",
+      "last_verified_at": "2026-12-30T03:04:39.040Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-30T03:04:39.149Z",
+      "history": [
+        {
+          "at": "2026-12-30T03:04:39.149Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-30T03:04:39.149Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-30T03:11:23.444Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-30T03:11:23.444Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-30T03:11:31.210Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-30T03:11:31.210Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1076
+    },
+    "opp_f963c3acb13428f3": {
+      "id": "opp_f963c3acb13428f3",
+      "fingerprint": "c9560acceb01544d",
+      "title": "TechLeaders: Critical Emerging Technologies Exchange",
+      "institution": "American Councils for International Education",
+      "city": null,
+      "country": "United States",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/10/techleaders-2027-fully-funded-7-week-professional-exchange-programme-in-the-usa-for-emerging-technology-professionals-applications-now-open/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.americancouncils.org/programs/techleaders-critical-emerging-technologies-exchange",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-02T10:00:00-05:00",
+      "content_hash": "sha256:cb5c7249d39311361eca279c37b98dda0a0e6b8ecdf78eac8d18ba980e1a17b0",
+      "last_verified_at": "2026-12-30T03:05:46.623Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-30T03:05:46.739Z",
+      "history": [
+        {
+          "at": "2026-12-30T03:05:46.740Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-30T03:05:46.740Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_ce658c2cff3d6ebb": {
+      "id": "opp_ce658c2cff3d6ebb",
+      "fingerprint": "f80b5352050a95f6",
+      "title": "Summer 2027 Internship",
+      "institution": "Jewish Healthcare Foundation (JHF)",
+      "city": "Pittsburgh",
+      "country": "United States",
+      "source_url": "https://opportunitiesforyouth.org/2026/12/19/jewish-healthcare-foundation-jhf-summer-internship-program-2027-paid-graduate-internship-in-pittsburgh-usa/",
+      "source_list_url": "https://fellowshipsguide.com/category/internships/",
+      "application_url": "https://jhf.org/internships",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-12",
+      "content_hash": "sha256:9451836681156c71c7cb8700cf351742f25d5b84f115390688b8b801090b3f82",
+      "last_verified_at": "2026-12-30T03:05:46.857Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-30T03:05:46.971Z",
+      "history": [
+        {
+          "at": "2026-12-30T03:05:46.971Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-30T03:05:46.972Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_ad244714489a486d": {
+      "id": "opp_ad244714489a486d",
+      "fingerprint": "dfb0129531844774",
+      "title": "Assistant Professor in Experimental Optics and Photonics",
+      "institution": "Vrije Universiteit Amsterdam (VU), Department of Physics and Astronomy",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "source_url": "https://www.academictransfer.com/nl/jobs/366407/assistant-professor-in-experimental-optics-and-photonics",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.academictransfer.com/nl/jobs/366407/assistant-professor-in-experimental-optics-and-photonics",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-15",
+      "content_hash": "sha256:9ba1842eaa78e80e854a79dbb07da34ff5b8c4af21c7feeaa1d3e539f408da57",
+      "last_verified_at": "2026-12-30T03:07:24.763Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2026-12-30T03:07:24.875Z",
+      "history": [
+        {
+          "at": "2026-12-30T03:07:24.875Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-30T03:07:24.875Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2026-12-30T03:11:23.043Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2026-12-30T03:11:23.043Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2026-12-30T03:11:30.820Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2026-12-30T03:11:30.821Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1073
     }
   },
   "seen_urls": {
@@ -75300,7 +76077,25 @@
     "https://phdfinder.com/2026/12/15/sweden-phd-position-in-management-and-organisation-at-stockholm-university": "opp_1bd557c71cb47c47",
     "https://su.varbi.com/what:job/jobID:997279/where:4": "opp_1bd557c71cb47c47",
     "https://phdfinder.com/2026/12/15/belgium-postdoc-position-in-organizational-psychology-at-ku-leuven": "opp_474c185b135a3b26",
-    "https://kuleuven.be/personeel/jobsite/jobs/60795676?lang=en": "opp_474c185b135a3b26"
+    "https://kuleuven.be/personeel/jobsite/jobs/60795676?lang=en": "opp_474c185b135a3b26",
+    "https://euraxess.ec.europa.eu/jobs/489637": "opp_2935424668c6715d",
+    "https://academictransfer.com/en/jobs/366823/phd-student-programmable-optomechanical-networks-as-microscopic-machines": "opp_0c3e33ca8395375a",
+    "https://academictransfer.com/en/jobs/366815/postdoc-psychologie-resilience-programma-van-het-amalia-kinderspiercentrum": "opp_2db9e70d0ddc18b9",
+    "https://academictransfer.com/366807": "opp_0d39db45b4643770",
+    "https://opportunitiesforyouth.org/2026/12/09/world-press-institute-fellowship-2027-in-the-usa-fully-funded-9-week-international-journalism-fellowship-covering-airfare-accommodation-and-travel-expenses-apply-now": "opp_f968467c104661bd",
+    "https://apply.worldpressinstitute.org/2027": "opp_f968467c104661bd",
+    "https://academictransfer.com/en/jobs/366563/assistant-professor-philosophy": "opp_f3087c8dbb679120",
+    "https://jobs.ac.uk/job/DUB638/associate-professor-assistant-professor-teaching-and-learning-in-pharmacology": "opp_265559863ad444f7",
+    "https://academictransfer.com/en/jobs/366266/phd-position-world-models-and-control-for-complex-robot-embodiments": "opp_33672267d17cd968",
+    "https://academictransfer.com/en/jobs/366789/postdoc-modelling-eigenstresses-in-reinforced-concrete-under-hygro-thermo-mechanical-processes": "opp_2d4369525890a704",
+    "https://academictransfer.com/nl/jobs/366619": "opp_3f2cee88ea584c1f",
+    "https://academictransfer.com/nl/jobs/366799/postdoc-in-space-law-and-policy-at-the-international-institute-of-air-and-space-law-08fte": "opp_d5de5134b8dc2ac1",
+    "https://academictransfer.com/nl/jobs/366767/assistant-professor-position-in-discrete-mathematics": "opp_42698f36a84a7fd9",
+    "https://opportunitiesforyouth.org/2026/12/10/techleaders-2027-fully-funded-7-week-professional-exchange-programme-in-the-usa-for-emerging-technology-professionals-applications-now-open": "opp_f963c3acb13428f3",
+    "https://americancouncils.org/programs/techleaders-critical-emerging-technologies-exchange": "opp_f963c3acb13428f3",
+    "https://opportunitiesforyouth.org/2026/12/19/jewish-healthcare-foundation-jhf-summer-internship-program-2027-paid-graduate-internship-in-pittsburgh-usa": "opp_ce658c2cff3d6ebb",
+    "https://jhf.org/internships": "opp_ce658c2cff3d6ebb",
+    "https://academictransfer.com/nl/jobs/366407/assistant-professor-in-experimental-optics-and-photonics": "opp_ad244714489a486d"
   },
-  "last_offer_number": 1067
+  "last_offer_number": 1076
 }
