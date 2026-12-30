@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2026-12-30T02:56:00Z",
+  "last_verified_at": "2026-12-30T03:00:24.061Z",
+  "opportunity_type": "phd",
+  "institution": {
+    "name": "AMOLF",
+    "website": "https://amolf.nl",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "PhD student: Programmable optomechanical networks as microscopic machines",
+    "evidence_url": "https://www.academictransfer.com/en/jobs/366823/phd-student-programmable-optomechanical-networks-as-microscopic-machines/",
+    "evidence_quote": "Search-result summary, not verbatim page text: AcademicTransfer vacancy 366823 titled \"PhD student: Programmable optomechanical networks as microscopic machines\" at AMOLF (Photonic Forces group)."
+  },
+  "application_url": "https://www.academictransfer.com/en/jobs/366823/phd-student-programmable-optomechanical-networks-as-microscopic-machines/",
+  "source_url": "https://www.academictransfer.com/en/jobs/366823/phd-student-programmable-optomechanical-networks-as-microscopic-machines/",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "country_code": "NL"
+  },
+  "field": "Nanophotonics; optomechanics",
+  "seniority": "PhD candidate",
+  "description_short": "PhD project in AMOLF's Photonic Forces group on networks of optomechanical resonators whose collective behaviour is programmed by laser control, aiming at networks that act as small functional machines such as microscopic heat engines or computers.",
+  "published_at": {
+    "value": "2026-12-25",
+    "evidence_url": "https://www.academictransfer.com/en/jobs/366823/phd-student-programmable-optomechanical-networks-as-microscopic-machines/",
+    "evidence_quote": "Search-result summary, not verbatim page text: AcademicTransfer listing: \"Deadline 21 Feb ’27 Published 25 Dec ’26 Amsterdam AMOLF\"."
+  },
+  "deadline": {
+    "value": "2027-02-21",
+    "timezone": "Europe/Amsterdam",
+    "evidence_url": "https://www.academictransfer.com/en/jobs/366823/phd-student-programmable-optomechanical-networks-as-microscopic-machines/",
+    "evidence_quote": "Search-result summary, not verbatim page text: AcademicTransfer listing: \"Deadline 21 Feb ’27 Published 25 Dec ’26 Amsterdam AMOLF\"."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "AcademicTransfer listing (seen in search results) gives a deadline of 21 February 2027, a future date",
+    "Published on AcademicTransfer on 25 December 2026",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the pages could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live posting",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Deadline shown with a two-digit year (21 Feb ’27); no time of day given",
+    "Search result and listing heading differ only in a hyphen (\"PhD-student\" vs \"PhD student\"); title taken from the page heading"
+  ],
+  "id": "opp_0c3e33ca8395375a",
+  "fingerprint": "96cc49a2a8a6a779",
+  "content_hash": "sha256:f0d3338c5e0edc4c53c04498ed592847ddf4764409d67817bcc46967305063cc"
+}
