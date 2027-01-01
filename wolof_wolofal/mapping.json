@@ -1,0 +1,582 @@
+[
+ {
+  "type": "consonant",
+  "latin": "b",
+  "wolofal": "ب",
+  "ipa": "b",
+  "name": "beh",
+  "unicode": "U+0628",
+  "alternatives": "",
+  "note": ""
+ },
+ {
+  "type": "consonant",
+  "latin": "p",
+  "wolofal": "ݒ",
+  "ipa": "p",
+  "name": "peh",
+  "unicode": "U+0752",
+  "alternatives": "پ ݑ",
+  "note": "U+0752; not in Arabic"
+ },
+ {
+  "type": "consonant",
+  "latin": "t",
+  "wolofal": "ت",
+  "ipa": "t",
+  "name": "teh",
+  "unicode": "U+062A",
+  "alternatives": "",
+  "note": ""
+ },
+ {
+  "type": "consonant",
+  "latin": "c",
+  "wolofal": "ݖ",
+  "ipa": "c",
+  "name": "ceh",
+  "unicode": "U+0756",
+  "alternatives": "چ جۛ",
+  "note": "not in Arabic"
+ },
+ {
+  "type": "consonant",
+  "latin": "j",
+  "wolofal": "ج",
+  "ipa": "ɟ",
+  "name": "jeem",
+  "unicode": "U+062C",
+  "alternatives": "",
+  "note": ""
+ },
+ {
+  "type": "consonant",
+  "latin": "x",
+  "wolofal": "خ",
+  "ipa": "x",
+  "name": "xah",
+  "unicode": "U+062E",
+  "alternatives": "",
+  "note": ""
+ },
+ {
+  "type": "consonant",
+  "latin": "d",
+  "wolofal": "د",
+  "ipa": "d",
+  "name": "dal",
+  "unicode": "U+062F",
+  "alternatives": "",
+  "note": "non-joining to the left"
+ },
+ {
+  "type": "consonant",
+  "latin": "r",
+  "wolofal": "ر",
+  "ipa": "r",
+  "name": "reh",
+  "unicode": "U+0631",
+  "alternatives": "",
+  "note": "non-joining to the left"
+ },
+ {
+  "type": "consonant",
+  "latin": "s",
+  "wolofal": "س",
+  "ipa": "s",
+  "name": "seen",
+  "unicode": "U+0633",
+  "alternatives": "",
+  "note": ""
+ },
+ {
+  "type": "consonant",
+  "latin": "ŋ",
+  "wolofal": "ݝ",
+  "ipa": "ŋ",
+  "name": "ŋoon",
+  "unicode": "U+075D",
+  "alternatives": "ݤ ڭ",
+  "note": "not the same as the digraph ng"
+ },
+ {
+  "type": "consonant",
+  "latin": "f",
+  "wolofal": "ف",
+  "ipa": "ɸ",
+  "name": "feh",
+  "unicode": "U+0641",
+  "alternatives": "",
+  "note": ""
+ },
+ {
+  "type": "consonant",
+  "latin": "q",
+  "wolofal": "ق",
+  "ipa": "q",
+  "name": "qaf",
+  "unicode": "U+0642",
+  "alternatives": "",
+  "note": ""
+ },
+ {
+  "type": "consonant",
+  "latin": "k",
+  "wolofal": "ک",
+  "ipa": "k",
+  "name": "kaf",
+  "unicode": "U+06A9",
+  "alternatives": "ك",
+  "note": "Persian kaf U+06A9"
+ },
+ {
+  "type": "consonant",
+  "latin": "g",
+  "wolofal": "گ",
+  "ipa": "ɡ",
+  "name": "geh",
+  "unicode": "U+06AF",
+  "alternatives": "ڭ",
+  "note": "gaf U+06AF"
+ },
+ {
+  "type": "consonant",
+  "latin": "l",
+  "wolofal": "ل",
+  "ipa": "l",
+  "name": "lam",
+  "unicode": "U+0644",
+  "alternatives": "",
+  "note": ""
+ },
+ {
+  "type": "consonant",
+  "latin": "m",
+  "wolofal": "م",
+  "ipa": "m",
+  "name": "meem",
+  "unicode": "U+0645",
+  "alternatives": "",
+  "note": ""
+ },
+ {
+  "type": "consonant",
+  "latin": "n",
+  "wolofal": "ن",
+  "ipa": "n",
+  "name": "noon",
+  "unicode": "U+0646",
+  "alternatives": "",
+  "note": ""
+ },
+ {
+  "type": "consonant",
+  "latin": "ñ",
+  "wolofal": "ݧ",
+  "ipa": "ɲ",
+  "name": "ñoon",
+  "unicode": "U+0767",
+  "alternatives": "",
+  "note": "not in Arabic"
+ },
+ {
+  "type": "consonant",
+  "latin": "w",
+  "wolofal": "و",
+  "ipa": "w",
+  "name": "waw",
+  "unicode": "U+0648",
+  "alternatives": "",
+  "note": "also long o/u carrier"
+ },
+ {
+  "type": "consonant",
+  "latin": "h",
+  "wolofal": "ه",
+  "ipa": "h",
+  "name": "heh",
+  "unicode": "U+0647",
+  "alternatives": "",
+  "note": ""
+ },
+ {
+  "type": "consonant",
+  "latin": "y",
+  "wolofal": "ي",
+  "ipa": "j",
+  "name": "yeh",
+  "unicode": "U+064A",
+  "alternatives": "ی",
+  "note": "also long e/i carrier"
+ },
+ {
+  "type": "short vowel (diacritic on preceding consonant; ا carrier word-initially)",
+  "latin": "a",
+  "wolofal": "◌َ",
+  "ipa": "a",
+  "name": "",
+  "unicode": "U+064E",
+  "alternatives": "",
+  "note": "fatha"
+ },
+ {
+  "type": "short vowel (diacritic on preceding consonant; ا carrier word-initially)",
+  "latin": "à",
+  "wolofal": "◌ࣵ",
+  "ipa": "a",
+  "name": "",
+  "unicode": "U+08F5",
+  "alternatives": "",
+  "note": "only before a long (geminate/prenasalized) consonant"
+ },
+ {
+  "type": "short vowel (diacritic on preceding consonant; ا carrier word-initially)",
+  "latin": "ë",
+  "wolofal": "◌ࣴ",
+  "ipa": "ə",
+  "name": "",
+  "unicode": "U+08F4",
+  "alternatives": "",
+  "note": ""
+ },
+ {
+  "type": "short vowel (diacritic on preceding consonant; ا carrier word-initially)",
+  "latin": "e",
+  "wolofal": "◌ࣹ",
+  "ipa": "ɛ",
+  "name": "",
+  "unicode": "U+08F9",
+  "alternatives": "",
+  "note": "obsolete alt: U+065C"
+ },
+ {
+  "type": "short vowel (diacritic on preceding consonant; ا carrier word-initially)",
+  "latin": "é",
+  "wolofal": "◌ࣺ",
+  "ipa": "e",
+  "name": "",
+  "unicode": "U+08FA",
+  "alternatives": "",
+  "note": "obsolete alt: U+065C"
+ },
+ {
+  "type": "short vowel (diacritic on preceding consonant; ا carrier word-initially)",
+  "latin": "i",
+  "wolofal": "◌ِ",
+  "ipa": "i",
+  "name": "",
+  "unicode": "U+0650",
+  "alternatives": "",
+  "note": "kasra"
+ },
+ {
+  "type": "short vowel (diacritic on preceding consonant; ا carrier word-initially)",
+  "latin": "o",
+  "wolofal": "◌ࣷ",
+  "ipa": "ɔ",
+  "name": "",
+  "unicode": "U+08F7",
+  "alternatives": "",
+  "note": "obsolete alt: U+065D"
+ },
+ {
+  "type": "short vowel (diacritic on preceding consonant; ا carrier word-initially)",
+  "latin": "ó",
+  "wolofal": "◌ࣸ",
+  "ipa": "o",
+  "name": "",
+  "unicode": "U+08F8",
+  "alternatives": "",
+  "note": "obsolete alt: U+064F"
+ },
+ {
+  "type": "short vowel (diacritic on preceding consonant; ا carrier word-initially)",
+  "latin": "u",
+  "wolofal": "◌ُ",
+  "ipa": "u",
+  "name": "",
+  "unicode": "U+064F",
+  "alternatives": "",
+  "note": "damma"
+ },
+ {
+  "type": "long vowel",
+  "latin": "aa",
+  "wolofal": "◌َا",
+  "ipa": "aː",
+  "name": "",
+  "unicode": "U+064E +ا",
+  "alternatives": "",
+  "note": "word-initial aa = آ"
+ },
+ {
+  "type": "long vowel",
+  "latin": "ëe",
+  "wolofal": "◌ࣴعࣴ",
+  "ipa": "əː",
+  "name": "",
+  "unicode": "U+08F4 +ع",
+  "alternatives": "",
+  "note": "word-initial: ا carrier"
+ },
+ {
+  "type": "long vowel",
+  "latin": "ee",
+  "wolofal": "◌ࣹي",
+  "ipa": "ɛː",
+  "name": "",
+  "unicode": "U+08F9 +ي",
+  "alternatives": "",
+  "note": "word-initial: ا carrier"
+ },
+ {
+  "type": "long vowel",
+  "latin": "ée",
+  "wolofal": "◌ࣺي",
+  "ipa": "eː",
+  "name": "",
+  "unicode": "U+08FA +ي",
+  "alternatives": "",
+  "note": "word-initial: ا carrier"
+ },
+ {
+  "type": "long vowel",
+  "latin": "ii",
+  "wolofal": "◌ِي",
+  "ipa": "iː",
+  "name": "",
+  "unicode": "U+0650 +ي",
+  "alternatives": "",
+  "note": "word-initial: ا carrier"
+ },
+ {
+  "type": "long vowel",
+  "latin": "oo",
+  "wolofal": "◌ࣷو",
+  "ipa": "ɔː",
+  "name": "",
+  "unicode": "U+08F7 +و",
+  "alternatives": "",
+  "note": "word-initial: ا carrier"
+ },
+ {
+  "type": "long vowel",
+  "latin": "óo",
+  "wolofal": "◌ࣸو",
+  "ipa": "oː",
+  "name": "",
+  "unicode": "U+08F8 +و",
+  "alternatives": "",
+  "note": "word-initial: ا carrier"
+ },
+ {
+  "type": "long vowel",
+  "latin": "uu",
+  "wolofal": "◌ُو",
+  "ipa": "uː",
+  "name": "",
+  "unicode": "U+064F +و",
+  "alternatives": "",
+  "note": "word-initial: ا carrier"
+ },
+ {
+  "type": "prenasalized (2 letters, no vowel/sukun between)",
+  "latin": "mb",
+  "wolofal": "مب",
+  "ipa": "ᵐb",
+  "name": "",
+  "unicode": "",
+  "alternatives": "",
+  "note": "shadda on stop after a vowel for mp/nc/nq/nk"
+ },
+ {
+  "type": "prenasalized (2 letters, no vowel/sukun between)",
+  "latin": "mp",
+  "wolofal": "مݒ",
+  "ipa": "ᵐp",
+  "name": "",
+  "unicode": "",
+  "alternatives": "",
+  "note": "shadda on stop after a vowel for mp/nc/nq/nk"
+ },
+ {
+  "type": "prenasalized (2 letters, no vowel/sukun between)",
+  "latin": "nc",
+  "wolofal": "نݖ",
+  "ipa": "ⁿc",
+  "name": "",
+  "unicode": "",
+  "alternatives": "",
+  "note": "shadda on stop after a vowel for mp/nc/nq/nk"
+ },
+ {
+  "type": "prenasalized (2 letters, no vowel/sukun between)",
+  "latin": "nd",
+  "wolofal": "ند",
+  "ipa": "ⁿd",
+  "name": "",
+  "unicode": "",
+  "alternatives": "",
+  "note": "shadda on stop after a vowel for mp/nc/nq/nk"
+ },
+ {
+  "type": "prenasalized (2 letters, no vowel/sukun between)",
+  "latin": "nj",
+  "wolofal": "نج",
+  "ipa": "ᶮɟ",
+  "name": "",
+  "unicode": "",
+  "alternatives": "",
+  "note": "shadda on stop after a vowel for mp/nc/nq/nk"
+ },
+ {
+  "type": "prenasalized (2 letters, no vowel/sukun between)",
+  "latin": "nq",
+  "wolofal": "نق",
+  "ipa": "ⁿq",
+  "name": "",
+  "unicode": "",
+  "alternatives": "",
+  "note": "shadda on stop after a vowel for mp/nc/nq/nk"
+ },
+ {
+  "type": "prenasalized (2 letters, no vowel/sukun between)",
+  "latin": "nk",
+  "wolofal": "نک",
+  "ipa": "ɴk",
+  "name": "",
+  "unicode": "",
+  "alternatives": "",
+  "note": "shadda on stop after a vowel for mp/nc/nq/nk"
+ },
+ {
+  "type": "prenasalized (2 letters, no vowel/sukun between)",
+  "latin": "ng",
+  "wolofal": "نگ",
+  "ipa": "ᵑɡ",
+  "name": "",
+  "unicode": "",
+  "alternatives": "",
+  "note": "shadda on stop after a vowel for mp/nc/nq/nk"
+ },
+ {
+  "type": "marker",
+  "latin": "(doubled letter e.g. pp)",
+  "wolofal": "◌ّ",
+  "ipa": "Cː",
+  "name": "shadda",
+  "unicode": "U+0651",
+  "alternatives": "",
+  "note": "long/geminate consonant; carries the following vowel (juddu = جُدُّ)"
+ },
+ {
+  "type": "marker",
+  "latin": "(consonant with no vowel)",
+  "wolofal": "◌ْ",
+  "ipa": "",
+  "name": "sukun",
+  "unicode": "U+0652",
+  "alternatives": "",
+  "note": "mandatory per standard (not always written in the source tables)"
+ },
+ {
+  "type": "Arabic-loan only (not Wolof phonemes)",
+  "latin": "s/t",
+  "wolofal": "ث",
+  "ipa": "",
+  "name": "",
+  "unicode": "U+062B",
+  "alternatives": "",
+  "note": "outside the 23 native letters; Latin value approximate/unverified"
+ },
+ {
+  "type": "Arabic-loan only (not Wolof phonemes)",
+  "latin": "h",
+  "wolofal": "ح",
+  "ipa": "",
+  "name": "",
+  "unicode": "U+062D",
+  "alternatives": "",
+  "note": "outside the 23 native letters; Latin value approximate/unverified"
+ },
+ {
+  "type": "Arabic-loan only (not Wolof phonemes)",
+  "latin": "d/z",
+  "wolofal": "ذ",
+  "ipa": "",
+  "name": "",
+  "unicode": "U+0630",
+  "alternatives": "",
+  "note": "outside the 23 native letters; Latin value approximate/unverified"
+ },
+ {
+  "type": "Arabic-loan only (not Wolof phonemes)",
+  "latin": "z",
+  "wolofal": "ز",
+  "ipa": "",
+  "name": "",
+  "unicode": "U+0632",
+  "alternatives": "",
+  "note": "outside the 23 native letters; Latin value approximate/unverified"
+ },
+ {
+  "type": "Arabic-loan only (not Wolof phonemes)",
+  "latin": "s/c",
+  "wolofal": "ش",
+  "ipa": "",
+  "name": "",
+  "unicode": "U+0634",
+  "alternatives": "",
+  "note": "outside the 23 native letters; Latin value approximate/unverified"
+ },
+ {
+  "type": "Arabic-loan only (not Wolof phonemes)",
+  "latin": "s",
+  "wolofal": "ص",
+  "ipa": "",
+  "name": "",
+  "unicode": "U+0635",
+  "alternatives": "",
+  "note": "outside the 23 native letters; Latin value approximate/unverified"
+ },
+ {
+  "type": "Arabic-loan only (not Wolof phonemes)",
+  "latin": "d",
+  "wolofal": "ض",
+  "ipa": "",
+  "name": "",
+  "unicode": "U+0636",
+  "alternatives": "",
+  "note": "outside the 23 native letters; Latin value approximate/unverified"
+ },
+ {
+  "type": "Arabic-loan only (not Wolof phonemes)",
+  "latin": "t",
+  "wolofal": "ط",
+  "ipa": "",
+  "name": "",
+  "unicode": "U+0637",
+  "alternatives": "",
+  "note": "outside the 23 native letters; Latin value approximate/unverified"
+ },
+ {
+  "type": "Arabic-loan only (not Wolof phonemes)",
+  "latin": "z",
+  "wolofal": "ظ",
+  "ipa": "",
+  "name": "",
+  "unicode": "U+0638",
+  "alternatives": "",
+  "note": "outside the 23 native letters; Latin value approximate/unverified"
+ },
+ {
+  "type": "Arabic-loan only (not Wolof phonemes)",
+  "latin": "x/g",
+  "wolofal": "غ",
+  "ipa": "",
+  "name": "",
+  "unicode": "U+063A",
+  "alternatives": "",
+  "note": "outside the 23 native letters; Latin value approximate/unverified"
+ }
+]
