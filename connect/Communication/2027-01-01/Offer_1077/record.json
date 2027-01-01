@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [
+    "Master's or equivalent in physics, chemistry or materials science",
+    "Strong English skills"
+  ],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2027-01-01T02:57:40Z",
+  "last_verified_at": "2027-01-01T02:57:40.560Z",
+  "opportunity_type": "phd",
+  "institution": {
+    "name": "Paul Scherrer Institut (PSI)",
+    "website": "https://www.psi.ch",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "PhD Student in Resonant Inelastic X-ray Scattering on Altermagnetic Materials",
+    "evidence_url": "https://www.psi.ch/en/hr/job-opportunities/75522-phd-student-in-resonant-inelastic-x-ray-scattering-on-altermagnetic",
+    "evidence_quote": "Search-result summary, not verbatim page text: official PSI job page titled \"PhD Student in Resonant Inelastic X-ray Scattering on Altermagnetic Materials\" (index 6516-31272), Spectroscopy of Quantum Materials Group, PSI Center for Photon Science."
+  },
+  "application_url": "https://www.psi.ch/en/hr/job-opportunities/75522-phd-student-in-resonant-inelastic-x-ray-scattering-on-altermagnetic",
+  "source_url": "https://phdfinder.com/2026/12/24/switzerland-phd-position-in-altermagnetic-materials-at-psi/",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": null,
+    "country": "Switzerland",
+    "country_code": "CH"
+  },
+  "field": "Condensed matter physics / X-ray spectroscopy",
+  "seniority": "Doctoral candidate",
+  "description_short": "Doctoral position in the Spectroscopy of Quantum Materials Group at the PSI Center for Photon Science, using RIXS to study charge, orbital, spin and lattice excitations in altermagnetic materials; the student is registered at EPFL.",
+  "published_at": {
+    "value": "2026-12-24",
+    "evidence_url": "https://phdfinder.com/2026/12/24/switzerland-phd-position-in-altermagnetic-materials-at-psi/",
+    "evidence_quote": "Search-result summary, not verbatim page text: PhDFinder listing of the PSI RIXS position on altermagnetic materials (contact Dr Thorsten Schmitt, deadline 25 January 2027) at a URL dated 2026/12/24."
+  },
+  "deadline": {
+    "value": "2027-01-25",
+    "timezone": null,
+    "evidence_url": "https://www.psi.ch/en/hr/job-opportunities/75522-phd-student-in-resonant-inelastic-x-ray-scattering-on-altermagnetic",
+    "evidence_quote": "Search-result summary, not verbatim page text: the official PSI job page asks for online applications, including referee contact details, by 25 January 2027 (index 6516-31272)."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official PSI job page (seen in search results) gives an application deadline of 25 January 2027, a future date",
+    "PhDFinder posted the position on 2026-12-24 (date in URL) with the same deadline",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the pages could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live page",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Posting date taken from the PhDFinder URL date (2026-12-24); a separate PhDFinder entry dated 2026-12-09 concerns a different PSI altermagnetic PhD (PEARL beamline, deadline 13 December 2026)",
+    "City not stated in the search results; left null",
+    "Deadline time of day and time zone not stated in the search results"
+  ],
+  "id": "opp_a9a7856a1dd0104d",
+  "fingerprint": "0badef73eb8c24bf",
+  "content_hash": "sha256:3bc2056fb28b1ded4903a050823a02af96d5e41576c14b49a3b5d26d9748b8c5"
+}

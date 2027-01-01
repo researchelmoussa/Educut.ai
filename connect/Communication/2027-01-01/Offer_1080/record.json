@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [
+    "Master's degree in materials science, physics or nuclear engineering"
+  ],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2027-01-01T02:57:40Z",
+  "last_verified_at": "2027-01-01T02:57:40.736Z",
+  "opportunity_type": "phd",
+  "institution": {
+    "name": "Paul Scherrer Institut (PSI)",
+    "website": "https://www.psi.ch",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "PhD Student in Irradiated Nuclear Materials for Fusion Applications",
+    "evidence_url": "https://www.jobs.ch/en/vacancies/detail/136c083c-35d8-4cd5-92bb-44cfe32d6841/",
+    "evidence_quote": "Search-result summary, not verbatim page text: PSI vacancy titled \"PhD Student in Irradiated Nuclear Materials for Fusion Applications\" (Index-Nr. 4603-31732), also listed on PSI's job board and the PSI Center for Nuclear Engineering and Sciences page."
+  },
+  "application_url": "https://www.jobs.ch/en/vacancies/detail/136c083c-35d8-4cd5-92bb-44cfe32d6841/",
+  "source_url": "https://phdfinder.com/2026/12/26/switzerland-phd-position-in-fusion-materials-at-paul-scherrer-institute/",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": "Villigen",
+    "country": "Switzerland",
+    "country_code": "CH"
+  },
+  "field": "Nuclear materials / fusion materials",
+  "seniority": "Doctoral candidate",
+  "description_short": "Doctoral position in PSI's Laboratory for Nuclear Materials, Structural Materials and Integrity Group, studying degradation of reduced-activation steels for fusion reactors; the doctoral degree is awarded by EPFL.",
+  "published_at": {
+    "value": "2026-12-23",
+    "evidence_url": "https://www.psi.ch/en/hr/job-opportunities",
+    "evidence_quote": "Search-result summary, not verbatim page text: the PSI job board lists \"PhD Student in Irradiated Nuclear Materials for Fusion Applications\" with the date 23.12.2026; PhDFinder reposted it at a URL dated 2026/12/26."
+  },
+  "deadline": {
+    "value": "2027-03-31",
+    "timezone": null,
+    "evidence_url": "https://www.jobs.ch/en/vacancies/detail/136c083c-35d8-4cd5-92bb-44cfe32d6841/",
+    "evidence_quote": "Search-result summary, not verbatim page text: the PSI posting on jobs.ch accepts online applications until 31 March 2027 for the position as a PhD student (Index-Nr. 4603-31732); PhDFinder gives the same deadline."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "PSI posting on jobs.ch (seen in search results) gives an application deadline of 31 March 2027, a future date",
+    "PSI job board shows the listing dated 23.12.2026; PhDFinder repost dated 2026-12-26",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the pages could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live page",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "application_url is the PSI vacancy on jobs.ch; the psi.ch job page URL for index 4603-31732 did not appear in search results",
+    "The 23.12.2026 date on the PSI job board is read as the publication date; a jobup.ch copy shows 25 December 2026; both are after 2026-12-11",
+    "City Villigen stated in the jobs.ch listing summary",
+    "Deadline time of day and time zone not stated in the search results"
+  ],
+  "id": "opp_80cccb92f1abc16e",
+  "fingerprint": "fd0d79516a4c6973",
+  "content_hash": "sha256:e0f1496064017a283788e3e1b85f99498b8b0b7cbe3dc8bbf152c9e8630718c3"
+}

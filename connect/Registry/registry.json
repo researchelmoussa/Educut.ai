@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-30T03:11:31.210Z",
+  "updated_at": "2027-01-01T03:05:29.861Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -6598,7 +6598,7 @@
       "deadline": "2026-12-31T12:00:00-08:00",
       "content_hash": "sha256:6eca267109f0a1151864723f402c714c4ab433050af5680db348c6613f669bec",
       "last_verified_at": "2026-10-18T01:54:38.950Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-18T01:54:43.745Z",
       "history": [
         {
@@ -6642,6 +6642,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-01T02:49:34.965Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31T12:00:00-08:00 passed"
         }
       ],
       "offer_number": 71
@@ -19330,7 +19337,7 @@
       "deadline": "2026-12-31T23:59:00+08:00",
       "content_hash": "sha256:4f648ec459a9e35c84912be11a50626cd6bf1ebab3396d9756c363565cd39721",
       "last_verified_at": "2026-10-27T03:09:03.580Z",
-      "pipeline_status": "UNDER_REVIEW",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-27T03:09:03.751Z",
       "history": [
         {
@@ -19360,6 +19367,13 @@
           "to": "UNDER_REVIEW",
           "actor": "validator",
           "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2027-01-01T02:49:34.965Z",
+          "from": "UNDER_REVIEW",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31T23:59:00+08:00 passed"
         }
       ],
       "offer_number": 261
@@ -20111,7 +20125,7 @@
       "deadline": "2026-12-30",
       "content_hash": "sha256:b9bd807390bbf025192961a680521448d2cedb4061b5431caed2a2b8cc356d2b",
       "last_verified_at": "2026-10-28T02:58:37.079Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-28T02:58:37.218Z",
       "history": [
         {
@@ -20155,6 +20169,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-01T02:49:34.965Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-30 passed"
         }
       ],
       "offer_number": 276
@@ -20173,7 +20194,7 @@
       "deadline": "2026-12-30T23:59:00-12:00",
       "content_hash": "sha256:34618864a8c9ff37797fede5d50cd93b51a40936876d384d27ebcd552990d66c",
       "last_verified_at": "2026-10-28T03:02:15.818Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-28T02:58:37.494Z",
       "history": [
         {
@@ -20217,6 +20238,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-01T02:49:34.965Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-30T23:59:00-12:00 passed"
         }
       ],
       "offer_number": 277
@@ -46928,7 +46956,7 @@
       "deadline": "2026-12-31T23:59:00",
       "content_hash": "sha256:bbb58fb77fae38a5e27ea05ebaa907f3045b5f71c87b353fb7b8dd8bb1c90c4a",
       "last_verified_at": "2026-11-19T03:17:17.485Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-19T02:56:54.913Z",
       "history": [
         {
@@ -47007,6 +47035,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-01T02:49:34.965Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31T23:59:00 passed"
         }
       ],
       "offer_number": 669
@@ -51879,7 +51914,7 @@
       "deadline": "2026-12-31T23:59:59",
       "content_hash": "sha256:a3b96ec19d31db3f954941fbd4ab3c36e257af3bbcdcbfba67f1819dc45ab696",
       "last_verified_at": "2026-11-22T03:04:25.576Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-22T03:04:25.914Z",
       "history": [
         {
@@ -51923,6 +51958,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-01T02:49:34.966Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31T23:59:59 passed"
         }
       ],
       "offer_number": 741
@@ -60042,7 +60084,7 @@
       "deadline": "2026-12-31T23:59:00+05:30",
       "content_hash": "sha256:73daf4025db5515a201cff93a0260ab9b3db8113c9df1c2947c75600445809a6",
       "last_verified_at": "2026-12-02T03:12:15.867Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-12-02T03:02:12.898Z",
       "history": [
         {
@@ -60093,6 +60135,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-01T02:49:34.966Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31T23:59:00+05:30 passed"
         }
       ],
       "offer_number": 871
@@ -74579,6 +74628,320 @@
         }
       ],
       "offer_number": 1073
+    },
+    "opp_f3e2bbfb5153affa": {
+      "id": "opp_f3e2bbfb5153affa",
+      "fingerprint": "2f6ff106b5ed740c",
+      "title": "TVET Leadership Programme",
+      "institution": "UNESCO-UNEVOC",
+      "city": "Bonn",
+      "country": "Germany",
+      "source_url": "https://opportunitydesk.org/2026/12/29/unesco-unevoc-tvet-leadership-programme-2027/",
+      "source_list_url": "https://fellowshipsguide.com/category/fellowships/",
+      "application_url": "https://www.unevoc.unesco.org/en/tvet-leadership-programme",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:05136d430eefc43e641af827a9761425434746a7c97eb67a0beb46d594d49412",
+      "last_verified_at": "2026-12-31T03:00:17.489Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2026-12-31T03:00:20.401Z",
+      "history": [
+        {
+          "at": "2026-12-31T03:00:20.401Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2026-12-31T03:00:20.401Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_a9a7856a1dd0104d": {
+      "id": "opp_a9a7856a1dd0104d",
+      "fingerprint": "0badef73eb8c24bf",
+      "title": "PhD Student in Resonant Inelastic X-ray Scattering on Altermagnetic Materials",
+      "institution": "Paul Scherrer Institut (PSI)",
+      "city": null,
+      "country": "Switzerland",
+      "source_url": "https://phdfinder.com/2026/12/24/switzerland-phd-position-in-altermagnetic-materials-at-psi/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.psi.ch/en/hr/job-opportunities/75522-phd-student-in-resonant-inelastic-x-ray-scattering-on-altermagnetic",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-25",
+      "content_hash": "sha256:3bc2056fb28b1ded4903a050823a02af96d5e41576c14b49a3b5d26d9748b8c5",
+      "last_verified_at": "2027-01-01T02:57:40.560Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2027-01-01T02:57:50.885Z",
+      "history": [
+        {
+          "at": "2027-01-01T02:57:50.885Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2027-01-01T02:57:50.885Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2027-01-01T03:05:23.743Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2027-01-01T03:05:23.743Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2027-01-01T03:05:29.510Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2027-01-01T03:05:29.510Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1077
+    },
+    "opp_83978ed8d6caa53b": {
+      "id": "opp_83978ed8d6caa53b",
+      "fingerprint": "397452a207806bc5",
+      "title": "PhD Student in Atmospheric Chemistry",
+      "institution": "Paul Scherrer Institut (PSI)",
+      "city": null,
+      "country": "Switzerland",
+      "source_url": "https://phdfinder.com/2026/12/19/switzerland-phd-position-in-atmospheric-chemistry-at-psi/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.psi.ch/en/hr/job-opportunities/75638-phd-student-in-atmospheric-chemistry",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31",
+      "content_hash": "sha256:0a1f29933f185a5888ccce781d190aee268fc55de32eb064b39095fdd09df63b",
+      "last_verified_at": "2027-01-01T02:57:40.650Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2027-01-01T02:57:51.007Z",
+      "history": [
+        {
+          "at": "2027-01-01T02:57:51.007Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2027-01-01T02:57:51.008Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2027-01-01T03:05:23.875Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2027-01-01T03:05:23.875Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2027-01-01T03:05:29.633Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2027-01-01T03:05:29.633Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1078
+    },
+    "opp_80cccb92f1abc16e": {
+      "id": "opp_80cccb92f1abc16e",
+      "fingerprint": "fd0d79516a4c6973",
+      "title": "PhD Student in Irradiated Nuclear Materials for Fusion Applications",
+      "institution": "Paul Scherrer Institut (PSI)",
+      "city": "Villigen",
+      "country": "Switzerland",
+      "source_url": "https://phdfinder.com/2026/12/26/switzerland-phd-position-in-fusion-materials-at-paul-scherrer-institute/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.jobs.ch/en/vacancies/detail/136c083c-35d8-4cd5-92bb-44cfe32d6841/",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-03-31",
+      "content_hash": "sha256:e0f1496064017a283788e3e1b85f99498b8b0b7cbe3dc8bbf152c9e8630718c3",
+      "last_verified_at": "2027-01-01T02:57:40.736Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2027-01-01T02:57:51.129Z",
+      "history": [
+        {
+          "at": "2027-01-01T02:57:51.129Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2027-01-01T02:57:51.129Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2027-01-01T03:05:24.128Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2027-01-01T03:05:24.128Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2027-01-01T03:05:29.861Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2027-01-01T03:05:29.861Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1080
+    },
+    "opp_4c14d9f2c3291faf": {
+      "id": "opp_4c14d9f2c3291faf",
+      "fingerprint": "28e118f07439e727",
+      "title": "PhD scholarship in Leadership",
+      "institution": "Copenhagen Business School (CBS)",
+      "city": null,
+      "country": "Denmark",
+      "source_url": "https://phdfinder.com/2026/12/15/denmark-phd-position-in-leadership-at-copenhagen-business-school/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-scholarship-leadership",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-15",
+      "content_hash": "sha256:9121524e818043d81364604a8bb16ebc6fefea54bd501d0849bee83652e94a83",
+      "last_verified_at": "2027-01-01T02:57:40.828Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2027-01-01T02:57:51.250Z",
+      "history": [
+        {
+          "at": "2027-01-01T02:57:51.250Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2027-01-01T02:57:51.251Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
+    },
+    "opp_f3171b069a3e5a9c": {
+      "id": "opp_f3171b069a3e5a9c",
+      "fingerprint": "96758e9967d0ce43",
+      "title": "FirstLight Project Scientist (m/f/d)",
+      "institution": "Max Planck Institute for Radio Astronomy (MPIfR)",
+      "city": "Bonn",
+      "country": "Germany",
+      "source_url": "https://www.mpg.de/27147042/firstlight-project-scientist",
+      "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+      "application_url": "https://www.mpg.de/27147042/firstlight-project-scientist",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-01-31T17:00:00+01:00",
+      "content_hash": "sha256:57919f1544cf7058f411af439afe32856043246d306b93635f901b7cb7f1397b",
+      "last_verified_at": "2027-01-01T03:02:08.770Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2027-01-01T03:02:11.931Z",
+      "history": [
+        {
+          "at": "2027-01-01T03:02:11.931Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2027-01-01T03:02:11.931Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2027-01-01T03:05:24.000Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2027-01-01T03:05:24.000Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2027-01-01T03:05:29.743Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2027-01-01T03:05:29.743Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1079
     }
   },
   "seen_urls": {
@@ -76095,7 +76458,18 @@
     "https://americancouncils.org/programs/techleaders-critical-emerging-technologies-exchange": "opp_f963c3acb13428f3",
     "https://opportunitiesforyouth.org/2026/12/19/jewish-healthcare-foundation-jhf-summer-internship-program-2027-paid-graduate-internship-in-pittsburgh-usa": "opp_ce658c2cff3d6ebb",
     "https://jhf.org/internships": "opp_ce658c2cff3d6ebb",
-    "https://academictransfer.com/nl/jobs/366407/assistant-professor-in-experimental-optics-and-photonics": "opp_ad244714489a486d"
+    "https://academictransfer.com/nl/jobs/366407/assistant-professor-in-experimental-optics-and-photonics": "opp_ad244714489a486d",
+    "https://opportunitydesk.org/2026/12/29/unesco-unevoc-tvet-leadership-programme-2027": "opp_f3e2bbfb5153affa",
+    "https://unevoc.unesco.org/en/tvet-leadership-programme": "opp_f3e2bbfb5153affa",
+    "https://phdfinder.com/2026/12/24/switzerland-phd-position-in-altermagnetic-materials-at-psi": "opp_a9a7856a1dd0104d",
+    "https://psi.ch/en/hr/job-opportunities/75522-phd-student-in-resonant-inelastic-x-ray-scattering-on-altermagnetic": "opp_a9a7856a1dd0104d",
+    "https://phdfinder.com/2026/12/19/switzerland-phd-position-in-atmospheric-chemistry-at-psi": "opp_83978ed8d6caa53b",
+    "https://psi.ch/en/hr/job-opportunities/75638-phd-student-in-atmospheric-chemistry": "opp_83978ed8d6caa53b",
+    "https://phdfinder.com/2026/12/26/switzerland-phd-position-in-fusion-materials-at-paul-scherrer-institute": "opp_80cccb92f1abc16e",
+    "https://jobs.ch/en/vacancies/detail/136c083c-35d8-4cd5-92bb-44cfe32d6841": "opp_80cccb92f1abc16e",
+    "https://phdfinder.com/2026/12/15/denmark-phd-position-in-leadership-at-copenhagen-business-school": "opp_4c14d9f2c3291faf",
+    "https://cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-scholarship-leadership": "opp_4c14d9f2c3291faf",
+    "https://mpg.de/27147042/firstlight-project-scientist": "opp_f3171b069a3e5a9c"
   },
-  "last_offer_number": 1076
+  "last_offer_number": 1080
 }
