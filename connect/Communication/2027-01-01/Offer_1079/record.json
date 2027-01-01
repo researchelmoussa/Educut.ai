@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [
+    "PhD in astronomy, physics, computer science or a closely related discipline by the appointment date",
+    "Experience designing, implementing or evaluating scientific algorithms in a high-level language such as C++ or Python",
+    "Scientific data analysis and working knowledge of Linux-based computing environments"
+  ],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2027-01-01T03:02:08Z",
+  "last_verified_at": "2027-01-01T03:02:08.770Z",
+  "opportunity_type": "postdoc",
+  "institution": {
+    "name": "Max Planck Institute for Radio Astronomy (MPIfR)",
+    "website": "https://www.mpifr-bonn.mpg.de",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "FirstLight Project Scientist (m/f/d)",
+    "evidence_url": "https://www.mpg.de/27147042/firstlight-project-scientist",
+    "evidence_quote": "Search-result summary, not verbatim page text: official Max Planck job board page titled \"FirstLight Project Scientist (m/f/d)\", a pulsar astronomy position at the MPIfR in Bonn within the RAPID project."
+  },
+  "application_url": "https://www.mpg.de/27147042/firstlight-project-scientist",
+  "source_url": "https://www.mpg.de/27147042/firstlight-project-scientist",
+  "source_list_url": "https://vacancyedu.com/postdoctoral-positions/",
+  "location": {
+    "city": "Bonn",
+    "country": "Germany",
+    "country_code": "DE"
+  },
+  "field": "Radio astronomy / pulsar astronomy / scientific software",
+  "seniority": "Postdoctoral",
+  "description_short": "Project scientist at the Max Planck Institute for Radio Astronomy supporting RAPID (Rapid Accelerated Pulsar Identification with the DSA Chronoscope), which aims to discover extreme pulsar systems, through scientific algorithm development and scientific data analysis.",
+  "published_at": {
+    "value": "2026-12-11",
+    "evidence_url": "https://www.mpg.de/27147042/firstlight-project-scientist",
+    "evidence_quote": "Search-result summary, not verbatim page text: the official Max Planck job board posting \"FirstLight Project Scientist (m/f/d)\" (Pulsar Astronomy, Bonn) is dated December 11, 2026 (Job Offer from December 11, 2026)."
+  },
+  "deadline": {
+    "value": "2027-01-31T17:00:00+01:00",
+    "timezone": "CET",
+    "evidence_url": "https://www.mpg.de/27147042/firstlight-project-scientist",
+    "evidence_quote": "Search-result summary, not verbatim page text: the official posting states: Application deadline: 31 January 2027, 17:00 CET; referees must send two letters of recommendation to RAPIDreference@mpifr.de by the deadline."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official Max Planck job board page (seen in search results) gives an application deadline of 31 January 2027, 17:00 CET, a future date",
+    "Posting dated December 11, 2026 on the official page",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the pages could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live page",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Only one source (the official posting) was found; the deadline could not be cross-checked against a second source",
+    "Two reference letters must reach RAPIDreference@mpifr.de by the deadline"
+  ],
+  "id": "opp_f3171b069a3e5a9c",
+  "fingerprint": "96758e9967d0ce43",
+  "content_hash": "sha256:57919f1544cf7058f411af439afe32856043246d306b93635f901b7cb7f1397b"
+}

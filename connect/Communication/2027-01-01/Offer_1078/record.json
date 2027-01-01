@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [
+    "Master's in environmental sciences, atmospheric sciences, chemistry, physics, meteorology or a related field",
+    "Good English",
+    "Some experimental research experience"
+  ],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2027-01-01T02:57:40Z",
+  "last_verified_at": "2027-01-01T02:57:40.650Z",
+  "opportunity_type": "phd",
+  "institution": {
+    "name": "Paul Scherrer Institut (PSI)",
+    "website": "https://www.psi.ch",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "PhD Student in Atmospheric Chemistry",
+    "evidence_url": "https://www.psi.ch/en/hr/job-opportunities/75638-phd-student-in-atmospheric-chemistry",
+    "evidence_quote": "Search-result summary, not verbatim page text: official PSI job page titled \"PhD Student in Atmospheric Chemistry\" (index 5506-31702), Atmosphere-Biosphere Interactions group, Laboratory of Atmospheric Chemistry."
+  },
+  "application_url": "https://www.psi.ch/en/hr/job-opportunities/75638-phd-student-in-atmospheric-chemistry",
+  "source_url": "https://phdfinder.com/2026/12/19/switzerland-phd-position-in-atmospheric-chemistry-at-psi/",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": null,
+    "country": "Switzerland",
+    "country_code": "CH"
+  },
+  "field": "Atmospheric chemistry / environmental sciences",
+  "seniority": "Doctoral candidate",
+  "description_short": "Doctoral position in the Atmosphere-Biosphere Interactions group of PSI's Laboratory of Atmospheric Chemistry, investigating emission, concentration and composition of biogenic volatile organic compounds in forest ecosystems through field campaigns, chamber experiments and data analysis.",
+  "published_at": {
+    "value": "2026-12-18",
+    "evidence_url": "https://www.psi.ch/en/hr/job-opportunities/75638-phd-student-in-atmospheric-chemistry",
+    "evidence_quote": "Search-result summary, not verbatim page text: the official PSI job listing (index 5506-31702) is dated 18 December 2026; PhDFinder reposted it at a URL dated 2026/12/19."
+  },
+  "deadline": {
+    "value": "2027-01-31",
+    "timezone": null,
+    "evidence_url": "https://www.psi.ch/en/hr/job-opportunities/75638-phd-student-in-atmospheric-chemistry",
+    "evidence_quote": "Search-result summary, not verbatim page text: the official PSI job page states applications close on 31 January 2027 (index 5506-31702)."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official PSI job page (seen in search results) gives an application deadline of 31 January 2027, a future date",
+    "Listing dated 18 December 2026 on the PSI page; PhDFinder repost dated 2026-12-19",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the pages could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live page",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "City not stated in the search results; left null",
+    "Deadline time of day and time zone not stated in the search results",
+    "Posting date 2026-12-18 read from a search-result summary of the PSI listing; PhDFinder URL date is 2026-12-19",
+    "The student is enrolled in the Department of Environmental Systems Sciences of ETH (per search summary)"
+  ],
+  "id": "opp_83978ed8d6caa53b",
+  "fingerprint": "397452a207806bc5",
+  "content_hash": "sha256:0a1f29933f185a5888ccce781d190aee268fc55de32eb064b39095fdd09df63b"
+}
