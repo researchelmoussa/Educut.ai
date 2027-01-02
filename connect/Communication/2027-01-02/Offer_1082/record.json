@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [
+    "First or upper second-class honours degree or acceptable equivalent",
+    "IELTS Academic 6.5-7.0 overall (no band below 6.0) for international and EU applicants"
+  ],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2027-01-02T03:00:21Z",
+  "last_verified_at": "2027-01-02T03:00:25.416Z",
+  "opportunity_type": "phd",
+  "institution": {
+    "name": "Oxford Brookes University",
+    "website": "https://www.brookes.ac.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "Nigel Groome Studentship: Functional dissection of trypanosome attachment to surfaces",
+    "evidence_url": "https://www.brookes.ac.uk/courses/research/nigel-groome-studentship-functional-dissection-of-trypanosome-attachment-to-surfaces",
+    "evidence_quote": "Search-result summary, not verbatim page text: official Oxford Brookes page titled \"Nigel Groome Studentship: Functional dissection of trypanosome attachment to surfaces - Oxford Brookes University\"."
+  },
+  "application_url": "https://www.brookes.ac.uk/courses/research/nigel-groome-studentship-functional-dissection-of-trypanosome-attachment-to-surfaces",
+  "source_url": "https://www.jobs.ac.uk/categories/oxford-brookes-university-jobs/1",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": null,
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "field": "Parasitology / cell biology",
+  "seniority": "Doctoral candidate",
+  "description_short": "Doctoral project in the School of Biological and Medical Sciences using proteomics, microscopy and genetic manipulation to study how trypanosome parasites attach and develop in the tsetse fly, co-supervised with the Roslin Institute.",
+  "published_at": {
+    "value": "2026-12-17",
+    "evidence_url": "https://www.jobs.ac.uk/categories/oxford-brookes-university-jobs/1",
+    "evidence_quote": "Search-result summary, not verbatim page text: the jobs.ac.uk Oxford Brookes University job index lists the trypanosome attachment project among Nigel Groome Studentship listings placed on 17/12/2026, closing 5 February 2027."
+  },
+  "deadline": {
+    "value": "2027-02-05",
+    "timezone": null,
+    "evidence_url": "https://www.brookes.ac.uk/courses/research/nigel-groome-studentship-functional-dissection-of-trypanosome-attachment-to-surfaces",
+    "evidence_quote": "Search-result summary, not verbatim page text: the official Oxford Brookes listing gives a closing date of Friday 5 February 2027 for this project in the School of Biological and Medical Sciences (Directors of Studies Dr Jack Sunter and Prof Sue Vaughan)."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official Oxford Brookes page (seen in search results) gives an application deadline of Friday 5 February 2027, a future date",
+    "jobs.ac.uk Oxford Brookes index shows the studentship placed on 17/12/2026 with the same closing date",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the pages could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live page",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Posting date taken from the jobs.ac.uk Oxford Brookes job index (placed 17/12/2026); the individual jobs.ac.uk advert was not seen",
+    "City not stated in the search results; left null",
+    "Deadline time of day and time zone not stated in the search results",
+    "application_url is the official project page; the actual application is submitted via the Oxford Brookes direct-application portal"
+  ],
+  "id": "opp_07128b85fc0a3746",
+  "fingerprint": "5187456670854555",
+  "content_hash": "sha256:ab092252b0158b92203c6519033ab4b8d76f6009842f2be06751ffaa63f987af"
+}
