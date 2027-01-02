@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2027-01-01T03:05:29.861Z",
+  "updated_at": "2027-01-02T03:02:14.843Z",
   "opportunities": {
     "opp_8fc9fa0bd2be2658": {
       "id": "opp_8fc9fa0bd2be2658",
@@ -1608,7 +1608,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:edb885d174421938bca5cfc207257b70363fbd38e3d0c19f4e30e9810bcb3add",
       "last_verified_at": "2026-10-14T07:13:33.504Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-14T07:13:43.807Z",
       "history": [
         {
@@ -1652,6 +1652,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.997Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 20
@@ -10485,7 +10492,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:190acca1aa9d6ee808a8213b04d06125f5ceac7450e25ea6e121507d515b88dc",
       "last_verified_at": "2026-10-21T01:59:22.294Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-21T01:59:31.732Z",
       "history": [
         {
@@ -10529,6 +10536,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.997Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 128
@@ -14694,7 +14708,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:3b84d96eec22ebb5fe8edba43d17578be5cacfbbda467621c76d1e582d358b2f",
       "last_verified_at": "2026-10-24T02:05:03.991Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-24T02:05:14.094Z",
       "history": [
         {
@@ -14738,6 +14752,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.997Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 188
@@ -16610,7 +16631,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:c0dd26b39c87144f80e414dd32c0fc83dbde1f019842eb7b1c933f049647f134",
       "last_verified_at": "2026-10-25T03:02:57.267Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-25T03:03:07.319Z",
       "history": [
         {
@@ -16654,6 +16675,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 216
@@ -19508,7 +19536,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:369549d66bcd4d451233750508cbdcb3a4b6acd91073180f08c59f1b215dff6b",
       "last_verified_at": "2026-10-27T03:13:20.661Z",
-      "pipeline_status": "VERIFIED",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-27T03:13:20.803Z",
       "history": [
         {
@@ -19524,6 +19552,13 @@
           "to": "VERIFIED",
           "actor": "opportunity-scout",
           "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "VERIFIED",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 265
@@ -19576,7 +19611,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:e70442ab1f11dfef804858fdc21df60625ab394b027ae51963615de22bc1159b",
       "last_verified_at": "2026-10-27T03:13:21.244Z",
-      "pipeline_status": "VERIFIED",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-27T03:13:21.416Z",
       "history": [
         {
@@ -19592,6 +19627,13 @@
           "to": "VERIFIED",
           "actor": "opportunity-scout",
           "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "VERIFIED",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 267
@@ -22608,7 +22650,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:16646b22c1c28daea6b16c1bd52099e01916c4e1c8e199af565cee539138dd23",
       "last_verified_at": "2026-10-30T03:20:10.699Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-30T03:20:23.173Z",
       "history": [
         {
@@ -22652,6 +22694,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 313
@@ -23911,7 +23960,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:78989a95b12739768fbbca9cf1ba0e44cff0fb1a14cf09e581b2904eb362bb88",
       "last_verified_at": "2026-10-30T03:20:11.672Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-10-30T03:20:26.115Z",
       "history": [
         {
@@ -23955,6 +24004,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 333
@@ -29149,7 +29205,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:a60378efe63ca6101b07da3fc5d1eb1e2be4e5959ebe00a365ee00fdc23217d6",
       "last_verified_at": "2026-11-04T05:55:21.763Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-04T05:55:21.888Z",
       "history": [
         {
@@ -29193,6 +29249,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 413
@@ -30768,7 +30831,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:65e6bf293ff6cf211ba76c3b1f155f2bdc6fb1876f10fe8724cb1fd427402b69",
       "last_verified_at": "2026-11-05T03:07:53.303Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-05T03:07:53.492Z",
       "history": [
         {
@@ -30812,6 +30875,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 437
@@ -36397,7 +36467,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:94f0487c9c20fefc892a168fa84d321fe015a3182017822fe304671d8e813560",
       "last_verified_at": "2026-11-12T02:57:14.464Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-12T02:57:14.567Z",
       "history": [
         {
@@ -36441,6 +36511,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 515
@@ -37032,7 +37109,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:7807ff9a7d32351d390d57022e323c53399f263937d57c442a1567d1e224d7ae",
       "last_verified_at": "2026-11-13T03:42:35.366Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-13T03:03:08.139Z",
       "history": [
         {
@@ -37111,6 +37188,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 525
@@ -40007,7 +40091,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:bfee212b52f5901dee2efed3df2bfd9049b57e741461624f7214e026d07cb191",
       "last_verified_at": "2026-11-14T03:06:12.544Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-14T03:06:18.237Z",
       "history": [
         {
@@ -40051,6 +40135,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 543
@@ -47440,7 +47531,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:6ca468253bae116eacda1725282530639ae26992b607f2a40afbbf3ad34c0a47",
       "last_verified_at": "2026-11-19T03:12:49.126Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-19T03:02:58.644Z",
       "history": [
         {
@@ -47491,6 +47582,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 668
@@ -48495,7 +48593,7 @@
       "deadline": "2026-12-31T23:59:00-05:00",
       "content_hash": "sha256:d959584b5c54ab744f3f6eef700769996e7470220d6b5180c072028641367d76",
       "last_verified_at": "2026-11-20T02:56:51.515Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-20T02:56:51.684Z",
       "history": [
         {
@@ -48539,6 +48637,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31T23:59:00-05:00 passed"
         }
       ],
       "offer_number": 693
@@ -51390,7 +51495,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:b64674b5d73195865cc65c730532719069ca9eb22bca99bf3892600ec25bc851",
       "last_verified_at": "2026-11-22T03:01:21.391Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-22T03:01:21.700Z",
       "history": [
         {
@@ -51434,6 +51539,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 739
@@ -51790,7 +51902,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:7308d4ccdbe89c530f882b8d96aa2b5c9c1500a871240215e1925216b22cd419",
       "last_verified_at": "2026-11-22T03:02:58.520Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-22T03:02:58.780Z",
       "history": [
         {
@@ -51834,6 +51946,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 738
@@ -52169,7 +52288,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:d9533ddfb812811311bda1498c7696fe28079a710c29ffd4647af954e9004413",
       "last_verified_at": "2026-11-22T03:08:21.355Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-22T03:08:21.651Z",
       "history": [
         {
@@ -52213,6 +52332,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 740
@@ -54197,7 +54323,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:09af67079a655b80ff927e3742d689b1bb1077bbdb0aa1f68849fc1cb342d8df",
       "last_verified_at": "2026-11-25T02:58:43.438Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-25T02:58:47.996Z",
       "history": [
         {
@@ -54241,6 +54367,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 767
@@ -57973,7 +58106,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:86fb13a86b64ea7088112caa1a66365b823ec02247a7bf5288f9630d5823ca26",
       "last_verified_at": "2026-11-29T03:02:41.376Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-29T03:02:45.797Z",
       "history": [
         {
@@ -58017,6 +58150,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 828
@@ -59045,7 +59185,7 @@
       "deadline": "2027-01-01T17:00:00+08:00",
       "content_hash": "sha256:1ebcfa6af0ddd39ecf53c438bb738c079f5042aa4401deda6c63f0b2bb7a6725",
       "last_verified_at": "2026-11-30T03:02:38.995Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-11-30T03:02:55.029Z",
       "history": [
         {
@@ -59089,6 +59229,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2027-01-01T17:00:00+08:00 passed"
         }
       ],
       "offer_number": 845
@@ -60664,7 +60811,7 @@
       "deadline": "2027-01-01T23:59:00+03:00",
       "content_hash": "sha256:fefe71db533aa6e814e09af1d929fa01aa9e4f5347798cda550ed6872a91e528",
       "last_verified_at": "2026-12-03T03:05:17.300Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-12-03T03:01:14.159Z",
       "history": [
         {
@@ -60715,6 +60862,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2027-01-01T23:59:00+03:00 passed"
         }
       ],
       "offer_number": 877
@@ -62805,7 +62959,7 @@
       "deadline": "2026-12-31",
       "content_hash": "sha256:eb7b7e5f7ad5b65928f1d1f18c5745077ec578bc2cf15ccc37a45618a1f53478",
       "last_verified_at": "2026-12-08T02:55:32.777Z",
-      "pipeline_status": "READY_TO_PUBLISH",
+      "pipeline_status": "EXPIRED",
       "first_seen": "2026-12-08T02:55:35.161Z",
       "history": [
         {
@@ -62849,6 +63003,13 @@
           "to": "READY_TO_PUBLISH",
           "actor": "system",
           "reason": "approved; status re-checked"
+        },
+        {
+          "at": "2027-01-02T02:49:37.998Z",
+          "from": "READY_TO_PUBLISH",
+          "to": "EXPIRED",
+          "actor": "system",
+          "reason": "deadline 2026-12-31 passed"
         }
       ],
       "offer_number": 908
@@ -74942,6 +75103,225 @@
         }
       ],
       "offer_number": 1079
+    },
+    "opp_16ad104a81913d69": {
+      "id": "opp_16ad104a81913d69",
+      "fingerprint": "97f9ecc2f2d8e102",
+      "title": "Nigel Groome Studentship: From Fish to Flux: Quantifying the Carbon Sequestration Potential of Southern Ocean Fishes",
+      "institution": "Oxford Brookes University",
+      "city": null,
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/categories/oxford-brookes-university-jobs/1",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.brookes.ac.uk/courses/research/nigel-groome-studentship-from-fish-to-flux-quantifying-the-carbon-sequestration-potential-of-southern-ocean-fishes",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-05",
+      "content_hash": "sha256:17733f89d8864d7fb13925ebcbcf700eab5dfceb85f0ea241553c1eaf8b46075",
+      "last_verified_at": "2027-01-02T03:00:25.322Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2027-01-02T03:00:32.339Z",
+      "history": [
+        {
+          "at": "2027-01-02T03:00:32.339Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2027-01-02T03:00:32.339Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2027-01-02T03:02:09.132Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2027-01-02T03:02:09.132Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2027-01-02T03:02:14.561Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2027-01-02T03:02:14.562Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1081
+    },
+    "opp_07128b85fc0a3746": {
+      "id": "opp_07128b85fc0a3746",
+      "fingerprint": "5187456670854555",
+      "title": "Nigel Groome Studentship: Functional dissection of trypanosome attachment to surfaces",
+      "institution": "Oxford Brookes University",
+      "city": null,
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/categories/oxford-brookes-university-jobs/1",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.brookes.ac.uk/courses/research/nigel-groome-studentship-functional-dissection-of-trypanosome-attachment-to-surfaces",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-05",
+      "content_hash": "sha256:ab092252b0158b92203c6519033ab4b8d76f6009842f2be06751ffaa63f987af",
+      "last_verified_at": "2027-01-02T03:00:25.416Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2027-01-02T03:00:32.470Z",
+      "history": [
+        {
+          "at": "2027-01-02T03:00:32.470Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2027-01-02T03:00:32.471Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2027-01-02T03:02:09.261Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2027-01-02T03:02:09.261Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2027-01-02T03:02:14.705Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2027-01-02T03:02:14.705Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1082
+    },
+    "opp_183ed09248612f20": {
+      "id": "opp_183ed09248612f20",
+      "fingerprint": "c29940758189b57f",
+      "title": "Measuring the Milky Way’s deforming dark matter halo with stellar streams",
+      "institution": "University of Surrey",
+      "city": null,
+      "country": "United Kingdom",
+      "source_url": "https://www.jobs.ac.uk/job/DUA746/phd-studentship-measuring-the-milky-ways-deforming-dark-matter-halo-with-stellar-streams",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.surrey.ac.uk/fees-and-funding/studentships/measuring-milky-ways-deforming-dark-matter-halo-stellar-streams",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-12",
+      "content_hash": "sha256:22677d244bd0475a007c3d5f3756594e6647d719851219cf8c6bef6a8835ab6b",
+      "last_verified_at": "2027-01-02T03:00:25.597Z",
+      "pipeline_status": "READY_TO_PUBLISH",
+      "first_seen": "2027-01-02T03:00:32.623Z",
+      "history": [
+        {
+          "at": "2027-01-02T03:00:32.623Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2027-01-02T03:00:32.623Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        },
+        {
+          "at": "2027-01-02T03:02:09.400Z",
+          "from": "VERIFIED",
+          "to": "CONTENT_GENERATED",
+          "actor": "validator",
+          "reason": "image and caption produced"
+        },
+        {
+          "at": "2027-01-02T03:02:09.400Z",
+          "from": "CONTENT_GENERATED",
+          "to": "UNDER_REVIEW",
+          "actor": "validator",
+          "reason": "checks PASS_WITH_FLAGS"
+        },
+        {
+          "at": "2027-01-02T03:02:14.843Z",
+          "from": "UNDER_REVIEW",
+          "to": "APPROVED",
+          "actor": "admin:EduCut administrator (auto-approval)",
+          "reason": "approved"
+        },
+        {
+          "at": "2027-01-02T03:02:14.843Z",
+          "from": "APPROVED",
+          "to": "READY_TO_PUBLISH",
+          "actor": "system",
+          "reason": "approved; status re-checked"
+        }
+      ],
+      "offer_number": 1083
+    },
+    "opp_780f0f972d06af63": {
+      "id": "opp_780f0f972d06af63",
+      "fingerprint": "be567efdeeabdb89",
+      "title": "Multiphase CFD for electrified reactors",
+      "institution": "Ghent University, Laboratory for Chemical Technology (LCT)",
+      "city": null,
+      "country": "Belgium",
+      "source_url": "https://phdfinder.com/2026/12/21/belgium-phd-position-in-multiphase-cfd-for-electrified-reactors-at-ghent-university/",
+      "source_list_url": "https://mlscientist.com/category/phd-positions/",
+      "application_url": "https://www.ugent.be/en/work/scientific/doctoral-fellow-153",
+      "application_status": "OPEN_LIKELY",
+      "deadline": "2027-02-15T23:59:00+01:00",
+      "content_hash": "sha256:05d4807040014b469199046125344490c4a918aab1d596681d04bd1cc398fc26",
+      "last_verified_at": "2027-01-02T03:00:25.507Z",
+      "pipeline_status": "VERIFIED",
+      "first_seen": "2027-01-02T03:00:32.760Z",
+      "history": [
+        {
+          "at": "2027-01-02T03:00:32.760Z",
+          "from": null,
+          "to": "DISCOVERED",
+          "actor": "opportunity-scout",
+          "reason": "first seen"
+        },
+        {
+          "at": "2027-01-02T03:00:32.760Z",
+          "from": "DISCOVERED",
+          "to": "VERIFIED",
+          "actor": "opportunity-scout",
+          "reason": "application_status=OPEN_LIKELY"
+        }
+      ]
     }
   },
   "seen_urls": {
@@ -76469,7 +76849,14 @@
     "https://jobs.ch/en/vacancies/detail/136c083c-35d8-4cd5-92bb-44cfe32d6841": "opp_80cccb92f1abc16e",
     "https://phdfinder.com/2026/12/15/denmark-phd-position-in-leadership-at-copenhagen-business-school": "opp_4c14d9f2c3291faf",
     "https://cbs.dk/en/about-cbs/job-and-career/vacant-positions/phd-scholarship-leadership": "opp_4c14d9f2c3291faf",
-    "https://mpg.de/27147042/firstlight-project-scientist": "opp_f3171b069a3e5a9c"
+    "https://mpg.de/27147042/firstlight-project-scientist": "opp_f3171b069a3e5a9c",
+    "https://jobs.ac.uk/categories/oxford-brookes-university-jobs/1": "opp_07128b85fc0a3746",
+    "https://brookes.ac.uk/courses/research/nigel-groome-studentship-from-fish-to-flux-quantifying-the-carbon-sequestration-potential-of-southern-ocean-fishes": "opp_16ad104a81913d69",
+    "https://brookes.ac.uk/courses/research/nigel-groome-studentship-functional-dissection-of-trypanosome-attachment-to-surfaces": "opp_07128b85fc0a3746",
+    "https://jobs.ac.uk/job/DUA746/phd-studentship-measuring-the-milky-ways-deforming-dark-matter-halo-with-stellar-streams": "opp_183ed09248612f20",
+    "https://surrey.ac.uk/fees-and-funding/studentships/measuring-milky-ways-deforming-dark-matter-halo-stellar-streams": "opp_183ed09248612f20",
+    "https://phdfinder.com/2026/12/21/belgium-phd-position-in-multiphase-cfd-for-electrified-reactors-at-ghent-university": "opp_780f0f972d06af63",
+    "https://ugent.be/en/work/scientific/doctoral-fellow-153": "opp_780f0f972d06af63"
   },
-  "last_offer_number": 1080
+  "last_offer_number": 1083
 }
