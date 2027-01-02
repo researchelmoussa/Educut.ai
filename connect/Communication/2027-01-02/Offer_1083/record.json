@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [
+    "Programming experience (preferably Python) desirable",
+    "Background in galactic dynamics and/or machine learning desirable"
+  ],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2027-01-02T03:00:21Z",
+  "last_verified_at": "2027-01-02T03:00:25.597Z",
+  "opportunity_type": "phd",
+  "institution": {
+    "name": "University of Surrey",
+    "website": "https://www.surrey.ac.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "Measuring the Milky Way’s deforming dark matter halo with stellar streams",
+    "evidence_url": "https://www.surrey.ac.uk/fees-and-funding/studentships/measuring-milky-ways-deforming-dark-matter-halo-stellar-streams",
+    "evidence_quote": "Search-result summary, not verbatim page text: official University of Surrey studentship page titled \"Measuring the Milky Way’s deforming dark matter halo with stellar streams\"."
+  },
+  "application_url": "https://www.surrey.ac.uk/fees-and-funding/studentships/measuring-milky-ways-deforming-dark-matter-halo-stellar-streams",
+  "source_url": "https://www.jobs.ac.uk/job/DUA746/phd-studentship-measuring-the-milky-ways-deforming-dark-matter-halo-with-stellar-streams",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": null,
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "field": "Astrophysics / galactic dynamics",
+  "seniority": "Doctoral candidate",
+  "description_short": "Doctoral project at the University of Surrey using Gaia data, N-body simulations and machine learning to describe how the Large Magellanic Cloud deforms the Milky Way and to measure the Galaxy's dark matter halo with stellar streams.",
+  "published_at": {
+    "value": "2026-12-21",
+    "evidence_url": "https://www.jobs.ac.uk/job/DUA746/phd-studentship-measuring-the-milky-ways-deforming-dark-matter-halo-with-stellar-streams",
+    "evidence_quote": "Search-result summary, not verbatim page text: jobs.ac.uk advert DUA746 \"PhD Studentship: Measuring the Milky Way’s deforming dark matter halo with stellar streams\" at University of Surrey: Placed On: 21st December 2026, Closes: 12th February 2027."
+  },
+  "deadline": {
+    "value": "2027-02-12",
+    "timezone": null,
+    "evidence_url": "https://www.jobs.ac.uk/job/DUA746/phd-studentship-measuring-the-milky-ways-deforming-dark-matter-halo-with-stellar-streams",
+    "evidence_quote": "Search-result summary, not verbatim page text: jobs.ac.uk advert DUA746 (posted by the University of Surrey): Placed On: 21st December 2026, Closes: 12th February 2027."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "University of Surrey advert on jobs.ac.uk (seen in search results, twice) gives a closing date of 12 February 2027, a future date",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the pages could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live page",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Deadline seen only on the employer's jobs.ac.uk advert; the deadline field on the official Surrey studentship page was blank in the search results",
+    "City not stated in the search results; left null",
+    "Deadline time of day and time zone not stated in the search results",
+    "Applications are made via the Surrey Physics PhD programme page; application_url is the official studentship page"
+  ],
+  "id": "opp_183ed09248612f20",
+  "fingerprint": "c29940758189b57f",
+  "content_hash": "sha256:22677d244bd0475a007c3d5f3756594e6647d719851219cf8c6bef6a8835ab6b"
+}

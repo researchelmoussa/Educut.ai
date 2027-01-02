@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "employment_type": "unspecified",
+  "work_arrangement": "unspecified",
+  "qualifications": [
+    "First or upper second-class honours degree or equivalent (as reported by a third-party listing; not confirmed on the official page)"
+  ],
+  "skills": [],
+  "compensation": null,
+  "pipeline_status": "DISCOVERED",
+  "discovered_at": "2027-01-02T03:00:21Z",
+  "last_verified_at": "2027-01-02T03:00:25.322Z",
+  "opportunity_type": "phd",
+  "institution": {
+    "name": "Oxford Brookes University",
+    "website": "https://www.brookes.ac.uk",
+    "logo": {
+      "source_url": null,
+      "local_path": null,
+      "license": "unknown",
+      "permission": "not_verified"
+    }
+  },
+  "title": {
+    "value": "Nigel Groome Studentship: From Fish to Flux: Quantifying the Carbon Sequestration Potential of Southern Ocean Fishes",
+    "evidence_url": "https://www.brookes.ac.uk/courses/research/nigel-groome-studentship-from-fish-to-flux-quantifying-the-carbon-sequestration-potential-of-southern-ocean-fishes",
+    "evidence_quote": "Search-result summary, not verbatim page text: official Oxford Brookes research-degree page for the Nigel Groome Studentship project \"From Fish to Flux: Quantifying the Carbon Sequestration Potential of Southern Ocean Fishes\"."
+  },
+  "application_url": "https://www.brookes.ac.uk/courses/research/nigel-groome-studentship-from-fish-to-flux-quantifying-the-carbon-sequestration-potential-of-southern-ocean-fishes",
+  "source_url": "https://www.jobs.ac.uk/categories/oxford-brookes-university-jobs/1",
+  "source_list_url": "https://mlscientist.com/category/phd-positions/",
+  "location": {
+    "city": null,
+    "country": "United Kingdom",
+    "country_code": "GB"
+  },
+  "field": "Marine ecology / ocean carbon cycle",
+  "seniority": "Doctoral candidate",
+  "description_short": "Doctoral project at Oxford Brookes University examining how planktivorous fish in the Southern Ocean contribute to carbon sequestration, supervised by Dr Danny Buss and Dr Jack Sunter with Dr Andrew Yool of the National Oceanography Centre.",
+  "published_at": {
+    "value": "2026-12-17",
+    "evidence_url": "https://www.jobs.ac.uk/categories/oxford-brookes-university-jobs/1",
+    "evidence_quote": "Search-result summary, not verbatim page text: the jobs.ac.uk Oxford Brookes University job index lists \"From Fish to Flux: Quantifying the Carbon Sequestration Potential of Southern Ocean Fishes\" among Nigel Groome Studentship listings placed on 17/12/2026, closing 5 February 2027."
+  },
+  "deadline": {
+    "value": "2027-02-05",
+    "timezone": null,
+    "evidence_url": "https://www.brookes.ac.uk/courses/research/nigel-groome-studentship-from-fish-to-flux-quantifying-the-carbon-sequestration-potential-of-southern-ocean-fishes",
+    "evidence_quote": "Search-result summary, not verbatim page text: the official Oxford Brookes listing gives the application deadline as Friday 5 February 2027; applications go through the university's direct application portal."
+  },
+  "application_status": "OPEN_LIKELY",
+  "status_evidence": [
+    "Official Oxford Brookes page (seen in search results) gives an application deadline of Friday 5 February 2027, a future date",
+    "jobs.ac.uk Oxford Brookes index shows the studentship placed on 17/12/2026 with the same closing date",
+    "Status capped at OPEN_LIKELY: evidence comes from search-result summaries; the pages could not be fetched from this environment"
+  ],
+  "uncertainties": [
+    "Evidence seen through web-search results of the official page; the page itself could not be fetched from this environment",
+    "All approved source lists (fellowshipsguide.com, mlscientist.com, vacancyedu.com) were unreachable from this environment (egress proxy refused the hosts, HTTP 403); found by web search, so source_list_url is the closest approved category rather than the page it was listed on",
+    "Evidence quotes are search-result summaries, not verbatim page text; verify on the live page",
+    "Compensation and employment type deliberately not recorded",
+    "Institution logo permission not verified",
+    "Posting date taken from the jobs.ac.uk Oxford Brookes job index (placed 17/12/2026); the individual jobs.ac.uk advert was not seen",
+    "Exact punctuation of the title inferred from the official page URL and the jobs.ac.uk listing title; verify the heading on the live page",
+    "City not stated in the search results; left null",
+    "Deadline time of day and time zone not stated in the search results",
+    "application_url is the official project page; the actual application is submitted via the Oxford Brookes direct-application portal"
+  ],
+  "id": "opp_16ad104a81913d69",
+  "fingerprint": "97f9ecc2f2d8e102",
+  "content_hash": "sha256:17733f89d8864d7fb13925ebcbcf700eab5dfceb85f0ea241553c1eaf8b46075"
+}
